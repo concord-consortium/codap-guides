@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)https://codap.xyz/plugins/testimate/?lang=en -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>testimate</title>
+
+    <!--
+        <link href='https://fonts.googleapis.com/css?family=Sirin+Stencil:400' rel='stylesheet'>
+        <link href='https://fonts.googleapis.com/css?family=Sirin+Stencil:700' rel='stylesheet'>
+    -->
+    <link rel="stylesheet" href="./css2">
+    <link rel="stylesheet" href="./css2(1)">
+
+    <link rel="stylesheet" type="text/css" href="./testimate.css">
+
+
+    <!-- These five scripts take care of the communication with CODAP  -->
+    <script src="./iframe-phone.js"></script>
+    <script src="./codap_helper_newAPI.js"></script>
+    <script src="./codapInterface.js"></script>
+    <script src="./pluginHelper.js"></script>
+    <script src="./pluginLang.js"></script>
+
+    <script src="./jstat.min.js"></script>
+    <script src="./sprintf.min.js"></script>
+
+    <script src="./testimate.js"></script>
+    <script src="./data.js"></script>
+    <script src="./ui.js"></script>
+    <script src="./handlers.js"></script>
+    <script src="./connect.js"></script>
+    <script src="./dropManager.js"></script>
+
+    <script src="./Test.js"></script>
+    <script src="./one-sample-t.js"></script>
+    <script src="./two-sample-t.js"></script>
+    <script src="./one-sample-p.js"></script>
+    <script src="./binomial.js"></script>
+    <script src="./two-sample-p.js"></script>
+    <script src="./paired.js"></script>
+    <script src="./goodness.js"></script>
+    <script src="./regression.js"></script>
+    <script src="./correlation.js"></script>
+    <script src="./independence.js"></script>
+    <script src="./anova.js"></script>
+    <script src="./logistic.js"></script>
+
+    <script src="./localize.js"></script>
+
+</head>
+
+
+<body>
+
+<div id="entirePluginDIV">
+
+    <div id="datasetDIV">
+        <div><span id="datasetSPAN">Dataset: <strong>nhanes</strong>, 573 cases (no randomness)</span></div>
+        <div>
+        <a target="_blank" href="https://codap.xyz/guides/testimate/">
+            <img src="./info.png" class="infoIcon" alt="help button" title="Click for detailed help">
+        </a>
+        </div>
+    </div>
+
+    <div id="attributeStrip" class="hBox">
+        <div id="Xbackdrop" class="vBox">
+            <div id="xDIV" class="drag-none">
+                <div class="attributeName" id="xAttributeName">pulse</div>
+                <div>
+                    <span class="attributeHint" id="outcomePrimaryHint">outcome/primary attribute</span>
+                    <input type="button" id="xCNbutton" onclick="handlers.changeCN(&#39;x&#39;)" value="123" style="display: inline;">
+                    <span class="textButton" id="xTrashAttButton" onclick="handlers.trashAttribute(&#39;x&#39;)" style="display: inline;">🗑</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="Ybackdrop" class="vBox" style="display: inline;">
+            <div id="yDIV" class="drag-empty">
+                <div class="attributeName" id="yAttributeName">drop attribute here</div>
+                <div>
+                    <span class="attributeHint" id="predictorSecondaryHint">predictor/secondary attribute</span>
+                    <input type="button" id="yCNbutton" onclick="handlers.changeCN(&#39;y&#39;)" value="123" style="display: none;">
+                    <span class="textButton" id="yTrashAttButton" onclick="handlers.trashAttribute(&#39;y&#39;)" style="display: none;">🗑</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="testHeaderDIV" style="display: block;"><div class="hBox">mean of pulse</div></div>
+    <div id="resultsDIV" style="display: block;"><pre>Is the mean of pulse ≠ 70 ?<br><br>    N = 573, t = 2.64,  P = 0.008417<br>    sample mean = 71.4, 95% CI = [70.35, 72.36]<br>    s = 12.24, SE = 0.5115, df = 572, α = 0.05, t* = 1.96<br> </pre></div>
+    <div id="configureDIV" style="display: block;">testing mean(pulse) <input id="sidesButton" type="button" class="chiclet" onclick="handlers.changeTestSides()" value="≠"> <input id="valueBox" class="short_number_field" onchange="handlers.changeValue()" type="number" value="70"> <label for="confBox" id="conf_label">conf&nbsp;=&nbsp;</label>
+        <input id="confBox" class="short_number_field" onchange="handlers.changeConf()" type="number" value="95" step="1" min="0" max="100">%</div>
+
+    <!--
+    Control how the plugin emits test results to CODAP.
+    3 modes: single | random | hierarchy
+    Different sections are made visible depending on the radio-button settings.
+    -->
+
+    <div id="emitDIV" style="display: block;">
+        <details id="emitDetails" open="">
+            <summary id="emitDetailsSummary">emit test results into CODAP</summary>
+            <div class="vBox">
+
+                <div class="hBox" id="emitSingleGroup" style="display: block;">
+                    <input type="radio" id="chooseEmitSingle" name="emitMode" value="single" onclick="handlers.changeEmitMode()">
+                    <span id="chooseEmitSingleLabel" for="chooseEmitSingle">current test</span>
+                    <input type="button" id="emitSingleButton" onclick="handlers.emitSingle()" value="emit these results" style="display: none;">
+                </div>
+
+                <div class="hBox" id="emitRandomGroup" style="display: none;">
+                    <input type="radio" id="chooseEmitRandom" name="emitMode" value="random" onclick="handlers.changeEmitMode()">
+                    <span id="chooseEmitRandomLabel" for="chooseEmitRandom">rerandomizing</span>
+                    <input type="button" id="emitRandomButton" onclick="handlers.emitRandom()" value="re-randomize and emit 10x" style="display: none;">
+                    <input type="number" id="randomEmitNumberBox" onchange="handlers.changeRandomEmitNumber()" min="0" max="100" step="1" class="short_number_field" style="display: none;">
+                    <label for="randomEmitNumberBox" id="randomEmitNumberBoxLabel" style="display: none;">times</label>
+                </div>
+
+                <div class="hBox" id="emitHierarchicalGroup" style="display: block;">
+                    <input type="radio" id="chooseEmitHierarchy" name="emitMode" value="hierarchy" onclick="handlers.changeEmitMode()">
+                    <span id="chooseEmitHierarchyLabel" for="chooseEmitHierarchy">each subgroup</span>
+                    <input type="button" id="emitHierarchyButton" value="emit results from 3 subgroups" onclick="handlers.emitHierarchy()" style="display: inline;">
+                </div>
+
+            </div>
+        </details>
+    </div>
+
+</div>
+
+
+<script>
+    window.onload = function () {
+        testimate.initialize();
+    }
+</script>
+
+
+</body></html>

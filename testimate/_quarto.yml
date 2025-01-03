@@ -1,0 +1,35 @@
+project:
+  type: website
+  resources:
+    - "/art/"
+
+website:
+  title: "testimate"
+  page-navigation: true
+
+  sidebar:
+    style: "floating"
+    search: true
+    contents:
+      - href: 000-index.qmd
+        text: The basics
+      - href: 100-test-list.qmd
+        text: List of tests
+      - href: 200-configuration.qmd
+        text: Configuration
+      - href: 300-emit-results.qmd
+        text: Emit results
+      - href: 500-logistic.qmd
+        text: Logistic regression
+
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+
+editor: visual
+
+

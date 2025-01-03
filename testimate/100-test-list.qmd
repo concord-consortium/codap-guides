@@ -1,0 +1,36 @@
+---
+title: "testimate"
+---
+
+{{< include _guide-header.qmd  >}}
+
+## List of tests
+
+You choose which test to perform using the menu in `testimate`. 
+Which tests appear in the menu depends on what attributes are in the two boxes.
+More precisely, the menu contents depend on what _kind_ of attributes are in the two boxes:
+numeric or categorical.
+
+The following table list all of the tests `testimate` knows how to do
+depending on the attribute types.
+Remember that, where it makes sense, *outcome* attributes go on the left:
+
+::: {.column-page-right}
+
+|  | numeric on left     | categorical on left     |
+|-|--|--|
+|  **nothing<br>on the right**    | test mean ($t$) | test proportion ($z$) <br>test proportion (binomial) <br>goodness of fit ($\chi^2$)  |
+|  **numeric<br>on the right** | difference of means ($t$, two sample) <br>paired difference ($t$)<br>linear regression<br>correlation | logistic regression |
+| **categorical<br>on the right** | difference of means ($t$, grouped) <br>one-way ANOVA ($F$)  | difference of proportions ($z$)<br>difference of proportions (grouped)<br>independence ($\chi^2$) |
+:::
+
+### Notes
+
+* Most tests also display confidence intervals (estimates)
+* If both boxes are filled, 
+the menu also includes the appropriate tests under "nothing on the right."
+* A test of proportions uses exact binomial if $(np ≤ 10)$ or $(n(1-p) ≤ 10)$, that is, 
+if either the number of successes or the number of failures is 10 or less.
+* A test for correlation can test only if the correlation is zero.
+
+
