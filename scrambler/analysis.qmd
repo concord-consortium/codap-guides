@@ -1,0 +1,71 @@
+---
+title: "scrambler"
+---
+
+{{< include _scrambler-header.qmd  >}}
+
+## Analysis
+
+In the live example below, we have collected 400 measures 
+(you can see that I have entered 400 into the box so the button reads **400x**).
+
+* Make a graph of `dMeanHeight` from the `measures_heights` table.
+It will have 400 points in a roughly bell-shaped pile. 
+And it's centered on zero.
+Make sure you understand why!
+
+
+
+::: {.column-page-right}
+<script>
+    theURL = "https://codap.concord.org/releases/latest/static/dg/en/cert/index.html#shared=https%3A%2F%2Fcfm-shared.concord.org%2FAXu274jTE38j280D3XSI%2Ffile.json";
+    awash.liveDemoAt(theURL);
+</script>
+:::
+
+What do we do next?
+
+Remember: our actual value (called the *test statistic*) is 5.87. 
+The 400 values in the graph were made by scrambling `Gender`
+and computing the difference of heights.
+That is, they come from a fantasy universe where `Gender` has no connection to `Height`.
+So we want to know how unusual our test statistic is,
+that is, is it *plausible* that we would have gotten this 5.87 number
+if there were no relationship?
+
+We want to know, what proportion of our 400 points are more than 5.87 from zero?
+
+Here's the trick:
+
+* In the graph, go to the "ruler" palette and press the **Movable Value** button.
+* Click **Add**. A movable line appears on the plot.
+* in the "ruler" palette again, click **percent**.
+
+Now you can see what percentage are on each side of the line.
+
+* Set the line to 5.87 (or close) to see how unusual it is! Chances are, very few of your measures are that large.
+* Make another **Movable Value** and set it to –5.87.
+
+With this sample, you can see that there are very few points that extreme.
+We would say we're confident that the difference we see is "real";
+it's *implausible* that it arose just by chance.
+
+**To learn a bit more**: 
+Delete all the cases in the `measures` table and collect a new set of 400 points. 
+Do you get the same results?
+What proportion of the points are outside of that (–5.87, 5.87) range?
+
+That proportion is also called the "P-value."
+Many people think that 5% (i.e., a value of 0.05) is a good 
+boundary between significant (i.e., implausible) and not significant.
+
+When the result is significant, that is, the P-value is *small*, 
+we also say that we "reject" the null hypothesis.
+
+### Why do things disappear?
+
+If you change the structure of your dataset (for example, by making a new measure), it might change what gets scrambled or collected. In that case, the scrambler deletes your scrambled and measures datasets. 
+This seems alarming, but of course it does not take long to re-collect any measures you might have taken...and besides, now you know they refer to the current version of the data.
+
+If you change languages, that also happens, because the names of the "top" attributes in the measures dataset change.
+

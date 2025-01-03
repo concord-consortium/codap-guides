@@ -1,0 +1,33 @@
+project:
+  type: website
+  resources:
+    - "/art/"
+
+website:
+  title: "scrambler"
+  page-navigation: true
+
+  sidebar:
+    style: "floating"
+    search: true
+    contents:
+      - href: index.qmd
+        text: The basics
+      - href: background.qmd
+        text: Background
+      - href: analysis.qmd
+        text: Analysis
+      - href: starting.qmd
+        text: Starting
+
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+
+editor: visual
+
+

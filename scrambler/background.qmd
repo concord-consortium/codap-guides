@@ -1,0 +1,39 @@
+---
+title: "scrambler"
+---
+
+{{< include _scrambler-header.qmd >}}
+
+## Background and an Example
+
+The point of scrambling is to create a *sampling distribution* of some measure. For example, suppose that in your dataset it appears that 13-year-old boys are taller than 13-year-old girls. You want to assess whether it's plausible that the difference in means that you see could happen by chance.
+
+To do that, you will make the "null hypothesis" real: you will break any association between `Gender` and `Height` by scrambling the values for one of those attributes. Then you look to see how different the boys and girls seem to be when the difference is just chance.
+
+But one trial is not enough. Furthermore, you have to decide what, specifically, to look at to say that the boys are taller. In this situation, that means coming up with a number that represents how much taller the boys are.
+
+::: callout-tip
+## This is very important, and bears highlighting:
+
+You must create a measure of the effect you're seeing. It's not enough to say that boys are taller than girls; you have to say *how much* taller.
+:::
+
+![Table showing height data and the measure `dMeanHeights` dragged to the left.](art/scrambler-data-table.png){width="100%" fig-align="center"}
+
+In our example, we used the difference of means and called it `dMeanHeights` — and dragged it leftwards in the table. The CODAP formula looks like this:
+
+```         
+mean(Height, Gender="Male") - mean(Height, Gender="Female")
+```
+
+We see how much taller boys are in the actual data (in our case, 5.87 cm in the mean). Then we will see how much taller they are when the data have been all scrambled. Because the data are randomly assigned, sometimes the difference will be positive, sometimes negative (the "girls" will be taller).
+
+But is it plausible that 5.87 could appear by chance?
+
+Repeat this process a few hundred times and see. To do this, click **10x** many times, or change the number in the box and click the button.
+
+How exactly do you use these measures to answer the question? Click **Analysis** on the left for more instructions!
+
+### Seeing the scrambled data
+
+If you want to see what one of these scrambled datasets looks like, click the **show scrambled** button. You can make a graph and see how the "male" and "female" height distributions are more similar (but not identical). The graph will update as you scramble...but it shows things down.

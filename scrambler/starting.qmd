@@ -1,0 +1,143 @@
+---
+title: "scrambler"
+---
+
+{{< include _scrambler-header.qmd  >}}
+
+## Starting up
+
+When you use `scrambler`, as we suggested on the first page of this guide,
+your dataset has to be configured properly.
+Fortunately, `scrambler` will help you do that.
+This page steps you through a variety of things that can go wrong,
+the messages `scrambler` give you,
+and what you have to do to fix them.
+
+Let's step through the first steps in a possible investigation.
+
+Suppose you have the [Titanic dataset](https://codap.concord.org/releases/latest/static/dg/en/cert/index.html?url=https://codap.xyz/static-data/codap/Titanic%20Passengers.codap) 
+and in exploring the data, you see that the mean age 
+of first-class passengers (`pclass = 1`) 
+looks higher than the mean age of second-class passengers.
+
+### In the beginning there was no connection at all
+
+To test whether this could have easily occurred by chance,
+you decide to use the `scrambler`. 
+So you choose `scrambler` from the `Plugins` menu, and you see this:
+
+![This is what the scrambler looks like when you first get it from the menu.](art/scrambler-start-02.png){width=60% fig-align="center"}
+
+It assumes you want to use the `Titanic passengers` dataset 
+because that's the only dataset in your document.
+
+### Making a measure
+
+The text in the box alerts you that you need a measure. 
+This is a single number that tells how big the difference is that you are testing.
+To make a measure, you need (1) a new attribute, (2) a formula for that attribute, and (3) finally, to "promote" that attribute in the table hierarchy by dragging it to the left.
+
+Let's take these one at a time.
+
+#### (1) Make a new attribute
+
+Click on the data table and look in the upper right.
+You should see a gray circle with a plus sign in it.
+Click on that circle.
+A new attribute appears; give it a good name like `diffMeanAge`.
+
+::: {layout-ncol=2}
+![This shows where the gray circle is.](art/scrambler-start-03a-newAttButton.png){width=60%}
+
+
+![Now we have given the new attribute a name.](art/scrambler-start-03b-newAttDone.png){width=40%}
+:::
+
+#### (2) Give it a formula
+
+Your attribute needs a formula to compute the thing you're looking for.
+In this case, it's the difference in mean age between first- and second-class passengers.
+
+Click on the attribute *name* in the table---the column heading. A menu appears.
+
+Choose **Edit Formula...** from the menu. The formula editor box appears.
+
+Enter the formula you see below, then click **Apply**. 
+You should see calculated values appear as in the right-hand illustration.
+
+::: {.callout-note}
+## The formula
+
+mean(age,pclass=1) - mean(age,pclass=2)
+
+:::
+
+::: {layout-ncol=2}
+![The formula editor. Enter the formula and click **Apply**.](art/scrambler-start-04-formula.png){width=60%}
+
+
+![This value, 9.65, is the difference in mean ages in our data.](art/scrambler-start-04b-formularesults.png){width=40%}
+:::
+
+::: {.callout-tip collapse="true"}
+## Why are all the numbers the same?
+
+Your formula, with those `mean()` functions, will give the same answer
+for every case in the table.
+Think of it this way: no matter who you are aboard the Titanic, 
+the mean age of the first-class passengers will be the same.
+
+This is a property of an *aggregate* expression like our formula.
+
+Really, that number, 9.65, applies to the whole dataset, not to any single case. 
+We will make that clearer in the next section.
+:::
+
+#### (3) "Promote" the measure
+
+Now drag the new measure, `diffMeanAge`, leftwards *in the table* 
+and drop it into the yellow area that apppears there.
+The result will look like this: (Notice: now there's only one of those values!)
+
+![We've dragged our measure to the left.](art/scrambler-start-05-dragLeft.png){width=60%}
+
+Now that we have a measure, the scrambler plugin's message has changed:
+
+![The `scrambler` needs to know what to scramble.](art/scrambler-start-06-needsAtt.png){width=60%}
+
+
+### You need a scramble attribute
+
+The two attributes we're interested in are `pclass` and `age`. 
+It doesn't matter which one you scramble. 
+(Think about why not...) 
+So drag one of them in. 
+I'll drag in `pclass`. 
+Now I see this:
+
+![And we're ready to scramble!](art/scrambler-start-07-ready.png){width=60%}
+
+### Some results
+
+This page is all about the setup.
+Learn about the process of acutally doing the test on the other pages. 
+But briefly, we will do 400 scrambles to get a good distribution
+and plot the values of `diffMeanAge` that we get. 
+
+We can even plot the value of the test statistic:
+
+![400 scramble results. None are even close to our test statistic, so the result is significant](art/scrambler-start-08-measures.png){width=60%}
+
+
+### Want to try it yourself?
+
+Here you go! 
+You might want to shrink that table first...
+
+::: {.column-page-right}
+<script>
+    theURL = "https://codap.concord.org/releases/latest/static/dg/en/cert/index.html?url=https://codap.xyz/static-data/codap/Titanic%20Passengers.codap";
+    awash.liveDemoAt(theURL);
+</script>
+:::
+

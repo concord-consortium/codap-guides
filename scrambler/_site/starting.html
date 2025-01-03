@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.2.335">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>scrambler</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1.6em;
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./analysis.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 20,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+    <div class="container-fluid d-flex justify-content-between">
+      <h1 class="quarto-secondary-nav-title">Scrambler Guide</h1>
+      <button type="button" class="quarto-btn-toggle btn" aria-label="Show secondary navigation">
+        <i class="bi bi-chevron-right"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">scrambler</a> 
+    </div>
+      </div>
+      <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">The basics</a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./background.html" class="sidebar-item-text sidebar-link">Background</a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./analysis.html" class="sidebar-item-text sidebar-link">Analysis</a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./starting.html" class="sidebar-item-text sidebar-link active">Starting</a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#starting-up" id="toc-starting-up" class="nav-link active" data-scroll-target="#starting-up">Starting up</a>
+  <ul class="collapse">
+  <li><a href="#in-the-beginning-there-was-no-connection-at-all" id="toc-in-the-beginning-there-was-no-connection-at-all" class="nav-link" data-scroll-target="#in-the-beginning-there-was-no-connection-at-all">In the beginning there was no connection at all</a></li>
+  <li><a href="#making-a-measure" id="toc-making-a-measure" class="nav-link" data-scroll-target="#making-a-measure">Making a measure</a></li>
+  <li><a href="#you-need-a-scramble-attribute" id="toc-you-need-a-scramble-attribute" class="nav-link" data-scroll-target="#you-need-a-scramble-attribute">You need a scramble attribute</a></li>
+  <li><a href="#some-results" id="toc-some-results" class="nav-link" data-scroll-target="#some-results">Some results</a></li>
+  <li><a href="#want-to-try-it-yourself" id="toc-want-to-try-it-yourself" class="nav-link" data-scroll-target="#want-to-try-it-yourself">Want to try it yourself?</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title d-none d-lg-block">Scrambler Guide</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+</header>
+
+    <script src="src/awash-functions.js"></script>
+<section id="starting-up" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="starting-up">Starting up</h2>
+<p>When you use <code>scrambler</code>, as we suggested on the first page of this guide, your dataset has to be configured properly. Fortunately, <code>scrambler</code> will help you do that. This page steps you through a variety of things that can go wrong, the messages <code>scrambler</code> give you, and what you have to do to fix them.</p>
+<p>Let’s step through the first steps in a possible investigation.</p>
+<p>Suppose you have the <a href="https://codap.concord.org/releases/latest/static/dg/en/cert/index.html?url=https://codap.xyz/static-data/codap/Titanic%20Passengers.codap">Titanic dataset</a> and in exploring the data, you see that the mean age of first-class passengers (<code>pclass = 1</code>) looks higher than the mean age of second-class passengers.</p>
+<section id="in-the-beginning-there-was-no-connection-at-all" class="level3">
+<h3 class="anchored" data-anchor-id="in-the-beginning-there-was-no-connection-at-all">In the beginning there was no connection at all</h3>
+<p>To test whether this could have easily occurred by chance, you decide to use the <code>scrambler</code>. So you choose <code>scrambler</code> from the <code>Plugins</code> menu, and you see this:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/scrambler-start-02.png" class="img-fluid figure-img" style="width:60.0%"></p>
+<p></p><figcaption class="figure-caption">This is what the scrambler looks like when you first get it from the menu.</figcaption><p></p>
+</figure>
+</div>
+<p>It assumes you want to use the <code>Titanic passengers</code> dataset because that’s the only dataset in your document.</p>
+</section>
+<section id="making-a-measure" class="level3">
+<h3 class="anchored" data-anchor-id="making-a-measure">Making a measure</h3>
+<p>The text in the box alerts you that you need a measure. This is a single number that tells how big the difference is that you are testing. To make a measure, you need (1) a new attribute, (2) a formula for that attribute, and (3) finally, to “promote” that attribute in the table hierarchy by dragging it to the left.</p>
+<p>Let’s take these one at a time.</p>
+<section id="make-a-new-attribute" class="level4">
+<h4 class="anchored" data-anchor-id="make-a-new-attribute">(1) Make a new attribute</h4>
+<p>Click on the data table and look in the upper right. You should see a gray circle with a plus sign in it. Click on that circle. A new attribute appears; give it a good name like <code>diffMeanAge</code>.</p>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 60.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/scrambler-start-03a-newAttButton.png" class="img-fluid figure-img"></p>
+<p></p><figcaption class="figure-caption">This shows where the gray circle is.</figcaption><p></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 40.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/scrambler-start-03b-newAttDone.png" class="img-fluid figure-img"></p>
+<p></p><figcaption class="figure-caption">Now we have given the new attribute a name.</figcaption><p></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="give-it-a-formula" class="level4">
+<h4 class="anchored" data-anchor-id="give-it-a-formula">(2) Give it a formula</h4>
+<p>Your attribute needs a formula to compute the thing you’re looking for. In this case, it’s the difference in mean age between first- and second-class passengers.</p>
+<p>Click on the attribute <em>name</em> in the table—the column heading. A menu appears.</p>
+<p>Choose <strong>Edit Formula…</strong> from the menu. The formula editor box appears.</p>
+<p>Enter the formula you see below, then click <strong>Apply</strong>. You should see calculated values appear as in the right-hand illustration.</p>
+<div class="callout-note callout callout-style-default callout-captioned">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-caption-container flex-fill">
+The formula
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>mean(age,pclass=1) - mean(age,pclass=2)</p>
+</div>
+</div>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 60.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/scrambler-start-04-formula.png" class="img-fluid figure-img"></p>
+<p></p><figcaption class="figure-caption">The formula editor. Enter the formula and click <strong>Apply</strong>.</figcaption><p></p>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 40.0%;justify-content: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/scrambler-start-04b-formularesults.png" class="img-fluid figure-img"></p>
+<p></p><figcaption class="figure-caption">This value, 9.65, is the difference in mean ages in our data.</figcaption><p></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div class="callout-tip callout callout-style-default callout-captioned">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-caption-container flex-fill">
+Why are all the numbers the same?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Your formula, with those <code>mean()</code> functions, will give the same answer for every case in the table. Think of it this way: no matter who you are aboard the Titanic, the mean age of the first-class passengers will be the same.</p>
+<p>This is a property of an <em>aggregate</em> expression like our formula.</p>
+<p>Really, that number, 9.65, applies to the whole dataset, not to any single case. We will make that clearer in the next section.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="promote-the-measure" class="level4">
+<h4 class="anchored" data-anchor-id="promote-the-measure">(3) “Promote” the measure</h4>
+<p>Now drag the new measure, <code>diffMeanAge</code>, leftwards <em>in the table</em> and drop it into the yellow area that apppears there. The result will look like this: (Notice: now there’s only one of those values!)</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/scrambler-start-05-dragLeft.png" class="img-fluid figure-img" style="width:60.0%"></p>
+<p></p><figcaption class="figure-caption">We’ve dragged our measure to the left.</figcaption><p></p>
+</figure>
+</div>
+<p>Now that we have a measure, the scrambler plugin’s message has changed:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/scrambler-start-06-needsAtt.png" class="img-fluid figure-img" style="width:60.0%"></p>
+<p></p><figcaption class="figure-caption">The <code>scrambler</code> needs to know what to scramble.</figcaption><p></p>
+</figure>
+</div>
+</section>
+</section>
+<section id="you-need-a-scramble-attribute" class="level3">
+<h3 class="anchored" data-anchor-id="you-need-a-scramble-attribute">You need a scramble attribute</h3>
+<p>The two attributes we’re interested in are <code>pclass</code> and <code>age</code>. It doesn’t matter which one you scramble. (Think about why not…) So drag one of them in. I’ll drag in <code>pclass</code>. Now I see this:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/scrambler-start-07-ready.png" class="img-fluid figure-img" style="width:60.0%"></p>
+<p></p><figcaption class="figure-caption">And we’re ready to scramble!</figcaption><p></p>
+</figure>
+</div>
+</section>
+<section id="some-results" class="level3">
+<h3 class="anchored" data-anchor-id="some-results">Some results</h3>
+<p>This page is all about the setup. Learn about the process of acutally doing the test on the other pages. But briefly, we will do 400 scrambles to get a good distribution and plot the values of <code>diffMeanAge</code> that we get.</p>
+<p>We can even plot the value of the test statistic:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/scrambler-start-08-measures.png" class="img-fluid figure-img" style="width:60.0%"></p>
+<p></p><figcaption class="figure-caption">400 scramble results. None are even close to our test statistic, so the result is significant</figcaption><p></p>
+</figure>
+</div>
+</section>
+<section id="want-to-try-it-yourself" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="want-to-try-it-yourself">Want to try it yourself?</h3>
+<p>Here you go! You might want to shrink that table first…</p>
+<div class="column-page-right">
+<script>
+    theURL = "https://codap.concord.org/releases/latest/static/dg/en/cert/index.html?url=https://codap.xyz/static-data/codap/Titanic%20Passengers.codap";
+    awash.liveDemoAt(theURL);
+</script>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    target: function(trigger) {
+      return trigger.previousElementSibling;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+  function tippyHover(el, contentFn) {
+    const config = {
+      allowHTML: true,
+      content: contentFn,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start'
+    };
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      return note.innerHTML;
+    });
+  }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./analysis.html" class="pagination-link">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Analysis</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+</body></html>
