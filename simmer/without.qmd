@@ -1,0 +1,100 @@
+{{< include _simmer-header.qmd  >}}
+
+
+## Without replacement
+
+(New as of early 2024)
+
+Probability situations that involve sampling 
+are usually "with replacement," but not always.
+This section describes how to do "without replacement" in `simmer`.
+
+### Prototypical situation
+
+Suppose you have a bag with six marbles, three blue and three yellow.
+You select two balls. 
+What's the probabiliy that both are blue?
+
+It matters whether you put the first ball back before you draw the second ball.
+
+**With replacement**. You put the first ball back. 
+
+In that case, the probability that the first ball is blue is 1/2,
+and the probability for the second ball is the same: also 1/2.
+
+The probability that both are blue is the product: $0.5 \times 0.5 = 0.25$.
+
+**Without replacement**. You don't put the first ball back.
+
+In this case, the probablity that the first ball is blue is 1/2, just as before.
+But now there are only five balls left, of which two are blue. 
+So th eprobability of getting a second blue ball
+(given that the first one was blue)
+is 2/5.
+
+That is, the probability that the second ball is blue is only 0.4 instead of 0.5;
+and the probability that both are blue is now $0.5 \times 0.4 = 0.20$.
+
+Let's build a `simmer` program to test our theory.
+
+### Building the program
+
+The key block for sampling without replacement is the `take` block, 
+seen here in the `Random` category:
+
+![`pick` and `take` blocks. `pick` is with replacement, `take` is without.](art/without-01-pick-or-take.png){width=60% fig-align="center"}
+
+With either block, you need a list to take from;
+the easiest way to make this list is in the `Arrays and lists` category.
+Get the `split` block. Here is the beginning of our program:
+
+![We define the `bag` to be a list with six items.](art/without-02-define-bag.png){width=100% fig-align="center"}
+
+Now we need two new variables for the balls.
+We'll use `take` to produce the values:
+
+![We define `ball1` and `ball2`.](art/without-03-take-twice.png){width=100% fig-align="center"}
+
+You can finish this; wrap it in a loop and run it to see if the probability really is 
+(convincingly) 20% instead of 25%.
+
+::: {.column-margin}
+![](art/without-04-twoBlue-formula.png)
+:::
+
+How will you know that both balls are blue? 
+You *could* write a formula here in `simmer`, 
+but it's easier to do that (IMO) in CODAP itself. 
+An example appears in the margin.
+
+<script>
+    const without01ProgramURL = "https://codap.concord.org/releases/latest/static/dg/en/cert/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FWyJVuI9hZpk9JS0DnQZr%2Ffile.json";
+    awash.codapInNewTab(without01ProgramURL, "Or you can use this link to open a new tab and have more space." );
+</script>
+<br>
+
+::: {.column-page-right}
+<script>
+    const theURL = "https://codap.concord.org/releases/latest/static/dg/en/cert/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FWyJVuI9hZpk9JS0DnQZr%2Ffile.json";
+    awash.liveDemoAt(theURL);
+</script>
+:::
+
+### Stretch goal
+
+Make a program that does sampling with replacement and without,
+so that you can compare the two situations in the same document.
+
+Success might let you make a CODAP graph like this:
+
+
+![Both with and without replacement in the same graph. The value for "with" is 24.3%.](art/without-05-stretch.png){width=60% fig-align="center"}
+
+If you want to get really fancy, you could use `testimate`.
+The illustration shows that we cannot say that the proportions are different at the 5% level.
+With a larger sample, there is no question.
+
+![A display from `testimate` (a different CODAP plugin).](art/without-06-testimate.png){width=80% fig-align="center"}
+
+
+

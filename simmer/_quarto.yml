@@ -36,6 +36,7 @@ website:
           - href: n-dice.qmd
           - href: conditional.qmd
             text: "Conditional"
+          - href: without.qmd
           - href: functions.qmd
           - href: commentary-redux.qmd
           - href: examples.qmd
