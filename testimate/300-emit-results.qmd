@@ -46,8 +46,9 @@ Make a graph with `conf` on the horizontal axis and `CImin` on the vertical.
 - Add additional data with confidence levels ranging from, 
 oh, say 75% to 99%. The graph updates. 
 See if you can understand why it goes the direction it does.
-- Now drag `CImax` over the graph and drop it on the plus-sign 
-above the vertical axis (so you’re plotting both `CImin` and `CImax` on the same axis). 
+- Now drag `CImax` over the graph and drop it 
+on the plus-sign above the vertical axis 
+(so you’re plotting both `CImin` and `CImax` on the same axis). 
 You will see the confidence-interval "trumpet" that shows 
 how the CI expands as you increase the confidence level.
 

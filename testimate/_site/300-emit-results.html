@@ -129,9 +129,9 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#emitting-results-chi2" id="toc-emitting-results-chi2" class="nav-link active" data-scroll-target="#emitting-results-chi2">Emitting results <span class="math inline">\(\chi^2\)</span></a>
+  <li><a href="#emitting-results" id="toc-emitting-results" class="nav-link active" data-scroll-target="#emitting-results">Emitting results</a>
   <ul class="collapse">
-  <li><a href="#automating-the-peocess-making-the-null-true" id="toc-automating-the-peocess-making-the-null-true" class="nav-link" data-scroll-target="#automating-the-peocess-making-the-null-true">Automating the peocess: Making the null true</a></li>
+  <li><a href="#automating-the-process-making-the-null-true" id="toc-automating-the-process-making-the-null-true" class="nav-link" data-scroll-target="#automating-the-process-making-the-null-true">Automating the process: Making the null true</a></li>
   <li><a href="#emitting-one-test-per-group" id="toc-emitting-one-test-per-group" class="nav-link" data-scroll-target="#emitting-one-test-per-group">Emitting one test per group</a></li>
   </ul></li>
   </ul>
@@ -158,8 +158,8 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
     <script src="src/awash-functions.js"></script>
-<section id="emitting-results-chi2" class="level2 page-columns page-full">
-<h2 class="anchored" data-anchor-id="emitting-results-chi2">Emitting results <span class="math inline">\(\chi^2\)</span></h2>
+<section id="emitting-results" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="emitting-results">Emitting results</h2>
 <p>You’ve learned how to do a statistical test, but that doesn’t necessarily help you understand what the test means, or how the many numbers in the <code>testimate</code> display behave.</p>
 <p>That’s where the very bottom part of <code>testimate</code> comes in.</p>
 <p>Let’s look at the confidence interval we get when we look at the mean of <code>pulse</code> in our data. The live demo below shows a test of mean <code>pulse</code> with a hypothesized value of 70. We’re going to focus on the confidence interval, which covers the range [70.35, 72.36].</p>
@@ -183,8 +183,8 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p><img src="art/test-emit-trumpet.png" class="img-fluid"></p>
 <p>This kind of activity opens up many interesting possibilities. We can create data out of statistical calculations, and use that data to explore how the tests and estimates behave. Here are a couple of examples:</p>
-<section id="automating-the-peocess-making-the-null-true" class="level3 page-columns page-full">
-<h3 class="anchored" data-anchor-id="automating-the-peocess-making-the-null-true">Automating the peocess: Making the null true</h3>
+<section id="automating-the-process-making-the-null-true" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="automating-the-process-making-the-null-true">Automating the process: Making the null true</h3>
 <p>In a fresh CODAP document, we made a table of 30 values of <code>X</code> using the formula <code>randomNormal()</code>. That is, we sampled from a standard normal distribution, which of course has a zero mean. Then we did a t-test to see if the mean was different from zero.</p>
 <p>Since we used a random-number formula, <code>testimate</code> gives us additional controls at the bottom:</p>
 <p><img src="art/test-emit-buttons.png" class="img-fluid"></p>
