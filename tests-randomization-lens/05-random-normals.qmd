@@ -1,0 +1,131 @@
+---
+title: "5: Random normals: using continuous data"
+---
+
+```{=html}
+    <script src="src/awash-functions.js"></script>
+```
+
+Up to now, we've been using categorical data---choosing A or B---which
+has led us to use tests or proportion. 
+Let's see how this works with continuous data.
+
+To do this, we’ll explore the simplest imaginable t-test: 
+we’ll draw data from a standard Normal distribution---a 
+mean of zero and a standard deviation 
+of one, i.e., _N_(0, 1)---and test its mean against zero. 
+That is, we will create a simulation of a fantasy world 
+in which the null hypothesis is true.
+
+Again, we have created a CODAP attribute with a formula, 
+in this case, `randomNormal(0, 1)`. 
+We then created 30 cases in the table---that’s our sample---and set up the test, 
+which we will repeat 400 times, 
+collecting the test results from each sample. 
+
+We also set up a graph of the current set of 30 data points,
+and minimized the original data table for space.
+
+Here's what to do:
+
+* Choose the **rerandomizing** option at the bottom of the test.
+* Enter **400** into the box to show how many times to 
+emit a new sample of random normal data. 
+* Click the (updated) **re-randomize** button to make those 400 test results.
+A table of the results appears.
+* Make a graph with `t` on the horizontal axis and `P`
+on the vertical. 
+It should look familiar!
+
+::: {.column-page-right}
+<script>
+    const theURL07 = "https://codap.concord.org/app/static/dg/en/cert/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FSljuH3xAq1KEqswNI4xH%2Ffile.json";
+    awash.liveDemoAt(theURL07);
+</script>
+:::
+
+Having seen this, the questions from the paper are pretty interesting.
+Perhaps you can use CODAP to help you gain some insight:
+
+* What is the range of the p-values in the graph? 
+If you had a lot more points, would the range be any different? Why or why not?
+* Aloysius wonders how many points are outside the interval of 
+`t` from –2 to +2. 
+He zooms in and counts about 20. Explain why that number makes sense. 
+* How many cases out of our 400 would be considered “significant” 
+using traditional criteria? (These are Type I errors.)
+* It looks as if the points all lie along some function, with no variability. 
+That’s correct. Explain why there is no variability.
+* What is that function? (No, it’s not the _t_-function itself. How do you know?)
+
+Given your experience, you can enhance this document, for example:
+
+* Make a `det` attribute where `P < 0.05` and drop it into the plot.
+    * But before you do, predict what will happen!
+    * How does `det` relate to Type I or Type II errors?
+
+
+You should also explore other graphs; 
+for example, put `mean` on the horizontal axis. 
+Now the plot is not a clean function. Why not?
+
+The paper goes on to make a graph (Figure 8) with `mean` on the horizontal
+axis and `t` on the vertical---with `SE` plopped in the middle
+of the graph as a "legend" attribute. 
+
+Make that graph and consider these questions (from the paper):
+
+* These points seem to line up along a line, but not exactly. Why do they vary about the line?
+* Why are the darker points above the line at the bottom of the graph and below the line at the top?
+* Find a "significant" point and consider the set of points 
+that have about the same `mean.`
+    * What is their range of t-values? 
+    * Sketch dot plots for what an extreme sample might look like 
+    and what a "central" sample might look like.
+    * Explain, qualitatively, why one is significant and the other is not.
+* It looks as if there are not many points in quadrants II and IV. 
+Could there be some, really close to the origin? Why or why not?
+* Put a movable line on the graph (ruler palette)
+and match it to the points. 
+Its slope will be about 5.5. 
+What is the significance of that number?
+
+### One last thing...
+
+This page has been all about doing tests 
+where we know that the null hypothesis is true. 
+We have to ask, what is the distribution of `P` in that case?
+
+The live example below has a fresh copy of the one from above. 
+Take samples, test them, and just make a graph of `P`. 
+If you only make 400 samples, however, the graph is too sparse to see
+the distribution.
+So take some time and get a thousand samples!
+
+::: {.column-page-right}
+<script>
+    const theURL10 = "https://codap.concord.org/app/static/dg/en/cert/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FSljuH3xAq1KEqswNI4xH%2Ffile.json";
+    awash.liveDemoAt(theURL10);
+</script>
+:::
+
+You should discover that the distribution is more or less _flat_.
+
+Okay, so now change the formula for `x` so that 
+the mean of the Normal distribution is, say, 0.1 instead of zero. 
+The formula would be `randomNormal(0.1, 1)`.
+
+Predict first: what will the distribution of `P` look like now that
+the null hypothesis is _not_ true?
+
+::: {.column-margin}
+![The configuration palette.](art/configuration.png)
+:::
+
+Clear out all your data first 
+(use the trash can palette on the **tests and estimates** table)
+and repeat. 
+Your result might look at first as if there has been no change. 
+But go to the "configuration" palette in the graph (shown at right) and choose 
+**Group into bins**.
+You'll see it!

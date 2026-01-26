@@ -1,0 +1,71 @@
+---
+title: "Polling, 55–45"
+---
+
+```{=html}
+    <script src="src/awash-functions.js"></script>
+```
+
+Imagine we're working on a political campaign, supporting candidate A 
+against their arch-rival, candidate B.
+We randomly select 100 likely voters. 
+55 of them support candidate A.
+the question is, what does that really mean?
+
+The first example in the paper---it appears in Figure 1---shows a dataset 
+we constructed with 100 cases, 
+55 with `choice` equal to `A`, and the other 45 choosing `B`. 
+
+The traditional thing to do in stats is to perform a test
+to see if our result could easily have arisen by chance
+if there were no difference between the candidates' support.
+We want to believe that A is ahead,
+but we will feel more secure if we get a low p-value,
+that is, if the probability of its occurring by chance is low.
+
+[The paper uses small p for p-values; the software uses capital P. Roll with it!]{.aside}
+So we perform a test of proportion against the null hypothesis
+that the population proportion choosing `A` is 0.5.
+
+You can do that yourself in the following "live" example, 
+following these steps:
+
+* Go to the **Plugins** tool and choose **Statistical inference > Testimate**.
+It takes a few moments to load the plugin.
+* Drag the column heading **choice** to the box labeled **drop attribute here**.
+Default test results appear. 
+* In the blue strip at the bottom, explore changing the various controls.
+For example, click the `A` button to change the choice. 
+Click the `≠` button to make the test one-sided and notice how the p-value changes. 
+Change the confidence level for the CI.
+* For even more fun, use the menu to change the test 
+from a test of proportions to a goodness-of-fit test. 
+See if you can figure out how that works. 
+
+::: {.column-page-right}
+<script>
+    const theURL01 = "https://codap.concord.org/releases/latest/static/dg/en/cert/index.html#shared=https%3A%2F%2Fcfm-shared.concord.org%2FmkOzdW0WOvWAFOP5whag%2Ffile.json";
+    awash.liveDemoAt(theURL01);
+</script>
+:::
+
+Our result, with a p-value of about 0.32, is disappointing.
+It's _quite_ plausible that,
+if the race were actually tied, 
+we could get a result like the one we got,
+with 55 (or more) voters supporting candidate A.
+
+Much of the rest of this guide explores that problem and how to address it.
+
+### More things to do
+
+If you are new to CODAP, you should also learn how to make graphs:
+
+* Click the **Graph** tool to make an empty graph.
+You should see 100 points scattered across the graph area. 
+* Drag **choice** to an axis of the graph and drop it. 
+The points organize themselves into a dot plot.
+* Explore the "ruler" palette attached to the graph. 
+Use it to show counts and percents.
+* Explore the other palettes attached to the graph.
+See if you can make a bar chart in a different color.

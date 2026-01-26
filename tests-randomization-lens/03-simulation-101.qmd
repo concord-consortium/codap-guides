@@ -1,0 +1,135 @@
+---
+title: "Simulation 101"
+---
+
+```{=html}
+    <script src="src/awash-functions.js"></script>
+```
+
+Here we might as well quote from the paper itself:
+
+> The distribution of _p_-values we just saw is interesting, 
+but we only had a few cases to plot, one per student or one per group. 
+In this activity, 
+we’ll get as many as we like.
+
+> To do that, we need a source for the data. In traditional frequentist tests and estimates, 
+we assume that the values we’re looking at are normally distributed, 
+and our best estimates for the center and spread of our distribution are the mean and sample standard deviation. 
+If we look just at sample A, we get the parameters in this table:
+
+
+|        | mean height | SD height | n  |
+|--------|------------:|----------:|---:|
+| Males  | 142.06   |  7.98     |   38  |
+| Females  | 144.12   |   7.74    |    30  |
+| Both    |  142.97   |   7.89     |   68  |
+
+: Values from sample A
+
+The plan, then, is to simulate data using normal distributions with these parameters. 
+We will use the formulas given in the paper:
+
+| attribute    | formula       |
+|--------------|---------------|
+|  Sex         | `caseIndex <= 38 ? "Male" : "Female"` |
+|  Height      | `Sex = "Male" ? randomNormal(142.06, 7.98) : randomNormal(144.12, 7.74)` |
+
+Figure out why these formulas work, then implement them in the live demo below.
+In that CODAP document, we have already made 68 (empty) cases and the `Height` and `Sex` attributes.
+You need to enter the formulas:
+
+1. Click on `Sex` and choose **Edit Formula** from the menu that appears.
+1. Enter the formula from above: `caseIndex <= 38 ? "Male" : "Female"`.
+Cut and paste works fine.
+Note: Unlike in a spreadsheet, the formula does not begin with an equals sign. 
+(It's in the formula editor window, but it's small.)
+1. Click **Apply** to close the editor. Notice how the column fills with values.
+They're all `Male` up to row 38, then they switch.
+1. Do the same for the `Height` attribute, using the correct formula---the one
+that starts with `Sex = "Male" ? `.
+1. Make a graph of `Height` vs `Sex`, and show the mean heights on the graph. 
+Are the simulated girls taller? 
+
+::: {.column-page-right}
+<script>
+    const theCode = "i43H74NQd1nSXjMSjyLd";
+    awash.liveFromCode(theCode);
+</script>
+:::
+
+Now we have simulated data that should have the same underlying character as that first sample we drew, sample A.
+We should do that _t_-test!
+
+1. Go to **Plugins > Statistical Inference** and get **Testimate**.
+1. Drag the attributes in so that `Sex` is predicting `Height`. 
+1. Use the menu to tell `testimate` to test the difference of means.
+1. Change the test to give a positive `diff` and to be one-sided.
+Look at the results. 
+1. Now rerandomize the data: in the Data ("ruler") palette, choose **Rerandomize All**.
+The values change, and so do the test results. 
+
+We could emit these one at a time, but of course `testimate` can make this easier.
+
+6. At the bottom of the test, instead of **emit these results**, choose **rerandomizing**.
+1. Press **rerandomize and emit 10x**. Ten new test results appear.
+1. Make a graph of `pValue`. 
+1. Add more cases, prudently, up to a total of a few hundred,
+observing how the graph updates. 
+
+The next figure shows some typical results. 
+Notice that the distribution is heavier for low values of `pValue`. 
+That is, more than 5% of the cases have `pValue` < 0.05.
+
+![200 sample _p_-values. We've added some movable values and counts.](art/guide-004-200-results-n=68.png)
+
+To make something like the paper's Figure iii, 
+make an additional graph showing the distribution of `diff`.
+This can be a little tricky because of screen space,
+but remember that you can make the table very short,
+and minimize the `testimate` plugin.
+
+A great question for students:
+
+* 30 out of the 200 cases have a _p_-value greater than 0.5. 
+What do they have in common?
+(In those samples, the mean height for males is greater than that for females.)
+
+
+## Discussion: what does this mean?
+
+But still: suppose that the mean of the girls' height is in fact greater than that of the boys.
+In our simulation, this is the case: the means of the underlying distributions
+are designed that way, in the formula that determines `Height`. 
+
+Now suppose we don't know that for sure, 
+so we decide to do a study with 68 cases to see whether that's true. 
+About 3/4 of the time, we would conclude that we don't have enough evidence to 
+confidently confirm that conjecture. 
+
+Let's look at this a different way. We'll spin out a brief fantasy.
+
+There's only one study, one sample. 
+There is no group of people carefully replicating each others' studies.
+In a universe where the researcher gets a value like $p = 0.023$, 
+they are happy and they publish their study and they get more grant funding.
+
+But in a universe where it turns out that $p = 0.116$, the project comes to an end.
+Maybe there's a minor publication, but maybe the next proposal gets passed up.
+
+But that difference has nothing to do with the skill of the researcher.
+It's just the luck of the draw: which sample you got.
+
+We need to find a way to do studies where you're more likely to get the same result
+no matter which sample you happen to get.
+That's the basic idea behind the power of a test.
+As the paper points out, the power of a test---the chance that, if the 
+effect is as you conjecture, you will get a significant result---depends on a number 
+of factors, in particular:
+
+* The conjecture, namely, the actual effect you think is present.
+In this case, it's the difference in means, but also involves their spreads; and
+* The sample size.
+
+You may not be free to change the conjecture, but you can surely change the sample size.
+And that's what comes in the next lesson.

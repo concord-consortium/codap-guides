@@ -1,0 +1,96 @@
+---
+title: "2: Simulating 100 voters"
+---
+
+```{=html}
+    <script src="src/awash-functions.js"></script>
+```
+
+In Figure 2, the paper shows the "Binomial Simulator"
+and how you can use it to simulate the null hypothesis 
+in our context of polling 100 people.
+
+The next live example lets you do this yourself using the Binomial Simulator. 
+
+::: {.column-margin}
+![Use this setup for the Binomial Simulator.](art/BinSimSetup.png)
+:::
+* Change the values under **Settings** and **Vocabulary**
+to match the values in the paper (also in the figure at right!)
+* Make sure the paragraph at the top makes sense. 
+* Click **Engage** to run the 400 polls.
+A table appears with the poll results. 
+* Make a graph of `A` to see the distribution of results.
+* In the ruler palette, create a movable value.
+Move it to between 54 and 55.
+* Show counts and percents (ruler palette, right?). 
+
+This gives you an empirical probability that,
+given the null hypothesis,
+you could get a poll result of 55 or higher for a choice of `A`. 
+
+::: {.column-page-right}
+<script>
+    const theURL02 = "https://codap.concord.org/releases/latest/static/dg/en/cert/index.html#shared=https%3A%2F%2Fcfm-shared.concord.org%2FTSuzwiinbN2XuZNmnq4W%2Ffile.json";
+    awash.liveDemoAt(theURL02);
+</script>
+:::
+
+::: {.column-margin}
+![The minimize button.](art/minimize.png)
+:::
+
+Of course, you can explore further!
+
+* If you need more space, you can minimize a component (such as the Binomial Simulator itself) by pressing the **–** button on the right end of its title bar. 
+* How does that empirical value (about 18%) correspond to the formal test of
+proportions we did in the previous section? 
+(Hint: it's a one-sided test.)
+* Make another movable value and use it to do an empirical two-sided test.
+* Change the probability that a voter chooses `A` and collect more data.
+Oh, no! Now both polls are in the same graph.
+  * To separate them, drag `trueP` to the _other_ axis of the graph.
+  * `TrueP` is being treated as numeric. 
+  To fix that, click on its graph axis label and choose 
+  **Treat as categorical** from the menu that appears.
+
+Want to learn more about this simulator and probability issues?
+[Here is a chapter about it in _Awash in Data_](https://codap.xyz/awash/15.10-binomial.html)
+
+### Bigger exploration: sample size
+
+Figure 3 in the paper shows what happens as you increase the sample size, 
+that is, the size of the poll. 
+That's a bigger exploration, which you can do in the space above.
+
+Although this task is not simple, and this is not a CODAP class, 
+you can still figure this out. 
+Don't hesitate to use CODAP help or [Awash in Data](https://concord.org/awashindata)
+to learn more.
+
+Here are some hints:
+
+
+* You can refresh the page, or delete all the cases, to start fresh.
+* Collect data for polls with 100, 400, and 1600 people each. 
+Do those polls using the simulator!
+* Now, if you graph `A`, 
+the comparison will be hard because you're plotting the _number_
+or people who choose `A` rather than the _proportion_.
+Therefore you need a new column for the proportion (`propA` in the paper).
+
+  * Click on the data table and hover near the upper right.
+  Notice the gray circle with the plus sign. 
+  Click it to make a new column.
+  * Call it `PropA` or whatever you want.
+  * Click on the new name of the attribute in the table to make a menu appear.
+  Choose **Edit Formula…**. 
+  * Enter a formula for the proportion. A good one is `A / (A + B)`.
+  * Now you can graph proportions.
+  Drag `PropA` to replace `A` on your graph. 
+  They're all mixed together. 
+* To separate these polls, 
+put the size of the poll (which is `choices`) on the _other_ axis.
+  * Don't forget to treat `choices` as categorical!
+* You can make box plots using the ruler palette.
+

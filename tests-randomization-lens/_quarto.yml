@@ -1,0 +1,35 @@
+project:
+  type: website
+
+#  reference-location: margin
+#  citation-location: margin
+
+website:
+  title: "Traditional tests through a randomization lens"
+  page-navigation: true
+
+  sidebar:
+    collapse-level : 1
+    style: "floating"
+    search: true
+    contents:
+      - href: index.qmd
+        text: Home
+      - href: 01-first-steps.qmd
+        text: 1. First steps
+      - href: 02-results-as-data.qmd
+        text: 2. Results as data
+      - href: 03-simulation-101.qmd
+        text: 3. Simulation 101
+      - href: 04-sample-size.qmd
+        text: 4. Sample size
+      - about.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+
+

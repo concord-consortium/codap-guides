@@ -1,0 +1,21 @@
+---
+title: "About this site"
+---
+
+This site accompanies a journal article in _Teaching Statistics_ by Karin Binder and Tim Erickson.
+
+Here is the official citation:
+
+Erickson, T. and Binder, K. 2026. 
+Traditional tests through a randomization lens: treating p-values as data with CODAP.
+_Teaching Statistics_. xxx
+
+We use CODAP software throughout this guide, and the `Testimate` plugin. 
+For more information, see:
+
+* [CODAP's home page](https://codap.concord.org)
+* [_Awash in Data_](https://concord.org/awashindata), an e-book with lots of information about CODAP.
+* [A guide to testimate](https://codap.xyz/guides/testimate/000-index.html)
+
+This site was created using Quarto. 
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.

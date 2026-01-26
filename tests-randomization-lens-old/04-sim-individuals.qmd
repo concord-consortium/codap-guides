@@ -1,0 +1,140 @@
+---
+title: "4: The road to power: Simulating individual voters in the polling"
+---
+
+```{=html}
+    <script src="src/awash-functions.js"></script>
+```
+
+In the previous simulation, we had a static, constant dataset called **poll**, 
+where candidate A was ahead 55–45 in a poll of 100 voters.
+
+Now we'll change that.
+
+We'll still have a poll of 100 voters, but instead of being a static A or B,
+each one has a 55% chance of supporting candidate A.
+That is, we have a model in which the population proportion is 0.55,
+and we will sample from that.
+
+::: {.callout-tip}
+## Didn't we do this already?
+
+Yes, in a way!
+
+When we used the Binomial Simulator, we simulated individual voters and gave them
+each a probability that they would support candidate A.
+And we could repeat that poll many times to see how the results vary.
+
+The _conceptual_ difference this time is that, 
+last time we used the simulator to model the null hypothesis 
+that the probability was 0.50.
+This time, we're simulating the sample making an assumption
+about the true underlying probability, and then using
+the test to compare that to the null.
+
+The _mechanical_ difference this time is that instead of (for example)
+looking at a graph of the different proportions from different
+runs of the simulator, we will now feed the random-sample results 
+into a traditional test of proportion,
+and see how the _test_ results vary.
+:::
+
+We'll do that sampling repeatedly, just as we do if we're teaching randomization-based inference. 
+But now, we'll perform the traditional test of proportion each time to see if our poll has 
+_detected_ the fact that the true proportion is greater than 50%.
+
+We have to set up a few things in CODAP. 
+This is what we've done to prepare the live demo below:
+
+* We made a new table, **poll2**, with 100 cases.
+* We made the **choice** attribute, with formula `random() < 0.55 ? "A" : "B"`.
+* We brought in **testimate** and made a test of proportion.
+
+There is a new "emit" option at the bottom of the test, which you will see.
+This appears because there is randomness in the thing you're testing. 
+
+Here's what to do:
+
+* Inspect the test to see the sample proportion (should be near 0.55, but probably not exactly)
+* Click on the table and go to its ruler palette.
+* Choose **Rerandomize All** and see how the test changes.
+* Let's record this re-randomized data. 
+Click the **rerandomizing** option at the bottom of the test.
+Additional stuff appears.
+* Enter **400** into the box for how many times to repeat. 
+When you press **enter**, the button that precedes it changes to match.
+* Press the button to do 400 tests, each one a new random sample!
+* Graph the proportions (`prop`).
+You should see the distribution centered at about 0.55. 
+
+::: {.column-page-right}
+<script>
+    const theURL06 = "https://codap.concord.org/app/static/dg/en/cert/#shared=https%3A%2F%2Fcfm-shared.concord.org%2F0BjVAxYm1o7e0FwniJYZ%2Ffile.json";
+    awash.liveDemoAt(theURL06);
+</script>
+:::
+
+::: {.column-margin}
+![From Figure 6. We want to make colors and shading!](art/sim55-fig6.png)
+:::
+
+Figure 6 in the paper (also at right) has additional features.
+Here's how to make them:
+
+* Make a new column in **tests and estimates** (gray circle with the plus sign in the table, remember?)
+and call it `det` for "detection."
+* Give it this formula: `P < 0.05`. 
+It will be `true` for the "significant" results. 
+* Drag `det` and drop it in the middle of the graph.
+This creates a legend at the bottom. 
+* Create two movable values and show percentages.
+* Move one value to separate the detections from the rest.
+* Move the other to about 0.4; that's the lower critical value for the proportion. You probably don't have any points outside that range.
+
+Now we can see, with our N = 100 poll,
+how likely it would be to detect
+a difference from 0.50 even if we were in fact ahead 55–45.
+The answer? We'd only detect it between 15 and 20% of the time, 
+depending on our random samples...and only for samples that had 60 or more voters supporting A. 
+
+This is a great example of what we call the *power* of a test. 
+In this case, it's about 0.16, the probability that, if the reality
+is that candidate A will receive 55% of the vote,
+a poll of 100 voters will show a significant result in their favor.
+
+This is terrible, and shows that a poll of only 100 people 
+is nearly useless. 
+But it provides a good example of power.
+
+Two more things to note:
+
+1. The non-detections (84-ish percent of the cases) are Type II errors.
+They failed to reject the null hypothesis even though it was false.
+1. This example, like all power calculations, depends on at least two 
+things: (a) the sample size, which we will address shortly, 
+and (b) the underlying "truth" you are assuming you are trying to detect. 
+In this case, we assumed that we had 55% of the vote.
+We had to assume _something_ in order to create the polls we wanted to study.
+
+The paper goes on to show (in Figure 7) why getting 1000 people 
+has much more power. 
+Here is Figure 7 from the paper:
+
+![Figure 7 from the paper. Notice how, with 1000 in the sample, 91% of the results show a "detection."](art/sim55-fig7.png){width=80% fig-align="center"}
+
+You now know enough to create this figure on your own 
+based on the one you made above. 
+Some hints:
+
+* To add an additional 900 cases to the source data,
+click in the **index** column on the left to get a suitable menu.
+* Simulate 900 more tests with the larger sample size.
+This may take a while!
+* Put `N` on the vertical axis.
+* Again, place one movable value between the purple and orange points in each 
+graph.
+* Place the other one in the same spot you see in the figure above.
+
+Here is the payoff paragraph from the paper:
+
+> What a difference! With 1000 voters in our sample, we apparently have a 91% chance of detecting our lead---provided that the true, underlying lead is 55–45. What made the change? In the graph, we can see it: the distribution of sample proportions has narrowed: everything is closer to 0.55. At the same time, the range of proportions that result in detections has similarly narrowed, but is centered on 0.50…so the overlap is much less.

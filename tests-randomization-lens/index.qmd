@@ -1,0 +1,72 @@
+---
+title: "Traditional tests through a randomization lens"
+---
+
+```{=html}
+    <script src="src/awash-functions.js"></script>
+```
+
+In this site, you can use CODAP to explore some of the datasets and techniques we describe in
+a journal article from _Teaching Statistics_ by me, Tim Erickson,
+and my colleague, Karin Binder.
+
+Although this guide is designed to accompany the article, 
+you don't have to read the paper to use it. 
+The paper gives lots of background and explanation 
+missing from this guide.
+On the other hand, this guide lets you actually do the things
+we talk about in the paper.
+
+The main idea of the paper is this: we like using randomization-based techniques
+to teach about statistical inference.
+But sometimes, you just have to teach traditional parametric techniques,
+things like tests of proportion, $t$-tests, or chisquare. 
+
+The innovation in the paper, and implemented in this guide,
+is that we can use the "feel" of randomization and that style of exploration
+to illuminate the nature of the old, musty tests.
+We find that these explorations help us better understand some of the 
+important issues in hypothesis testing,
+and also uncover some of its subtleties.
+
+### About CODAP
+
+CODAP, if you don't already know, is the 
+**C**ommon **O**nline **D**ata **A**nalysis **P**latform,
+designed and built by [The Concord Consortium](https://concord.org).
+It's aimed more or less at the high-school level, though it has been used
+by students and teachers from the primary grades well into the university. 
+
+It's completely free. It runs in your browser. It's open-source. 
+[Here is its home page](https://codap.concord.org)
+where you can learn a lot more.
+
+CODAP is mostly about exploratory data analysis (EDA) or randomization,
+but with the `testimate` plugin, you can do traditional tests.
+
+For a general introduction to CODAP, 
+use CODAP help or any number of online resources. One of these that incudes using CODAP to 
+learn some of the fundamentals of data science, 
+is Tim Erickson's online ebook, [Awash in Data](https://concord.org/awashindata){target="_blank"}.
+
+CODAP experience is useful for these lessons, 
+but not strictly necessary. 
+
+### About using this guide
+
+The links at left will take you to short lessons
+about how to do the analyses in the paper.
+You are currently at "Home";
+the first lesson is about "Polling," 
+and will show you how we made Figure 1.
+
+These short lessons will give you a taste of the kinds of things
+you might be able to investigate and explore using CODAP or other 
+simulation and statistical platforms. 
+
+They are certainly not comprehensive! 
+It was really only since the creation of `testimate` that we have been able to 
+experiment easily with this approach,
+and easily create graphs that challenge our understanding of traditional tests. 
+We encourage readers to explore on their own and find new, even better examples!
+

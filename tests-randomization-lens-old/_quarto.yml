@@ -1,0 +1,37 @@
+project:
+  type: website
+
+#  reference-location: margin
+#  citation-location: margin
+
+website:
+  title: "Traditional tests through a randomization lens"
+  page-navigation: true
+
+  sidebar:
+    collapse-level : 1
+    style: "floating"
+    search: true
+    contents:
+      - href: index.qmd
+        text: Home
+      - href: 01-polling.qmd
+        text: 1. Polling
+      - href: 02-sim100.qmd
+        text: 2. Simulating 100 voters
+      - href: 03-repeat-trad.qmd
+        text: 3. Repeating tests
+      - href: 04-sim-individuals.qmd
+        text: 4. The road to power
+      - href: 05-random-normals.qmd
+        text: 5. Random normals
+      - about.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+
+

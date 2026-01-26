@@ -1,0 +1,86 @@
+---
+title: "Changing the sample size in simulation"
+---
+
+```{=html}
+    <script src="src/awash-functions.js"></script>
+```
+
+Figure jjj in the paper is really cool. 
+How do you make it?
+
+We'll simply do what we did in the last lesson repeatedly,
+but with larger sample sizes.
+To do it efficiently in CODAP requires some care,
+but we'll step you through it here.
+
+In the live demo below, we've already collected 68 cases,
+as we did before.
+We're using the formulas using means and spreads from our Sample `A`;
+you may be using formulas from your own example sample. 
+
+We've also used our CODAP skills to make things fit and
+to enhance the graph:
+
+* We shrank and overlapped the tables.
+Because they're offset, you can click to easily switch between
+them (**simulated heights** and **tests and estimates**).
+* Before that, we moved the relevant attributes (`n` and `pValue` in the **tests and estimates** table)
+to the left, so you don't have to scroll.
+* We scooted the plugin over to the right.
+It takes up a lot of space, but you will need the "export" buttons at the bottom.
+When you're just looking at graphs, 
+you can minimize the plugin by selecting it and clicking the minus sign in its upper right.
+* By the way, you can always recover hidden or minimized objects using the **Tiles**
+button on the toolbar. 
+* We made the graph wider for clarity.
+* We added a **Movable value** ("Data" palette, looks like a ruler, look at the bottom of that menu)
+and dragged it to 0.05. 
+If you can't get exactly 0.05, just get close enough!
+* We used that same menu to display **Counts**.
+
+Here's how to make that figure that shows the effect of sample size.
+The basic plan is:
+* Increase the sample size
+* Fix the `Sex` formula to adjust for the new size
+* Collect 200 test results
+* Repeat until we see about 80% (160 cases) of cases with $p < 0.05$.
+
+We will also set the graph to show each new sample size.
+Here we go!
+
+* Select the source data table (**simulated heights**).
+* Click on a case number to get a menu and choose **Insert Cases...**.
+* Add 32 cases (to make 100 because we already have 68).
+* Click `Sex` to edit the formula. 
+Change it so that you get `Male` if the `caseIndex` is less than or equal to 50.
+* In `testimate`, at the bottom, select **rerandomizing** and make sure you will 
+be emitting 200 new cases. 
+* Click the button! 
+You can see the case count increasing in the **tests and estimates** table,
+and new points appear in the graph.
+
+
+::: {.column-page-right}
+<script>
+    const theCode = "G2pGne3kRkgyETrlLJwy";
+    awash.liveFromCode(theCode);
+</script>
+:::
+
+The problem is that the 68s and the 100s are all mixed together.
+
+* Drag `n` from **tests and estimates** to the _vertical_ axis of the graph.
+Sadly, you get a useless scatter plot because the points pile up in 68 and 100.
+Easy fix...
+* Click the `n` in the vertical axis and choose **Treat as Categorical** from the menu.
+
+Oh boy! We now see the two distributions and can compare.
+
+Now it's just "lather, rinse, repeat":
+
+* Increase the sample size
+* Change the `Sex` formula so you get half males
+* Perform 200 more tests on your randomized data.
+
+Continue as long as you wish, but do try to get 80% "significant."

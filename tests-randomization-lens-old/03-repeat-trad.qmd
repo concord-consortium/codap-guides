@@ -1,0 +1,86 @@
+---
+title: "3: Repeating traditional tests"
+---
+
+```{=html}
+    <script src="src/awash-functions.js"></script>
+```
+
+
+In Figures 4 and 5 in the paper, we look again at our 55–45 poll from before,
+doing tests of proportion to see how the test behaves if 
+we change the hypothesized proportion.
+
+::: {.callout-tip}
+## Context relief
+
+Just in case you're losing traction, let's regroup a bit.
+
+Candidates A and B are locked in a bitter struggle.
+We're working for candidate A.
+We did a poll of 100 people and 55 of them prefer candidate A.
+We're thrilled---but should we be?
+
+We began by using the Binomial Simulator to discover that, 
+if the true underlying proportion of voters that
+prefer A is exactly 50%, there's still about a 16% chance 
+that we'll get a result of 55 or more. 
+
+But things with a probability of about 16% happen all the time.
+It's not rare.
+That is, it's _plausible_ that we're tied with candidate B. 
+
+Let's explore how hard it would be to get our poll result if 
+the true, underlying, fraction of voters were some other,
+different value.
+
+**Note**: instead of using one-sided (16%-ish) tests,
+the paper notes that they will use two-sided tests.
+So will we. 
+That is, we will see phrases like `(choice = A) ≠ 0.5`
+instead of `(choice = A) > 0.5`.
+Okay? 
+:::
+
+The live example below has the test already set up. 
+The hypothesized proportion is 0.5.
+Notice the p-value of about 0.32.
+
+Now we'll record the proportion and the p-value,
+change the proportion, and repeat.
+The plugin will help us. 
+Then we can graph the relationship and see what we can learn.
+
+::: {.column-margin}
+![From Figure 5. See if you can figure out how to connect the dots!](art/p-vs-value.png)
+:::
+
+* Press the **emit these results** button in **testimate** to 
+send the _test_ data out into CODAP.
+A new table appears with the test results, now appearing _as data_.
+* Note: for screen space, you will have to move things around.
+Consider minimizing the original data table (**poll**) and "shortening"
+the **testimate** object.
+* In the blue strip near the bottom, change the test proportion
+from 0.5 to 0.49 and press **tab** or **enter**. The test results change; now p = 0.23.
+* Emit that data using the button. 
+The new test results get added to the **tests and estimates** table.
+Notice that the test proportion appears under `value`. 
+* Make a graph with `value` on the horizontal axis and `P` on the vertical.
+Be sure you understand what this graph means before continuing!
+* Now add new values to the graph by changing the test proportion and 
+emitting the new test results. 
+See if you can reproduce something like the plot in Figure 5.
+(Also in the right margin.)
+* If you add connecting lines, they may be messed up!
+To fix that, sort the table: click on `value` and choose a sort option.
+
+::: {.column-page-right}
+<script>
+    const theURL05 = "https://codap.concord.org/releases/latest/static/dg/en/cert/index.html#shared=https%3A%2F%2Fcfm-shared.concord.org%2FexkK0RE8KXQzo6RwZZBz%2Ffile.json";
+    awash.liveDemoAt(theURL05);
+</script>
+:::
+
+To produce the right side of Figure 5, you need to change the vertical scale of your graph.
+To do that, grab a large number (like 0.8) on that vertical axis and drag it upwards.
