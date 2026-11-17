@@ -1,0 +1,9 @@
+---
+title: "Probability Simulation using Block Programming"
+---
+
+{{< include _awash-setup.qmd >}}
+
+This page will eventually explore probability simulation built from block programming ideas in CODAP.
+
+The purpose here is to hold a topic entry on how students can model chance events, compare runs, and develop intuition about randomness through interactive simulations.

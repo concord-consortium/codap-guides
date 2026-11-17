@@ -1,0 +1,18 @@
+---
+title: "Overview"
+---
+
+{{< include _awash-setup.qmd >}}
+
+This site will not to present a fixed sequence of steps. Instead, it is to provide a small collection of topic pages on less obvious CODAP features that may be of interest to professional audiences.
+
+Select a topic from the menu to the left to get a lesson on that topic. 
+
+The lessons will be _brief_ and will not attempt to cover every detail. 
+Instead, they will provide a starting point for further exploration of the topic in CODAP. 
+The pages will, however contain links to additional resources, including CODAP documentation and other relevant materials---especially 
+[Awash in Data](https://codap.xyz/awash),  an ebook containing lessons, tools, and strategies for learning about data science with CODAP.
+
+## Structure
+
+The site currently serves as a lightweight shell for topic entries. Each page can be developed independently and revisited as needed.

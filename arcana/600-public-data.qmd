@@ -1,0 +1,9 @@
+---
+title: "Unexpected Public Data"
+---
+
+{{< include _awash-setup.qmd >}}
+
+This page will eventually cover surprising or unusual public datasets, such as individual entries in a metro system.
+
+The purpose is to reserve a topic on how open data can be used to spark inquiry, reveal hidden structure, and invite students to investigate the world in unconventional ways.

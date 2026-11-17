@@ -1,0 +1,101 @@
+---
+title: "Data from AI"
+---
+
+{{< include _awash-setup.qmd >}}
+
+One of the first things to learn in CODAP is how to get data into the program. 
+_Awash in Data_ covers [this topic in some detail](https://codap.xyz/awash/07.20-save-import-export-share.html#import-section), 
+but it does not yet discuss the use of AI to generate or assist with data collection.
+
+You can use LLM tools such as Claude or ChatGPT to find or generate data, and import that data into CODAP.
+The overall plan is to get text in `csv` format 
+and then paste it into a CODAP data table. 
+
+Suppose we want a dataset about countries in Europe. 
+Let's do that step by step. 
+
+We can ask an LLM to generate `csv` text using a prompt such as the one in the box below: 
+
+::: {.callout-note}
+### Use this prompt
+(Press the copy icon to copy this prompt to your clipboard.
+Then paste it into your LLM window and press **Enter**.)
+
+```{.sourceCode .txt}
+Make a CSV table of countries in Europe 
+with the following columns:
+Country, Population, Area, GDP, 
+Official Language, Currency, EU Member
+```
+:::
+
+When I did this just now, my Claude window looked like this:
+
+![Claude-generated list of European countries](art/claude-europe-list.png){width=75%}
+
+Now we will insert that table into CODAP using the "live" CODAP window below.
+
+* First, press the **Copy** button in your Claude window (not the illustration above!) to copy the text---that is, the entire data table--to your clipboard. If you're using some other system, select the text and copy it manually.
+* In the CODAP window below, press the button labeled **Create New Document**.
+* Next, still in the CODAP window, click the **Tables** tool to create a new table.
+* In the menu that appears, choose **New from clipboard**, as shown in the illustration at right.
+
+::: {.column-margin}
+![Choose **New from clipboard** in CODAP](art/new-from-clipboard.png){width=80%}
+:::
+
+Shazam! The data table appears!
+
+::: {.column-page-right}
+<script>
+    awash.liveDemoAt("https://codap.concord.org/app/");
+</script>
+:::
+
+Resulting shared link: https://codap.concord.org/app/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FR3n6G7il9g251mPkOqRG%2Ffile.json
+
+
+This data table is now ready for analysis. 
+You can sort the data, create graphs, and explore relationships between the variables.
+
+You can even create new variables!
+So, for example, you could create a new variable called `GDP_per_cap` by dividing the `GDP` by the `Population`.
+
+* Click on the table header to select the table.
+* Click the gray, circular **+** button in the upper right corner of the table to add a new attribute.
+* Name it `GDP_per_cap`.
+* Click the column header for `GDP_per_cap`, and choose **Edit Formula** from the menu that appears.
+* Enter `GDP * 1000000000 / Population `  in the formula editor 
+(because our GDP was in billions) and press **Apply**.
+* Again press the column header for `GDP_per_cap`, and choose a sorting command. 
+Which country has the highest GDP per capita? Which has the lowest?
+
+Pretty cool!
+
+A caveat: of course you have to be careful about data from an LLM. 
+It may not be accurate, and it may not be up to date. 
+So check.
+
+Also, be sure to read what else the LLM tells you about the data.
+For example, Claude told me that the GDP was in billions of dollars. Whose dollars? USD. 
+
+## What's next?
+* Get data on some other topic! Make graphs! Make models!
+One idea: get the number of stories and the heights of the 100 tallest buildings. What do you predict about the relationship between these two variables?
+* You want to see the Europe data on a map? We'll do that in the [maps chapter](300-maps.qmd).
+
+
+::: {.column-page-right}
+<script>
+    /*
+    displays a CODAP doc at this "shared" URL: 
+    https://codap.concord.org/app/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FR3n6G7il9g251mPkOqRG%2Ffile.json
+
+    Note that the "code" begins after `org%2F` and ends before `%2Ffile.json`.
+    the JS function supplies the rest of the URL automatically.
+    */
+
+    awash.liveFromCode("R3n6G7il9g251mPkOqRG");
+</script>
+:::

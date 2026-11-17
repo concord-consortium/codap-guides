@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "00-overview.html",
+    "href": "00-overview.html",
+    "title": "Overview",
+    "section": "",
+    "text": "This site will not to present a fixed sequence of steps. Instead, it is to provide a small collection of topic pages on less obvious CODAP features that may be of interest to professional audiences.\nSelect a topic from the menu to the left to get a lesson on that topic.\nThe lessons will be brief and will not attempt to cover every detail. Instead, they will provide a starting point for further exploration of the topic in CODAP. The pages will, however contain links to additional resources, including CODAP documentation and other relevant materials—especially Awash in Data, an ebook containing lessons, tools, and strategies for learning about data science with CODAP."
+  },
+  {
+    "objectID": "00-overview.html#structure",
+    "href": "00-overview.html#structure",
+    "title": "Overview",
+    "section": "Structure",
+    "text": "Structure\nThe site currently serves as a lightweight shell for topic entries. Each page can be developed independently and revisited as needed."
+  },
+  {
+    "objectID": "600-public-data.html",
+    "href": "600-public-data.html",
+    "title": "Unexpected Public Data",
+    "section": "",
+    "text": "This page will eventually cover surprising or unusual public datasets, such as individual entries in a metro system.\nThe purpose is to reserve a topic on how open data can be used to spark inquiry, reveal hidden structure, and invite students to investigate the world in unconventional ways."
+  },
+  {
+    "objectID": "300-maps.html",
+    "href": "300-maps.html",
+    "title": "Maps",
+    "section": "",
+    "text": "This page will eventually discuss maps and geographic thinking in CODAP.\nThe goal is to reserve a topic slot for a conference-ready discussion of how map-based views can open up questions about location, patterns, and spatial relationships in data.\nThe live window below shows the data table of European countries that we generated on the Data from AI page."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Arcana",
+    "section": "",
+    "text": "Arcana is a collection of short topic pages highlighting unusual or underappreciated features in CODAP."
+  },
+  {
+    "objectID": "index.html#featured-topics",
+    "href": "index.html#featured-topics",
+    "title": "Arcana",
+    "section": "Featured topics",
+    "text": "Featured topics\n\nOverview\nData from AI\nTrees with Arbor\nMaps\nProbability Simulation using Block Programming\nMore Advanced Data Moves\nUnexpected Public Data\nEmergent Behavior from Automata\nMultiplayer Data Science Games\n\nThis site is intentionally structured as a set of topic entries rather than a required sequence. Each page will eventually hold a conference-ready discussion of a specific CODAP feature or workflow."
+  },
+  {
+    "objectID": "800-multiplayer-data-games.html",
+    "href": "800-multiplayer-data-games.html",
+    "title": "Multiplayer Data Science Games",
+    "section": "",
+    "text": "This page will eventually discuss multiplayer data games that explore civic responsibility and justice.\nThe idea is to reserve a topic slot for a conference-ready discussion of collaborative, game-like data activities that connect statistical reasoning to social and civic questions."
+  },
+  {
+    "objectID": "500-advanced-data-moves.html",
+    "href": "500-advanced-data-moves.html",
+    "title": "More Advanced Data Moves",
+    "section": "",
+    "text": "This page will eventually discuss more advanced data operations such as joining datasets.\nThe topic is meant to hold a place for a conference-ready explanation of how CODAP supports more complex data wrangling and the conceptual challenges that come with combining information from multiple sources."
+  },
+  {
+    "objectID": "100-arc-ai-data.html",
+    "href": "100-arc-ai-data.html",
+    "title": "Data from AI",
+    "section": "",
+    "text": "One of the first things to learn in CODAP is how to get data into the program. Awash in Data covers this topic in some detail, but it does not yet discuss the use of AI to generate or assist with data collection.\nYou can use LLM tools such as Claude or ChatGPT to find or generate data, and import that data into CODAP. The overall plan is to get text in csv format and then paste it into a CODAP data table.\nSuppose we want a dataset about countries in Europe. Let’s do that step by step.\nWe can ask an LLM to generate csv text using a prompt such as the one in the box below:\nWhen I did this just now, my Claude window looked like this:\nNow we will insert that table into CODAP using the “live” CODAP window below.\nShazam! The data table appears!\nResulting shared link: https://codap.concord.org/app/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FR3n6G7il9g251mPkOqRG%2Ffile.json\nThis data table is now ready for analysis. You can sort the data, create graphs, and explore relationships between the variables.\nYou can even create new variables! So, for example, you could create a new variable called GDP_per_cap by dividing the GDP by the Population.\nPretty cool!\nA caveat: of course you have to be careful about data from an LLM. It may not be accurate, and it may not be up to date. So check.\nAlso, be sure to read what else the LLM tells you about the data. For example, Claude told me that the GDP was in billions of dollars. Whose dollars? USD."
+  },
+  {
+    "objectID": "100-arc-ai-data.html#whats-next",
+    "href": "100-arc-ai-data.html#whats-next",
+    "title": "Data from AI",
+    "section": "What’s next?",
+    "text": "What’s next?\n\nGet data on some other topic! Make graphs! Make models! One idea: get the number of stories and the heights of the 100 tallest buildings. What do you predict about the relationship between these two variables?\nYou want to see the Europe data on a map? We’ll do that in the maps chapter."
+  },
+  {
+    "objectID": "200-arc-arbor.html",
+    "href": "200-arc-arbor.html",
+    "title": "Trees with Arbor",
+    "section": "",
+    "text": "This page will eventually host a written discussion of Arbor and classification-tree thinking in CODAP.\nAt this stage, the site only reserves the topic so that future conference material can be added without needing to reorganize the structure."
+  },
+  {
+    "objectID": "400-probability-simulation.html",
+    "href": "400-probability-simulation.html",
+    "title": "Probability Simulation using Block Programming",
+    "section": "",
+    "text": "This page will eventually explore probability simulation built from block programming ideas in CODAP.\nThe purpose here is to hold a topic entry on how students can model chance events, compare runs, and develop intuition about randomness through interactive simulations."
+  },
+  {
+    "objectID": "700-automata.html",
+    "href": "700-automata.html",
+    "title": "Emergent Behavior from Automata",
+    "section": "",
+    "text": "This page will eventually describe automata and emergent behavior, including traffic simulations and related systems.\nThe topic is intended as a placeholder for a discussion of how local rules can produce larger patterns, and how students can investigate such systems in CODAP."
+  }
+]

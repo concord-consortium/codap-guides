@@ -1,0 +1,26 @@
+```{=html}
+    <script src="src/awash-functions.js"></script>
+```
+
+---
+title: "Arcana"
+---
+
+{{< include _awash-setup.qmd >}}
+
+Arcana is a collection of short topic pages highlighting unusual or underappreciated features in CODAP.
+
+## Featured topics
+
+- [Overview](00-overview.qmd)
+- [Data from AI](100-arc-ai-data.qmd)
+- [Trees with Arbor](200-arc-arbor.qmd)
+- [Maps](300-maps.qmd)
+- [Probability Simulation using Block Programming](400-probability-simulation.qmd)
+- [More Advanced Data Moves](500-advanced-data-moves.qmd)
+- [Unexpected Public Data](600-public-data.qmd)
+- [Emergent Behavior from Automata](700-automata.qmd)
+- [Multiplayer Data Science Games](800-multiplayer-data-games.qmd)
+
+This site is intentionally structured as a set of topic entries rather than a required sequence. 
+Each page will eventually hold a conference-ready discussion of a specific CODAP feature or workflow.

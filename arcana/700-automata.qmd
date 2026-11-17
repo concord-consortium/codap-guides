@@ -1,0 +1,9 @@
+---
+title: "Emergent Behavior from Automata"
+---
+
+{{< include _awash-setup.qmd >}}
+
+This page will eventually describe automata and emergent behavior, including traffic simulations and related systems.
+
+The topic is intended as a placeholder for a discussion of how local rules can produce larger patterns, and how students can investigate such systems in CODAP.

@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Arcana"
+  description: "A collection of short topics on less common CODAP features."
+  sidebar:
+    style: "docked"
+    search: true
+    contents:
+      - text: "Home"
+        href: index.qmd
+      - text: "Overview"
+        href: 00-overview.qmd
+      - text: "Data from AI"
+        href: 100-arc-ai-data.qmd
+      - text: "Trees with Arbor"
+        href: 200-arc-arbor.qmd
+      - text: "Maps"
+        href: 300-maps.qmd
+      - text: "Probability Simulation"
+        href: 400-probability-simulation.qmd
+      - text: "Advanced Data Moves"
+        href: 500-advanced-data-moves.qmd
+      - text: "Unexpected Public Data"
+        href: 600-public-data.qmd
+      - text: "Emergent Behavior"
+        href: 700-automata.qmd
+      - text: "Data Science Games"
+        href: 800-multiplayer-data-games.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    code-copy: true
+
+editor: visual
+

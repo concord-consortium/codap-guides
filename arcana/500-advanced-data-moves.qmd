@@ -1,0 +1,9 @@
+---
+title: "More Advanced Data Moves"
+---
+
+{{< include _awash-setup.qmd >}}
+
+This page will eventually discuss more advanced data operations such as joining datasets.
+
+The topic is meant to hold a place for a conference-ready explanation of how CODAP supports more complex data wrangling and the conceptual challenges that come with combining information from multiple sources.

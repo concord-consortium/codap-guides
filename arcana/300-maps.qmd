@@ -1,0 +1,25 @@
+---
+title: "Maps"
+---
+
+{{< include _awash-setup.qmd >}}
+
+This page will eventually discuss maps and geographic thinking in CODAP.
+
+The goal is to reserve a topic slot for a conference-ready discussion of how map-based views can open up questions about location, patterns, and spatial relationships in data.
+
+The live window below shows the data table of European countries that we generated on the [Data from AI](100-arc-ai-data.qmd) page.
+
+::: {.column-page-right}
+<script>
+    /*
+    displays a CODAP doc at this "shared" URL: 
+    https://codap.concord.org/app/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FR3n6G7il9g251mPkOqRG%2Ffile.json
+
+    Note that the "code" begins after `org%2F` and ends before `%2Ffile.json`.
+    the JS function supplies the rest of the URL automatically.
+    */
+
+    awash.liveFromCode("R3n6G7il9g251mPkOqRG");
+</script>
+:::

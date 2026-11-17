@@ -1,0 +1,9 @@
+---
+title: "Multiplayer Data Science Games"
+---
+
+{{< include _awash-setup.qmd >}}
+
+This page will eventually discuss multiplayer data games that explore civic responsibility and justice.
+
+The idea is to reserve a topic slot for a conference-ready discussion of collaborative, game-like data activities that connect statistical reasoning to social and civic questions.

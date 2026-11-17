@@ -1,0 +1,10 @@
+---
+title: "Trees with Arbor"
+---
+
+{{< include _awash-setup.qmd >}}
+
+This page will eventually host a written discussion of Arbor and classification-tree thinking in CODAP.
+
+At this stage, the site only reserves the topic so that future conference material can be added without needing to reorganize the structure.
+
