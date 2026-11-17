@@ -147,7 +147,17 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#make-a-boundary-attribute" id="toc-make-a-boundary-attribute" class="nav-link active" data-scroll-target="#make-a-boundary-attribute">Make a boundary attribute</a></li>
+  <li><a href="#make-the-map" id="toc-make-the-map" class="nav-link" data-scroll-target="#make-the-map">Make the map</a></li>
+  <li><a href="#categorical-attributes-work-too" id="toc-categorical-attributes-work-too" class="nav-link" data-scroll-target="#categorical-attributes-work-too">Categorical attributes work too</a></li>
+  <li><a href="#maps-are-linked-to-everything-else" id="toc-maps-are-linked-to-everything-else" class="nav-link" data-scroll-target="#maps-are-linked-to-everything-else">Maps are linked to everything else</a></li>
+  <li><a href="#whats-next" id="toc-whats-next" class="nav-link" data-scroll-target="#whats-next">What’s next?</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content page-columns page-full" id="quarto-document-content">
@@ -170,13 +180,52 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
     <script src="src/awash-functions.js"></script>
-<p>This page will eventually discuss maps and geographic thinking in CODAP.</p>
-<p>The goal is to reserve a topic slot for a conference-ready discussion of how map-based views can open up questions about location, patterns, and spatial relationships in data.</p>
-<p>The live window below shows the data table of European countries that we generated on the <a href="./100-arc-ai-data.html">Data from AI</a> page.</p>
+<p>Some data is about <em>places</em>. When it is, a map can show patterns that a table or a graph will hide. CODAP can make maps in two ways:</p>
+<ul>
+<li><strong>Points</strong>, if your data has <code>latitude</code> and <code>longitude</code> attributes.</li>
+<li><strong>Shapes</strong> (such as countries or states) if your data has a <em>boundary</em> attribute.</li>
+</ul>
+<p>We’ll do the second one here, using the table of European countries that we made on the <a href="./100-arc-ai-data.html">Data from AI</a> page. It’s already loaded into the live CODAP window below.</p>
+<section id="make-a-boundary-attribute" class="level2">
+<h2 class="anchored" data-anchor-id="make-a-boundary-attribute">Make a boundary attribute</h2>
+<p>CODAP knows the shapes of the world’s countries. To use them, we make a new attribute whose value is the <em>shape</em> of each country.</p>
+<ul>
+<li>Click on the table header to select the table.</li>
+<li>Click the gray, circular <strong>+</strong> button to add a new attribute. Name it <code>boundary</code>.</li>
+<li>Click the column header for <code>boundary</code>, and choose <strong>Edit Formula</strong>.</li>
+<li>Enter <code>lookupBoundary(country_boundaries, Country)</code> and press <strong>Apply</strong>.</li>
+</ul>
+<p>The <code>boundary</code> column fills with little thumbnail shapes, one for each country.</p>
+<div class="callout-tip callout callout-style-default callout-captioned">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-caption-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If a country’s boundary is blank, CODAP probably didn’t recognize the name. For example, the LLM might have written “Czech Republic” where CODAP expects “Czechia.” Fix the name in the <code>Country</code> column and the shape will appear.</p>
+</div>
+</div>
+</section>
+<section id="make-the-map" class="level2">
+<h2 class="anchored" data-anchor-id="make-the-map">Make the map</h2>
+<ul>
+<li>Drag a <strong>Map</strong> from the toolbar (or click the <strong>Map</strong> tool). CODAP finds the <code>boundary</code> attribute and draws the countries.</li>
+<li>Now drag the <code>Population</code> column header onto the map. The countries are shaded by population.</li>
+</ul>
+<p>Which countries stand out? Is that a surprise?</p>
+<p>Now try <code>Area</code>, and then <code>GDP</code>. If you made <code>GDP_per_cap</code> on the previous page, try that too. The map for GDP per capita looks very different from the map for GDP. Why?</p>
+</section>
+<section id="categorical-attributes-work-too" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="categorical-attributes-work-too">Categorical attributes work too</h2>
+<p>Drag <code>EU Member</code> onto the map. Now the colors show two categories instead of a scale. Try <code>Currency</code>. Where is the euro used? Are there EU members that don’t use it?</p>
 <div class="column-page-right">
 <script>
     /*
-    displays a CODAP doc at this "shared" URL: 
+    displays a CODAP doc at this "shared" URL:
     https://codap.concord.org/app/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FR3n6G7il9g251mPkOqRG%2Ffile.json
 
     Note that the "code" begins after `org%2F` and ends before `%2Ffile.json`.
@@ -186,8 +235,20 @@ ul.task-list li input[type="checkbox"] {
     awash.liveFromCode("R3n6G7il9g251mPkOqRG");
 </script>
 </div>
+</section>
+<section id="maps-are-linked-to-everything-else" class="level2">
+<h2 class="anchored" data-anchor-id="maps-are-linked-to-everything-else">Maps are linked to everything else</h2>
+<p>As always in CODAP, selection is shared. Click a country on the map and its row is selected in the table. Make a graph of <code>GDP</code> against <code>Population</code>, then select some points in the graph. The corresponding countries light up on the map.</p>
+</section>
+<section id="whats-next" class="level2">
+<h2 class="anchored" data-anchor-id="whats-next">What’s next?</h2>
+<ul>
+<li>CODAP also has boundaries for US states and counties: try <code>lookupBoundary(US_state_boundaries, State)</code>.</li>
+<li>Ask an LLM for data that includes <code>latitude</code> and <code>longitude</code> (say, the 50 largest cities in Europe) and see them as points on the map.</li>
+</ul>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

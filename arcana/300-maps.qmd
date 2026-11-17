@@ -4,16 +4,56 @@ title: "Maps"
 
 {{< include _awash-setup.qmd >}}
 
-This page will eventually discuss maps and geographic thinking in CODAP.
+Some data is about *places*. When it is, a map can show patterns that a table or a graph will hide.
+CODAP can make maps in two ways:
 
-The goal is to reserve a topic slot for a conference-ready discussion of how map-based views can open up questions about location, patterns, and spatial relationships in data.
+* **Points**, if your data has `latitude` and `longitude` attributes.
+* **Shapes** (such as countries or states) if your data has a *boundary* attribute.
 
-The live window below shows the data table of European countries that we generated on the [Data from AI](100-arc-ai-data.qmd) page.
+We'll do the second one here, using the table of European countries that we made on the [Data from AI](100-arc-ai-data.qmd) page.
+It's already loaded into the live CODAP window below.
+
+## Make a boundary attribute
+
+CODAP knows the shapes of the world's countries.
+To use them, we make a new attribute whose value is the *shape* of each country.
+
+* Click on the table header to select the table.
+* Click the gray, circular **+** button to add a new attribute. Name it `boundary`.
+* Click the column header for `boundary`, and choose **Edit Formula**.
+* Enter `lookupBoundary(country_boundaries, Country)` and press **Apply**.
+
+The `boundary` column fills with little thumbnail shapes, one for each country.
+
+::: {.callout-tip}
+If a country's boundary is blank, CODAP probably didn't recognize the name.
+For example, the LLM might have written "Czech Republic" where CODAP expects "Czechia."
+Fix the name in the `Country` column and the shape will appear.
+:::
+
+## Make the map
+
+* Drag a **Map** from the toolbar (or click the **Map** tool).
+CODAP finds the `boundary` attribute and draws the countries.
+* Now drag the `Population` column header onto the map.
+The countries are shaded by population.
+
+Which countries stand out? Is that a surprise?
+
+Now try `Area`, and then `GDP`.
+If you made `GDP_per_cap` on the previous page, try that too.
+The map for GDP per capita looks very different from the map for GDP. Why?
+
+## Categorical attributes work too
+
+Drag `EU Member` onto the map.
+Now the colors show two categories instead of a scale.
+Try `Currency`. Where is the euro used? Are there EU members that don't use it?
 
 ::: {.column-page-right}
 <script>
     /*
-    displays a CODAP doc at this "shared" URL: 
+    displays a CODAP doc at this "shared" URL:
     https://codap.concord.org/app/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FR3n6G7il9g251mPkOqRG%2Ffile.json
 
     Note that the "code" begins after `org%2F` and ends before `%2Ffile.json`.
@@ -23,3 +63,15 @@ The live window below shows the data table of European countries that we generat
     awash.liveFromCode("R3n6G7il9g251mPkOqRG");
 </script>
 :::
+
+## Maps are linked to everything else
+
+As always in CODAP, selection is shared.
+Click a country on the map and its row is selected in the table.
+Make a graph of `GDP` against `Population`, then select some points in the graph.
+The corresponding countries light up on the map.
+
+## What's next?
+
+* CODAP also has boundaries for US states and counties: try `lookupBoundary(US_state_boundaries, State)`.
+* Ask an LLM for data that includes `latitude` and `longitude` (say, the 50 largest cities in Europe) and see them as points on the map.

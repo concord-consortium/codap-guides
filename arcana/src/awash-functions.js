@@ -14,13 +14,11 @@ const awash = {
         console.log(`code: ${iDocCode} -> ${fullURL}`);
 
         const container = document.currentScript?.parentElement || document.body;
-        const maxWidth = Math.min(iWidth, container.clientWidth || iWidth);
 
         const iframe = document.createElement('iframe');
         iframe.src = fullURL;
-        iframe.width = `${maxWidth}px`;
+        iframe.width = `${iWidth}px`;
         iframe.height = '666px';
-        iframe.style.maxWidth = '100%';
         iframe.style.display = 'block';
         iframe.setAttribute('frameborder', 'no');
         iframe.setAttribute('scrolling', 'no');
@@ -33,13 +31,11 @@ const awash = {
 
     liveDemoAt: function (theURL, iWidth = 888) {
         const container = document.currentScript?.parentElement || document.body;
-        const maxWidth = Math.min(iWidth, container.clientWidth || iWidth);
 
         const iframe = document.createElement('iframe');
         iframe.src = theURL;
-        iframe.width = `${maxWidth}px`;
+        iframe.width = `${iWidth}px`;
         iframe.height = '666px';
-        iframe.style.maxWidth = '100%';
         iframe.style.display = 'block';
         iframe.setAttribute('frameborder', 'no');
         iframe.setAttribute('scrolling', 'no');
