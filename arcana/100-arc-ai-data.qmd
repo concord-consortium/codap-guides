@@ -53,9 +53,6 @@ Shazam! The data table appears!
 </script>
 :::
 
-Resulting shared link: https://codap.concord.org/app/#shared=https%3A%2F%2Fcfm-shared.concord.org%2FR3n6G7il9g251mPkOqRG%2Ffile.json
-
-
 This data table is now ready for analysis. 
 You can sort the data, create graphs, and explore relationships between the variables.
 

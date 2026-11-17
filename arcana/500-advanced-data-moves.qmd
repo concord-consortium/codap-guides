@@ -1,5 +1,5 @@
 ---
-title: "More Advanced Data Moves"
+title: "Joining: an advanced data move"
 ---
 
 {{< include _awash-setup.qmd >}}

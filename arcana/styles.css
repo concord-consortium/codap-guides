@@ -16,14 +16,6 @@ h1, h2, h3 {
   color: #243b53;
 }
 
-#title-block-header {
-  display: none !important;
-}
-
-main h1:first-of-type {
-  display: none !important;
-}
-
 a {
   color: #0b5fff;
   text-decoration: none;
