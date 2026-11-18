@@ -25,7 +25,7 @@
     "href": "300-maps.html",
     "title": "Maps",
     "section": "",
-    "text": "Some data are about places. When that’s the case, a map can show patterns that are invisible in a table or a graph. CODAP can make maps in two ways:\nWe’ll do the second one here, using the table of European countries that we made on the Data from AI page. It’s already loaded into the live CODAP window below."
+    "text": "Some data are about places. When that’s the case, a map can show patterns that are invisible in a table or a graph. CODAP can make maps in two ways:\nWe’ll do the second one first, using the table of European countries that we made on the data from AI page. It’s already loaded into the live CODAP window below."
   },
   {
     "objectID": "300-maps.html#make-a-boundary-attribute",
@@ -46,7 +46,7 @@
     "href": "300-maps.html#mapping-points",
     "title": "Maps",
     "section": "Mapping points",
-    "text": "Mapping points\nMapping points is even easier than dealing with areas and boundaries. But you need latitude and longitude attributes in your data. The live demo below has a table of the 290 municipalities (kommuner, sometimes translated as “counties”) in Sweden, with the latitudes and longitudes of their seats.\n\nSimply click the Map icon in the toolbar, and CODAP will use the latitude and longitude attributes to draw the points.\nDrag popSeat into the map to shade the points by population.\nUse the Layers tool to change colors and point sizes.\n\n\n\n\n\nMake a new attribute called pop_per_km2 and use a formula to compute the population density of each kommun. Plot that. Does it make sense?\nFor a good time: make another new attribute called seatFrac and compute the fraction of the kommun’s population that lives in the seat. Notice that some values are greater than one. How can that be?"
+    "text": "Mapping points\nMapping points is even easier than dealing with areas and boundaries. But you need latitude and longitude attributes in your data. The live demo below has a table of the 290 municipalities (kommuner, sometimes translated as “counties”) in Sweden, with the latitudes and longitudes of their seats.\n\n\n\n\n\n\nTip\n\n\n\nWe got these data from an LLM, who claims to have gotten it from Statistics Sweden, using the technique we described in the page on getting data using AI.\nYou will find missing values and other things that will give you pause. Vigilate ergo.\n\n\n\nSimply click the Map icon in the toolbar, and CODAP will use the latitude and longitude attributes to draw the points.\nDrag popSeat into the map to shade the points by population.\nUse the Layers tool to change colors and point sizes.\n\n\n\n\n\nMore ideas\n\nMake a new attribute called pop_per_km2 and use a formula to compute the population density of each kommun. Drag it into the map. Does it make sense?\nFor a good time: make another new attribute called seatFrac and compute the fraction of the kommun’s population that lives in the seat.\nDrag that into the map. What patterns do you see? Can you think of an explanation?\nActually make a graph of seatFrac. Notice that some values are greater than one. How can that be? (Select the three highest values and figure out what cities they are. Hmmm…)"
   },
   {
     "objectID": "index.html",
@@ -102,13 +102,55 @@
     "href": "400-probability-simulation.html",
     "title": "Probability Simulation using Block Programming",
     "section": "",
-    "text": "This page will eventually explore probability simulation built from block programming ideas in CODAP.\nThe purpose here is to hold a topic entry on how students can model chance events, compare runs, and develop intuition about randomness through interactive simulations."
+    "text": "With the CODAP plugin simmer, you can create simulations of chance events using a block programming interface. You can find it in the CODAP Plugins menu under Simulation."
   },
   {
     "objectID": "700-automata.html",
     "href": "700-automata.html",
     "title": "Emergent Behavior from Automata",
     "section": "",
-    "text": "This page will eventually describe automata and emergent behavior, including traffic simulations and related systems.\nThe topic is intended as a placeholder for a discussion of how local rules can produce larger patterns, and how students can investigate such systems in CODAP."
+    "text": "On this page, as the title suggests, we’ll explore automata—in this case, cars in a traffic simulation.\nThe simulation will NOT be in CODAP. Instead, I wrote it as a proof-of-concept: it emits data (in csv form) to the clipboard, and you can use that to get data into CODAP itself.\nThe advantage is that the programmer of the simulation doesn’t have to deal with CODAP’s data-import API at all; they only have to write to the clipboard, which is easy to do in a browser-based app.\nThen the user—you or a student—just has to know about making a table from the clipboard. While this has its limitations, it has the advantage of taking up no space in the often-crowded CODAP window.\nSo first, let’s see the cars. We will do this in a separate tab; that means you’ll have to come back to this one to paste your data into CODAP.\nDon’t get lost!\nThis is what you should do on that simulator page:\n\nPress start\nPress the car icon a few times to create cars. For now, don’t make more than about ten!\nPress the duplicate-clipboard icon to copy data to the clipboard.\nCome back to this page.\n\nIf you want to redo your data, that’s fine. Just refresh the page to start over.\nHere is the traffic simulator link.\nThe CODAP window is below. When you have data in your clipboard, do the following:\n\nIf necessary, click the Create New Document button.\nClick the Tables tool and choose New from clipboard. A data table appears with your vehicle data!\nMake a graph. Put when on the horizontal axis. (when is the time variable)\nExplore, putting various things on the vertical axis.\n\n\n\n\nLet’s look at speed in particular, and use a “grouping” data move:\n\nDrag id to the left in the table and drop it into the vertical yellow zone at the left. This “promotes” id in the hierarchy, that is, you have grouped the data by id. That means you can easily compare the behavior of different cars, since each has a unique id.\nClick id in the table and choose Edit Attribute Properties…\nSet id’s type to be categorical.\nPut speed on the vertical axis.\nDrag id into the graph. It will now act as a legend.\nIn the Measure (ruler) palette at the right of the graph, check Connecting Lines.\n\nWith this setup, what do you notice? How do you explain what’s going on?\n\nWhat effects do you see in the graph(s)? What was happening in the simulation to cause them?\nIt looks as if every car speeds up and slows down. Why?\nIf you have more than just a few cars, what happened, over time, to the maximum speed of the cars? Why would that be? (You might need to go make even more cars to see a traffic jam!)\nWhich cars cover more distance—the ones in the inside lane or the ones in the outside? (This may take a bit of experimenting to document with data!)"
+  },
+  {
+    "objectID": "300-maps.html#mapping-locations",
+    "href": "300-maps.html#mapping-locations",
+    "title": "Maps",
+    "section": "Mapping locations",
+    "text": "Mapping locations\nMapping locations—points—is even easier than dealing with areas and boundaries, but you need latitude and longitude attributes in your data. The live demo below has a table of the 290 municipalities (kommuner, sometimes translated as “counties”) in Sweden, with the latitudes and longitudes of their seats.\n\n\n\n\n\n\nTip\n\n\n\nWe got these data from an LLM, who claims to have gotten it from Statistics Sweden, using the technique we described in the page on getting data using AI.\nYou will find missing values and other things that will give you pause. Vigilate ergo.\n\n\n\nSimply click the Map icon in the toolbar, and CODAP will use latitude and longitude to plot the points.\nDrag popSeat into the map to shade the points by population.\nUse the Layers tool to change colors and point sizes.\n\n\n\n\n\nMore ideas\n\nMake a new attribute called pop_per_km2 and use a formula to compute the population density of each kommun. Drag it into the map. Do the colors fit with your preconceptions about population density in Sweden?\nFor a good time: make another new attribute called seatFrac and compute the fraction of the kommun’s population that lives in the seat.\nDrag that into the map. What patterns do you see? Can you think of an explanation?\nActually make a graph of seatFrac. Notice that some values are greater than one. How can that be? (Select the three highest values and figure out what cities they are. Hmmm…)"
+  },
+  {
+    "objectID": "300-maps.html#reflection",
+    "href": "300-maps.html#reflection",
+    "title": "Maps",
+    "section": "Reflection",
+    "text": "Reflection\nWhen we combine accessible public data with mapping, we create opportunities for students to explore social and environmental issues anywhere in the world.\nOf course CODAP’s mapping capabilities don’t match those of a real, professional, GIS system. But they are good enough to support a lot of interesting investigations—but they are easier to learn, and they’re free!"
+  },
+  {
+    "objectID": "400-probability-simulation.html#tldr",
+    "href": "400-probability-simulation.html#tldr",
+    "title": "Probability Simulation using Block Programming",
+    "section": "TL;DR",
+    "text": "TL;DR\nYou may already know almost enough to do whatever you want! But the one thing you may not know is how to get data from the simulation into a CODAP table.\nTo do that, use the send variables to CODAP block, which is in the CODAP category. That will send all variables to CODAP. There is no way to send only some of them!\nThis rolls a die ten times:\n\nWhen you run the program, the values of die get sent to CODAP."
+  },
+  {
+    "objectID": "400-probability-simulation.html#a-simple-example",
+    "href": "400-probability-simulation.html#a-simple-example",
+    "title": "Probability Simulation using Block Programming",
+    "section": "A simple example",
+    "text": "A simple example\nThe live example below has a simulation that rolls two six-sided dice."
+  },
+  {
+    "objectID": "400-probability-simulation.html#a-more-complicated-example",
+    "href": "400-probability-simulation.html#a-more-complicated-example",
+    "title": "Probability Simulation using Block Programming",
+    "section": "A more complicated example",
+    "text": "A more complicated example\nNow imagine you’re teaching about the effects of sample size. The simulation in the live example below samples data from a Normal distribution under several different conditions.\nWe want several different sample sizes, and we want two different population means."
+  },
+  {
+    "objectID": "400-probability-simulation.html#reflection",
+    "href": "400-probability-simulation.html#reflection",
+    "title": "Probability Simulation using Block Programming",
+    "section": "Reflection",
+    "text": "Reflection\nWhy would you ever want to use this plugin? There are many reasons; here are four:\n\nYou might really want to use the CODAP sampler (perhaps because you used the one in TinkerPlots) but the sampler does not yet do what you need.\nYou might want to engage your students in computational thinking, so you consider teaching coding, but you don’t want them to struggle with R or Python yet.\nYou want your students to compare theoretical probabilities with empirical results, and you want them to grapple with the details of constructing a simulation—and the variability that comes with the empirical approach.\nYou want them to explore a statistical phenomenon that is not easily modeled with a simple formula, so you want them to build a simulation to explore it."
   }
 ]

@@ -4,6 +4,45 @@ title: "Probability Simulation using Block Programming"
 
 {{< include _awash-setup.qmd >}}
 
-This page will eventually explore probability simulation built from block programming ideas in CODAP.
 
-The purpose here is to hold a topic entry on how students can model chance events, compare runs, and develop intuition about randomness through interactive simulations.
+
+With the CODAP plugin `simmer`,  you can create simulations of chance events using a block programming interface.
+You can find it in the CODAP **Plugins** menu under **Simulation**.
+
+::: {.callout-tip}
+For a detailed walk through the `simmer` plugin, see [its guide](https://codap.xyz/guides/simmer/). That will take you, step by step, from making simple simulations to more complex ones. 
+:::
+
+## TL;DR
+You may already know almost enough to do whatever you want!
+But the one thing you may not know is how to get data from the simulation into a CODAP table.
+
+To do that, use the **send variables to CODAP** block, which is in the **CODAP** category.
+That will send *all* variables to CODAP.
+There is no way to send only some of them!
+
+This rolls a die ten times:
+
+![](art/simmer-one-die.png){width=60%}
+
+When you run the program, the values of `die` get sent to CODAP.
+
+## A simple example
+
+The live example below has a simulation that rolls two six-sided dice. 
+
+## A more complicated example
+
+Now imagine you're teaching about the effects of sample size. 
+The simulation in the live example below samples data from a Normal distribution under several different conditions.
+
+We want several different sample sizes, and we want two different population means.
+
+## Reflection
+Why would you ever want to use this plugin? 
+There are many reasons; here are four:
+
+* You might really want to use the CODAP `sampler` (perhaps because you used the one in TinkerPlots) but the sampler does not yet do what you need.
+* You might want to engage your students in computational thinking, so you consider teaching coding, but you don't want them to struggle with R or Python yet.
+* You want your students to compare theoretical probabilities with empirical results, and you want them to grapple with the details of constructing a simulation---and the variability that comes with the empirical approach.
+* You want them to explore a statistical phenomenon that is not easily modeled with a simple formula, so you want them to build a simulation to explore it.

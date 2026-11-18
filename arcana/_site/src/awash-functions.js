@@ -17,6 +17,7 @@ const awash = {
 
         const iframe = document.createElement('iframe');
         iframe.src = fullURL;
+        iframe.allow = "clipboard-read; clipboard-write";
         iframe.width = `${iWidth}px`;
         iframe.height = '666px';
         iframe.style.display = 'block';
@@ -34,6 +35,7 @@ const awash = {
 
         const iframe = document.createElement('iframe');
         iframe.src = theURL;
+        iframe.allow = "clipboard-read; clipboard-write";
         iframe.width = `${iWidth}px`;
         iframe.height = '666px';
         iframe.style.display = 'block';

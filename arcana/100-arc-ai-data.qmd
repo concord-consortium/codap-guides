@@ -32,7 +32,7 @@ Official Language, Currency, EU Member
 
 When I did this just now, my Claude window looked like this:
 
-![Claude-generated list of European countries](art/claude-europe-list.png){width=75%}
+![Claude-generated list of European countries](art/claude-europe-list.png){width=90%}
 
 Now we will insert that table into CODAP using the "live" CODAP window below.
 

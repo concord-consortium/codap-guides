@@ -147,7 +147,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#tldr" id="toc-tldr" class="nav-link active" data-scroll-target="#tldr">TL;DR</a></li>
+  <li><a href="#a-simple-example" id="toc-a-simple-example" class="nav-link" data-scroll-target="#a-simple-example">A simple example</a></li>
+  <li><a href="#a-more-complicated-example" id="toc-a-more-complicated-example" class="nav-link" data-scroll-target="#a-more-complicated-example">A more complicated example</a></li>
+  <li><a href="#reflection" id="toc-reflection" class="nav-link" data-scroll-target="#reflection">Reflection</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -170,10 +179,49 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
     <script src="src/awash-functions.js"></script>
-<p>This page will eventually explore probability simulation built from block programming ideas in CODAP.</p>
-<p>The purpose here is to hold a topic entry on how students can model chance events, compare runs, and develop intuition about randomness through interactive simulations.</p>
+<p>With the CODAP plugin <code>simmer</code>, you can create simulations of chance events using a block programming interface. You can find it in the CODAP <strong>Plugins</strong> menu under <strong>Simulation</strong>.</p>
+<div class="callout-tip callout callout-style-default callout-captioned">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-caption-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>For a detailed walk through the <code>simmer</code> plugin, see <a href="https://codap.xyz/guides/simmer/">its guide</a>. That will take you, step by step, from making simple simulations to more complex ones.</p>
+</div>
+</div>
+<section id="tldr" class="level2">
+<h2 class="anchored" data-anchor-id="tldr">TL;DR</h2>
+<p>You may already know almost enough to do whatever you want! But the one thing you may not know is how to get data from the simulation into a CODAP table.</p>
+<p>To do that, use the <strong>send variables to CODAP</strong> block, which is in the <strong>CODAP</strong> category. That will send <em>all</em> variables to CODAP. There is no way to send only some of them!</p>
+<p>This rolls a die ten times:</p>
+<p><img src="art/simmer-one-die.png" class="img-fluid" style="width:60.0%"></p>
+<p>When you run the program, the values of <code>die</code> get sent to CODAP.</p>
+</section>
+<section id="a-simple-example" class="level2">
+<h2 class="anchored" data-anchor-id="a-simple-example">A simple example</h2>
+<p>The live example below has a simulation that rolls two six-sided dice.</p>
+</section>
+<section id="a-more-complicated-example" class="level2">
+<h2 class="anchored" data-anchor-id="a-more-complicated-example">A more complicated example</h2>
+<p>Now imagine you’re teaching about the effects of sample size. The simulation in the live example below samples data from a Normal distribution under several different conditions.</p>
+<p>We want several different sample sizes, and we want two different population means.</p>
+</section>
+<section id="reflection" class="level2">
+<h2 class="anchored" data-anchor-id="reflection">Reflection</h2>
+<p>Why would you ever want to use this plugin? There are many reasons; here are four:</p>
+<ul>
+<li>You might really want to use the CODAP <code>sampler</code> (perhaps because you used the one in TinkerPlots) but the sampler does not yet do what you need.</li>
+<li>You might want to engage your students in computational thinking, so you consider teaching coding, but you don’t want them to struggle with R or Python yet.</li>
+<li>You want your students to compare theoretical probabilities with empirical results, and you want them to grapple with the details of constructing a simulation—and the variability that comes with the empirical approach.</li>
+<li>You want them to explore a statistical phenomenon that is not easily modeled with a simple formula, so you want them to build a simulation to explore it.</li>
+</ul>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

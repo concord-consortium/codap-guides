@@ -11,8 +11,13 @@ CODAP can make maps in two ways:
 * **Points**, if your data has `latitude` and `longitude` attributes.
 * **Shapes** (such as countries or states) if your data has a *boundary* attribute.
 
-We'll do the second one here, using the table of European countries that we made on the [Data from AI](100-arc-ai-data.qmd) page.
+We'll do the second one first, 
+using the table of European countries that we made on the [data from AI](100-arc-ai-data.qmd) page.
 It's already loaded into the live CODAP window below.
+
+::: {.callout-tip}
+Awash in Data has [an entire chapter on maps](https://codap.xyz/awash/07.60-maps.html)!
+:::
 
 ## Make a boundary attribute
 
@@ -78,7 +83,6 @@ Drag `EU Member` onto the map.
 Now the colors show two categories instead of a scale.
 Try `Currency`. Where is the euro used? Are there EU members that don't use it?
 
-
 ### Maps are linked to everything else
 
 As always in CODAP, selection is shared.
@@ -86,13 +90,20 @@ Click a country on the map and its row is selected in the table.
 Make a graph of `GDP` against `Population`, then select some points in the graph.
 The corresponding countries light up on the map.
 
-## Mapping points
+## Mapping locations
 
-Mapping points is even easier than dealing with areas and boundaries. 
-But you need `latitude` and `longitude` attributes in your data. 
-The live demo below has a table of the 290 municipalities (_kommuner_, sometimes translated as "counties") in Sweden, with the latitudes and longitudes of their seats.
+Mapping locations---points---is even easier than dealing with areas and boundaries, 
+but you need `latitude` and `longitude` attributes in your data. 
+The live demo below has a table of the 290 municipalities (_kommuner_, sometimes translated as "counties") in Sweden, with the latitudes and longitudes of their seats. 
 
-* Simply click the **Map** icon in the toolbar, and CODAP will use the `latitude` and `longitude` attributes to draw the points.
+::: {.callout-tip}
+We got these data from an LLM, who claims to have gotten it from Statistics Sweden, using the technique we described in the [page on getting data using AI](100-arc-ai-data.qmd).
+
+You will find missing values and other things that will give you pause.
+_Vigilate ergo._
+:::
+
+* Simply click the **Map** icon in the toolbar, and CODAP will use `latitude` and `longitude` to plot the points.
 * Drag `popSeat` into the map to shade the points by population. 
 * Use the  **Layers** tool to change colors and point sizes.
 
@@ -110,5 +121,17 @@ The live demo below has a table of the 290 municipalities (_kommuner_, sometimes
 </script>
 :::
 
-* Make a new attribute called `pop_per_km2` and use a formula to compute the population density of each kommun. Plot that. Does it make sense?
-* For a good time: make another new attribute called `seatFrac` and compute the fraction of the _kommun_'s population that lives in the seat. Notice that some values are greater than one. How can that be?
+### More ideas
+* Make a new attribute called `pop_per_km2` and use a formula to compute the population density of each kommun. 
+Drag it into the map. 
+Do the colors fit with your preconceptions about population density in Sweden?
+* For a good time: make another new attribute called `seatFrac` and compute the fraction of the _kommun_'s population that lives in the seat. 
+* Drag that into the map. What patterns do you see? Can you think of an explanation?
+* Actually make a graph of `seatFrac`. Notice that some values are greater than one. How can that be? (Select the three highest values and figure out what cities they are. Hmmm...)
+
+## Reflection
+
+When we combine accessible public data with mapping, 
+we create opportunities for students to explore social and environmental issues anywhere in the world.
+
+Of course CODAP's mapping capabilities don't match those of a real, professional, GIS system. But they are good enough to support a lot of interesting investigations---but they are easier to learn, and they're free!

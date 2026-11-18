@@ -150,7 +150,7 @@ ul.task-list li input[type="checkbox"] {
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content page-columns page-full" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -170,8 +170,49 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
     <script src="src/awash-functions.js"></script>
-<p>This page will eventually describe automata and emergent behavior, including traffic simulations and related systems.</p>
-<p>The topic is intended as a placeholder for a discussion of how local rules can produce larger patterns, and how students can investigate such systems in CODAP.</p>
+<p>On this page, as the title suggests, we’ll explore automata—in this case, cars in a traffic simulation.</p>
+<p>The simulation will NOT be in CODAP. Instead, I wrote it as a proof-of-concept: it emits data (in csv form) to the clipboard, and you can use that to get data into CODAP itself.</p>
+<p>The advantage is that the programmer of the simulation doesn’t have to deal with CODAP’s data-import API at all; they only have to write to the clipboard, which is easy to do in a browser-based app.</p>
+<p>Then the user—you or a student—just has to know about making a table from the clipboard. While this has its limitations, it has the advantage of taking up no space in the often-crowded CODAP window.</p>
+<p>So first, let’s see the cars. We will do this in a separate tab; that means you’ll have to come back to this one to paste your data into CODAP.</p>
+<p>Don’t get lost!</p>
+<p>This is what you should do on that simulator page:</p>
+<ul>
+<li>Press <strong>start</strong></li>
+<li>Press the car icon a few times to create cars. For now, don’t make more than about ten!</li>
+<li>Press the duplicate-clipboard icon to copy data to the clipboard.</li>
+<li>Come back to this page.</li>
+</ul>
+<p>If you want to redo your data, that’s fine. Just refresh the page to start over.</p>
+<p><a href="https://codap.xyz/apps/traffic">Here is the traffic simulator link.</a></p>
+<p>The CODAP window is below. When you have data in your clipboard, do the following:</p>
+<ul>
+<li>If necessary, click the <strong>Create New Document</strong> button.</li>
+<li>Click the <strong>Tables</strong> tool and choose <strong>New from clipboard</strong>. A data table appears with your vehicle data!</li>
+<li>Make a graph. Put <code>when</code> on the horizontal axis. (<code>when</code> is the time variable)</li>
+<li>Explore, putting various things on the vertical axis.</li>
+</ul>
+<div class="column-page-right">
+<script>
+    awash.liveDemoAt("https://codap.concord.org/app/");
+</script>
+</div>
+<p>Let’s look at <code>speed</code> in particular, and use a “grouping” data move:</p>
+<ul>
+<li>Drag <code>id</code> to the left <em>in the table</em> and drop it into the vertical yellow zone at the left. This “promotes” <code>id</code> in the hierarchy, that is, you have <em>grouped</em> the data by <code>id</code>. That means you can easily compare the behavior of different cars, since each has a unique <code>id</code>.</li>
+<li>Click <code>id</code> in the table and choose <strong>Edit Attribute Properties…</strong></li>
+<li>Set <code>id</code>’s <strong>type</strong> to be categorical.</li>
+<li>Put <code>speed</code> on the vertical axis.</li>
+<li>Drag <code>id</code> into the graph. It will now act as a <em>legend</em>.</li>
+<li>In the <strong>Measure</strong> (ruler) palette at the right of the graph, check <strong>Connecting Lines</strong>.</li>
+</ul>
+<p>With this setup, what do you notice? How do you explain what’s going on?</p>
+<ul>
+<li>What effects do you see in the graph(s)? What was happening in the simulation to cause them?</li>
+<li>It looks as if every car speeds up and slows down. Why?</li>
+<li>If you have more than just a few cars, what happened, over time, to the maximum speed of the cars? Why would that be? (You might need to go make even more cars to see a traffic jam!)</li>
+<li>Which cars cover more distance—the ones in the inside lane or the ones in the outside? (This may take a bit of experimenting to document with data!)</li>
+</ul>
 
 
 
@@ -307,6 +348,20 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       });
     }
   }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+    var links = window.document.querySelectorAll('a:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+          // target, if specified
+          link.setAttribute("target", "_blank");
+      }
+    }
 });
 </script>
 </div> <!-- /content -->

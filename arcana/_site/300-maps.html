@@ -157,7 +157,11 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#categorical-attributes-work-too" id="toc-categorical-attributes-work-too" class="nav-link" data-scroll-target="#categorical-attributes-work-too">Categorical attributes work too</a></li>
   <li><a href="#maps-are-linked-to-everything-else" id="toc-maps-are-linked-to-everything-else" class="nav-link" data-scroll-target="#maps-are-linked-to-everything-else">Maps are linked to everything else</a></li>
   </ul></li>
-  <li><a href="#mapping-points" id="toc-mapping-points" class="nav-link" data-scroll-target="#mapping-points">Mapping points</a></li>
+  <li><a href="#mapping-locations" id="toc-mapping-locations" class="nav-link" data-scroll-target="#mapping-locations">Mapping locations</a>
+  <ul class="collapse">
+  <li><a href="#more-ideas" id="toc-more-ideas" class="nav-link" data-scroll-target="#more-ideas">More ideas</a></li>
+  </ul></li>
+  <li><a href="#reflection" id="toc-reflection" class="nav-link" data-scroll-target="#reflection">Reflection</a></li>
   </ul>
 </nav>
     </div>
@@ -187,7 +191,20 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Points</strong>, if your data has <code>latitude</code> and <code>longitude</code> attributes.</li>
 <li><strong>Shapes</strong> (such as countries or states) if your data has a <em>boundary</em> attribute.</li>
 </ul>
-<p>We’ll do the second one here, using the table of European countries that we made on the <a href="./100-arc-ai-data.html">Data from AI</a> page. It’s already loaded into the live CODAP window below.</p>
+<p>We’ll do the second one first, using the table of European countries that we made on the <a href="./100-arc-ai-data.html">data from AI</a> page. It’s already loaded into the live CODAP window below.</p>
+<div class="callout-tip callout callout-style-default callout-captioned">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-caption-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Awash in Data has <a href="https://codap.xyz/awash/07.60-maps.html">an entire chapter on maps</a>!</p>
+</div>
+</div>
 <section id="make-a-boundary-attribute" class="level2 page-columns page-full">
 <h2 class="anchored" data-anchor-id="make-a-boundary-attribute">Make a boundary attribute</h2>
 <p>CODAP knows the shapes of the world’s countries. To use them, we make a new attribute whose value is the <em>shape</em> of each country.</p>
@@ -257,11 +274,25 @@ Are you annoyed by Russia?
 <p>As always in CODAP, selection is shared. Click a country on the map and its row is selected in the table. Make a graph of <code>GDP</code> against <code>Population</code>, then select some points in the graph. The corresponding countries light up on the map.</p>
 </section>
 </section>
-<section id="mapping-points" class="level2 page-columns page-full">
-<h2 class="anchored" data-anchor-id="mapping-points">Mapping points</h2>
-<p>Mapping points is even easier than dealing with areas and boundaries. But you need <code>latitude</code> and <code>longitude</code> attributes in your data. The live demo below has a table of the 290 municipalities (<em>kommuner</em>, sometimes translated as “counties”) in Sweden, with the latitudes and longitudes of their seats.</p>
+<section id="mapping-locations" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="mapping-locations">Mapping locations</h2>
+<p>Mapping locations—points—is even easier than dealing with areas and boundaries, but you need <code>latitude</code> and <code>longitude</code> attributes in your data. The live demo below has a table of the 290 municipalities (<em>kommuner</em>, sometimes translated as “counties”) in Sweden, with the latitudes and longitudes of their seats.</p>
+<div class="callout-tip callout callout-style-default callout-captioned">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-caption-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>We got these data from an LLM, who claims to have gotten it from Statistics Sweden, using the technique we described in the <a href="./100-arc-ai-data.html">page on getting data using AI</a>.</p>
+<p>You will find missing values and other things that will give you pause. <em>Vigilate ergo.</em></p>
+</div>
+</div>
 <ul>
-<li>Simply click the <strong>Map</strong> icon in the toolbar, and CODAP will use the <code>latitude</code> and <code>longitude</code> attributes to draw the points.</li>
+<li>Simply click the <strong>Map</strong> icon in the toolbar, and CODAP will use <code>latitude</code> and <code>longitude</code> to plot the points.</li>
 <li>Drag <code>popSeat</code> into the map to shade the points by population.</li>
 <li>Use the <strong>Layers</strong> tool to change colors and point sizes.</li>
 </ul>
@@ -278,10 +309,20 @@ Are you annoyed by Russia?
     awash.liveFromCode("Da2rs7Qat2e31CRTVs4n");
 </script>
 </div>
+<section id="more-ideas" class="level3">
+<h3 class="anchored" data-anchor-id="more-ideas">More ideas</h3>
 <ul>
-<li>Make a new attribute called <code>pop_per_km2</code> and use a formula to compute the population density of each kommun. Plot that. Does it make sense?</li>
-<li>For a good time: make another new attribute called <code>seatFrac</code> and compute the fraction of the <em>kommun</em>’s population that lives in the seat. Notice that some values are greater than one. How can that be?</li>
+<li>Make a new attribute called <code>pop_per_km2</code> and use a formula to compute the population density of each kommun. Drag it into the map. Do the colors fit with your preconceptions about population density in Sweden?</li>
+<li>For a good time: make another new attribute called <code>seatFrac</code> and compute the fraction of the <em>kommun</em>’s population that lives in the seat.</li>
+<li>Drag that into the map. What patterns do you see? Can you think of an explanation?</li>
+<li>Actually make a graph of <code>seatFrac</code>. Notice that some values are greater than one. How can that be? (Select the three highest values and figure out what cities they are. Hmmm…)</li>
 </ul>
+</section>
+</section>
+<section id="reflection" class="level2">
+<h2 class="anchored" data-anchor-id="reflection">Reflection</h2>
+<p>When we combine accessible public data with mapping, we create opportunities for students to explore social and environmental issues anywhere in the world.</p>
+<p>Of course CODAP’s mapping capabilities don’t match those of a real, professional, GIS system. But they are good enough to support a lot of interesting investigations—but they are easier to learn, and they’re free!</p>
 
 
 </section>

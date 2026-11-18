@@ -4,6 +4,75 @@ title: "Emergent Behavior from Automata"
 
 {{< include _awash-setup.qmd >}}
 
-This page will eventually describe automata and emergent behavior, including traffic simulations and related systems.
+On this page, as the title suggests, we'll explore automata---in this case, cars in a traffic simulation.
 
-The topic is intended as a placeholder for a discussion of how local rules can produce larger patterns, and how students can investigate such systems in CODAP.
+The simulation will NOT be in CODAP.
+Instead, I wrote it as a proof-of-concept:
+it emits data (in csv form) to the clipboard,
+and you can use that to get data into CODAP itself.
+
+The advantage is that the programmer of the simulation
+doesn't have to deal with CODAP's data-import API at all;
+they only have to write to the clipboard, which 
+is easy to do in a browser-based app.
+
+Then the user---you or a student---just has to know about
+making a table from the clipboard.
+While this has its limitations, 
+it has the advantage of taking up no space in the often-crowded
+CODAP window.
+
+So first, let's see the cars.
+We will do this in a separate tab;
+that means you'll have to come back to this one
+to paste your data into CODAP.
+
+Don't get lost!
+
+This is what you should do on that simulator page:
+
+* Press **start**
+* Press the car icon a few times to create cars. For now, don't make more than about ten!
+* Press the duplicate-clipboard icon to copy data to the clipboard.
+* Come back to this page.
+
+If you want to redo your data, that's fine. Just refresh the page to start over. 
+
+[Here is the traffic simulator link.](https://codap.xyz/apps/traffic)
+
+
+The CODAP window is below. 
+When you have data in your clipboard, do the following:
+
+* If necessary, click the **Create New Document** button.
+* Click the **Tables** tool and choose **New from clipboard**.
+A data table appears with your vehicle data!
+* Make a graph. Put `when` on the horizontal axis. 
+(`when` is the time variable)
+* Explore, putting various things on the vertical axis. 
+
+::: {.column-page-right}
+<script>
+    awash.liveDemoAt("https://codap.concord.org/app/");
+</script>
+:::
+
+Let's look at `speed` in particular, and use a "grouping" data move:
+
+* Drag `id` to the left _in the table_ and drop it into the vertical yellow zone at the left. 
+This "promotes" `id` in the hierarchy, that is, you have _grouped_ the data by `id`. 
+That means you can easily compare the behavior of different cars, since each has a unique `id`. 
+* Click `id` in the table and choose **Edit Attribute Properties...**
+* Set `id`'s **type** to be categorical.
+* Put `speed` on the vertical axis.
+* Drag `id` into the graph. It will now act as a *legend*.
+* In the **Measure** (ruler) palette at the right of the graph, check **Connecting Lines**.
+
+With this setup, what do you notice? How do you explain what's going on? 
+
+* What effects do you see in the graph(s)? 
+What was happening in the simulation to cause them?
+* It looks as if every car speeds up and slows down. Why?
+* If you have more than just a few cars, what happened, over time, to the maximum speed of the cars? Why would that be?
+(You might need to go make even more cars to see a traffic jam!)
+* Which cars cover more distance---the ones in the inside lane or the ones in the outside? (This may take a bit of experimenting to document with data!)
