@@ -62,7 +62,7 @@ You need to change that to be 16.5:
 
 (@) Hover over the `radius` node and click the gear that appears. 
 The configuration box appears. 
-([Learn more about the configuration box](90-arbor-configuration.qmd).)
+([Learn more about the configuration box](900-arbor-configuration.qmd).)
 
 ::: {.column-margin}
 ![](art/breastCancer-configuration.png){ width=60%}
@@ -113,7 +113,7 @@ This means that every cutpoint is a balancing act.
 We can use a measure of goodness of a tree to help us achieve that balance.
 
 We could make a measure of our tree's effectiveness 
-[just like we did in the previous section](50-arbor-measures.qmd).
+[just like we did in the previous section](500-arbor-measures.qmd).
 Suppose we decide that a false negative is five times as bad as a false positive. 
 Then our formula might be
 

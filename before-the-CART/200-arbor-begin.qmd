@@ -75,7 +75,7 @@ An attribute like `age` has so many values,
 you generally have to tell _Arbor_ where that cutpoint is using that configuration box.
 
 You can configure any attribute,
-but it's more common for numerical ones. [Click to learn more about the configuration box.](90-arbor-configuration.qmd)
+but it's more common for numerical ones. [Click to learn more about the configuration box.](900-arbor-configuration.qmd)
 
 ### Assigning results to terminal nodes
 

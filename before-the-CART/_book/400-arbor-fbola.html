@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Before the CART - 4&nbsp; Your first tree</title>
+<title>Before the CART - 6&nbsp; Fbola example</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -30,8 +30,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./40-arbor-fbola.html" rel="next">
-<link href="./10-arbor-anatomy.html" rel="prev">
+<link href="./500-arbor-measures.html" rel="next">
+<link href="./300-arbor-with-graphs.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -65,13 +65,13 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating slimcontent">
+<body class="nav-sidebar floating">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
   <nav class="quarto-secondary-nav" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
     <div class="container-fluid d-flex justify-content-between">
-      <h1 class="quarto-secondary-nav-title"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Your first tree</span></h1>
+      <h1 class="quarto-secondary-nav-title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fbola example</span></h1>
       <button type="button" class="quarto-btn-toggle btn" aria-label="Show secondary navigation">
         <i class="bi bi-chevron-right"></i>
       </button>
@@ -106,32 +106,37 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./10-arbor-anatomy.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Anatomy of a tree</span></a>
+  <a href="./100-arbor-anatomy.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Anatomy of a tree</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./20-arbor-begin.html" class="sidebar-item-text sidebar-link active"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Your first tree</span></a>
+  <a href="./200-arbor-begin.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Your first tree</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./40-arbor-fbola.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fbola example</span></a>
+  <a href="./300-arbor-with-graphs.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Trees and graphs</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./50-arbor-measures.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">How good is your tree?</span></a>
+  <a href="./400-arbor-fbola.html" class="sidebar-item-text sidebar-link active"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fbola example</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./60-arbor-breast-cancer.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Breast cancer data</span></a>
+  <a href="./500-arbor-measures.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">How good is your tree?</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./90-arbor-configuration.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Configuring a node: the details</span></a>
+  <a href="./600-arbor-breast-cancer.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Breast cancer data</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./900-arbor-configuration.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Configuring a node: the details</span></a>
   </div>
 </li>
     </ul>
@@ -143,12 +148,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#the-target-attribute" id="toc-the-target-attribute" class="nav-link active" data-scroll-target="#the-target-attribute"><span class="toc-section-number">4.1</span>  The target attribute</a></li>
-  <li><a href="#making-a-branch-drag-and-drop" id="toc-making-a-branch-drag-and-drop" class="nav-link" data-scroll-target="#making-a-branch-drag-and-drop"><span class="toc-section-number">4.2</span>  Making a branch: drag and drop</a>
-  <ul class="collapse">
-  <li><a href="#adding-a-numeric-attribute" id="toc-adding-a-numeric-attribute" class="nav-link" data-scroll-target="#adding-a-numeric-attribute"><span class="toc-section-number">4.2.1</span>  Adding a numeric attribute</a></li>
-  <li><a href="#assigning-results-to-terminal-nodes" id="toc-assigning-results-to-terminal-nodes" class="nav-link" data-scroll-target="#assigning-results-to-terminal-nodes"><span class="toc-section-number">4.2.2</span>  Assigning results to terminal nodes</a></li>
-  </ul></li>
+  <li><a href="#the-same-tree-with-data" id="toc-the-same-tree-with-data" class="nav-link active" data-scroll-target="#the-same-tree-with-data"><span class="toc-section-number">6.1</span>  The same tree, with data</a></li>
+  <li><a href="#trees-as-models" id="toc-trees-as-models" class="nav-link" data-scroll-target="#trees-as-models"><span class="toc-section-number">6.2</span>  Trees as models</a></li>
   </ul>
 </nav>
     </div>
@@ -157,7 +158,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title d-none d-lg-block"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Your first tree</span></h1>
+<h1 class="title d-none d-lg-block"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fbola example</span></h1>
 </div>
 
 
@@ -173,84 +174,68 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
     <script src="src/awash-functions.js"></script>
-<p>Let’s learn to drive! We will begin by exploring a dataset about the passengers aboard the <em>Titanic</em>. This is the goal:</p>
+<p>Finally we get to the data from the paper!</p>
+<p>A medical context can be good for learning about trees because (a) this kind of thinking is actually used in medical contexts; and (b) the thinking and terminology of trees make sense here.</p>
+<p>Our goal is going to be to make a <em>diagnosis</em>. Traditionally, “positive” means that you have the disease, and “negative” means that you do not.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p>The tree represents a <em>procedure</em> for making a diagnosis. Every node represents a question or a test, and every branch an answer. When you get to the end of the tree, when you arrive at a terminal node, that node must have a diagnosis assigned to it, either positive or negative.</p>
+<p>Let’s look at the school-disease example from the paper.</p>
+<p>Suppose we’re at a school and there is an epidemic of the Fbola<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> virus. The sympoms include a face rash and a fever. We want to evaluate students as they arrive and send them home if they are sick. Here is a tree we might use:</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="art/titanic-3-leaves.png" class="img-fluid figure-img" style="width:80.0%"></p>
-<p></p><figcaption class="figure-caption">You will make this tree showing data about passengers on the Titanic. Notice the huge gender difference in survival rates.</figcaption><p></p>
+<p><img src="art/fbola-intuitive-rash-fever-tree.png" class="img-fluid figure-img" style="width:60.0%"></p>
+<p></p><figcaption class="figure-caption">A tree we might use to diagnose students coming to school.</figcaption><p></p>
 </figure>
 </div>
-<section id="the-target-attribute" class="level2 page-columns page-full" data-number="4.1">
-<h2 data-number="4.1" class="anchored" data-anchor-id="the-target-attribute"><span class="header-section-number">4.1</span> The target attribute</h2>
-<p>To make a tree, you first have to identify your <em>target attribute</em>. The target attribute might also be called</p>
-<ul>
-<li>the dependent variable</li>
-<li>the outcome variable</li>
-<li>the effect</li>
-</ul>
-<p>It’s the thing you are trying to predict. In the case of the Titanic data, it’s <code>fate</code>: we want to know what makes it more likely to have survived the disaster.</p>
-<p>In the live example below, start your tree by dragging <code>fate</code> from the table at the right and dropping it into the middle of the blank, gray tree panel. You should see that 500 of the 1309 people survived.</p>
+<p>The tree makes what you’re supposed to do totally clear.</p>
+<section id="the-same-tree-with-data" class="level2 page-columns page-full" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="the-same-tree-with-data"><span class="header-section-number">6.1</span> The same tree, with data</h2>
+<p>That tree was made from intuition. We can also make it with data, using <em>Arbor</em>. Suppose that we take 100 students and give them an expensive, time-consuming test for Fbola; those test results appear in the <code>Fbola</code> column. We also record whether they have a <code>rash</code> or a <code>fever</code>.</p>
+<p>Use the live example below to make the tree. Don’t hesitate to make graphs to see relationships between the attributes.</p>
+<p>You can even consider making a different tree to accomplish the same task—by asking about the fever first.</p>
+<p>Don’t forget to include diagnoses at the ends of all your branches!</p>
 <div class="column-page-right">
 <script>
-    const theURL = "https://codap.concord.org/releases/latest/static/dg/en/cert/index.html#shared=https%3A%2F%2Fcfm-shared.concord.org%2F3yRWcBkixaw5u5Pq4jSY%2Ffile.json";
+    const theURL = "https://codap.concord.org/releases/latest/static/dg/en/cert/index.html#shared=https%3A%2F%2Fcfm-shared.concord.org%2FvlRab6JuNnpgrY8NBvis%2Ffile.json";
     awash.liveDemoAt(theURL);
 </script>
 </div>
 </section>
-<section id="making-a-branch-drag-and-drop" class="level2 page-columns page-full" data-number="4.2">
-<h2 data-number="4.2" class="anchored" data-anchor-id="making-a-branch-drag-and-drop"><span class="header-section-number">4.2</span> Making a branch: drag and drop</h2>
-<p>Next, drop <code>gender</code> onto the white box with “500 of 1309” in it.<br>
-The tree will branch. You can see how the survival rate was different for males and females.</p>
-<p>Notice that the tree is composed of boxes (called <em>nodes</em>) and lines (<em>links</em>).</p>
-<div class="callout-tip callout callout-style-default callout-captioned">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<section id="trees-as-models" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="trees-as-models"><span class="header-section-number">6.2</span> Trees as models</h2>
+<p>Notice this very very important fact: <em>our diagnosis might be wrong</em>. A positive diagnosis using the tree might be a <em>true positive</em> (TP), that is, it’s correct and you have the disease; or it might be a <em>false positive</em> (FP), that is, we send you home even though you are well.</p>
+<p>Similarly, you can get false negatives (FN) and true negatives (TN).</p>
+<p>You can see all four possibilities by looking at the <strong>table</strong> tab in <em>Arbor</em>. (Do that!) A typical tree, with its corresponding table, looks like this:</p>
+<div class="quarto-layout-panel">
+<div class="quarto-layout-row quarto-layout-valign-top">
+<div class="quarto-layout-cell" style="flex-basis: 42.1%;justify-content: center;">
+<p><img src="art/fbola-tree-complete.png" class="img-fluid"></p>
 </div>
-<div class="callout-caption-container flex-fill">
-Lost in the Node?
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>It’s easy to lose track of what’s going on in a node. When that happens, just point at the node. Don’t click, just hover for a moment, and text will pop up describing that node in more detail.</p>
-</div>
-</div>
-
-<div class="no-row-height column-margin column-container"><div class="">
+<div class="quarto-layout-cell" style="flex-basis: 57.9%;justify-content: center;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="art/titanic-node-info.png" class="img-fluid figure-img"></p>
-<p></p><figcaption class="figure-caption">The pop-up information for the “male” node</figcaption><p></p>
+<p><img src="art/fbola-table.png" class="img-fluid figure-img"></p>
+<p></p><figcaption class="figure-caption">The 14 false positives combine seven from the leftmost leaf and seven from the middle one.</figcaption><p></p>
 </figure>
 </div>
-</div></div><section id="adding-a-numeric-attribute" class="level3 page-columns page-full" data-number="4.2.1">
-<h3 data-number="4.2.1" class="anchored" data-anchor-id="adding-a-numeric-attribute"><span class="header-section-number">4.2.1</span> Adding a numeric attribute</h3>
-<p>Now drop <code>age</code> onto the “male” node. It will split, but probably using age 30 as a cutpoint. Click the gear on the <code>age</code> stripe and change that 30 to 15.</p>
-
-<div class="no-row-height column-margin column-container"><div class="">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="art/age-config.png" class="img-fluid figure-img"></p>
-<p></p><figcaption class="figure-caption">Configuring <code>age</code>: setting the cutpoint to 15.</figcaption><p></p>
-</figure>
 </div>
-</div></div><p>When you make a tree with <em>Arbor</em>, every node has a maximum of two branches. An attribute like <code>age</code> has so many values, you generally have to tell <em>Arbor</em> where that cutpoint is using that configuration box.</p>
-<p>You can configure any attribute, but it’s more common for numerical ones. <a href="./90-arbor-configuration.html">Click to learn more about the configuration box.</a></p>
-</section>
-<section id="assigning-results-to-terminal-nodes" class="level3 page-columns page-full" data-number="4.2.2">
-<h3 data-number="4.2.2" class="anchored" data-anchor-id="assigning-results-to-terminal-nodes"><span class="header-section-number">4.2.2</span> Assigning results to terminal nodes</h3>
-
-<div class="no-row-height column-margin column-container"><div class="">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="art/titanic-3-leaves.png" class="img-fluid figure-img"></p>
-<p></p><figcaption class="figure-caption">Your tree should look like this after you have assigned its leaf nodes to be <code>survived</code> or <code>died</code>.</figcaption><p></p>
-</figure>
 </div>
-</div></div><p>Now your tree should look like the one at right… except that you still have to assign the <em>terminal nodes</em> — the leaves of the tree — to an outcome. Do that by clicking on the leaf nodes repeatedly until you see what you want.</p>
+</div>
+<p>This leads us to an issue we have to emphasize: <em>how do we know whether our diagnosis is right or wrong</em>? The answer to that is, sometimes we don’t. In this case, though, we assume that the time-consuming and expensive test is perfectly accurate. In our practical situation at school, however, we hope our rash-and-fever tree does a good enough job.</p>
+<p>In general, when we have a classification problem like this, there is some underlying Truth that we cannot see. We can only see the shadow<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> of this Truth, in the form of data. We see the <em>symptoms</em>, not the actual disease. We use the data to make our best guess about the Truth.</p>
+<p>In our case, we are trying to predict <code>Fbola</code>—the results of the expensive test—using symptoms: the data about <code>rash</code> and <code>fever</code>.</p>
+<p>Taken together, this all means that a tree is a <em>model</em>. It’s an approximation of the truth that we will make as useful as possible. But it’s <em>not</em> the Truth; it’s a human construct.</p>
+<p>Also, math nerds, notice that in this model, the tree’s procedure is a <em>function</em>. Its inputs are the data (<code>fever</code> and <code>rash</code>) and the inevitable output is either <code>positive</code> or <code>negative</code>. Notice how this is parallel to the situation when you use a line as an approximation to data in a scatter plot. The line is a function, and it’s not completely correct even though it can be useful.</p>
+<p>In that situation, we can even try to find the <em>best</em> line using a criterion such as least squares. And that’s whats coming next with our lessons on trees.</p>
 
 
 </section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Yes, this is backwards from what makes sense logically. But it’s a tradition!<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Like Ebola, but not as serious.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>So Platonic!<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
@@ -389,13 +374,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./10-arbor-anatomy.html" class="pagination-link">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Anatomy of a tree</span></span>
+      <a href="./300-arbor-with-graphs.html" class="pagination-link">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Trees and graphs</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./40-arbor-fbola.html" class="pagination-link">
-        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fbola example</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./500-arbor-measures.html" class="pagination-link">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">How good is your tree?</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

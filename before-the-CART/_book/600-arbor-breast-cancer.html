@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Before the CART - 7&nbsp; More about tree quality: an example with breast cancer data</title>
+<title>Before the CART - 8&nbsp; More about tree quality: an example with breast cancer data</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -30,8 +30,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./90-arbor-configuration.html" rel="next">
-<link href="./50-arbor-measures.html" rel="prev">
+<link href="./900-arbor-configuration.html" rel="next">
+<link href="./500-arbor-measures.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -71,7 +71,7 @@ ul.task-list li input[type="checkbox"] {
   <header id="quarto-header" class="headroom fixed-top">
   <nav class="quarto-secondary-nav" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
     <div class="container-fluid d-flex justify-content-between">
-      <h1 class="quarto-secondary-nav-title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">More about tree quality: an example with breast cancer data</span></h1>
+      <h1 class="quarto-secondary-nav-title"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">More about tree quality: an example with breast cancer data</span></h1>
       <button type="button" class="quarto-btn-toggle btn" aria-label="Show secondary navigation">
         <i class="bi bi-chevron-right"></i>
       </button>
@@ -106,32 +106,37 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./10-arbor-anatomy.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Anatomy of a tree</span></a>
+  <a href="./100-arbor-anatomy.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Anatomy of a tree</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./20-arbor-begin.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Your first tree</span></a>
+  <a href="./200-arbor-begin.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Your first tree</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./40-arbor-fbola.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fbola example</span></a>
+  <a href="./300-arbor-with-graphs.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Trees and graphs</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./50-arbor-measures.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">How good is your tree?</span></a>
+  <a href="./400-arbor-fbola.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fbola example</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./60-arbor-breast-cancer.html" class="sidebar-item-text sidebar-link active"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Breast cancer data</span></a>
+  <a href="./500-arbor-measures.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">How good is your tree?</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./90-arbor-configuration.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Configuring a node: the details</span></a>
+  <a href="./600-arbor-breast-cancer.html" class="sidebar-item-text sidebar-link active"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Breast cancer data</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./900-arbor-configuration.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Configuring a node: the details</span></a>
   </div>
 </li>
     </ul>
@@ -143,8 +148,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#looking-at-the-data" id="toc-looking-at-the-data" class="nav-link active" data-scroll-target="#looking-at-the-data"><span class="toc-section-number">7.1</span>  Looking at the data</a></li>
-  <li><a href="#some-tasks" id="toc-some-tasks" class="nav-link" data-scroll-target="#some-tasks"><span class="toc-section-number">7.2</span>  Some tasks</a>
+  <li><a href="#looking-at-the-data" id="toc-looking-at-the-data" class="nav-link active" data-scroll-target="#looking-at-the-data"><span class="toc-section-number">8.1</span>  Looking at the data</a></li>
+  <li><a href="#some-tasks" id="toc-some-tasks" class="nav-link" data-scroll-target="#some-tasks"><span class="toc-section-number">8.2</span>  Some tasks</a>
   <ul class="collapse">
   <li><a href="#find-the-minimum" id="toc-find-the-minimum" class="nav-link" data-scroll-target="#find-the-minimum">Find the minimum</a></li>
   <li><a href="#try-other-attributes" id="toc-try-other-attributes" class="nav-link" data-scroll-target="#try-other-attributes">Try other attributes</a></li>
@@ -157,7 +162,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span id="breast-cancer-chapter" class="quarto-section-identifier d-none d-lg-block"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">More about tree quality: an example with breast cancer data</span></span></h1>
+<h1 class="title"><span id="breast-cancer-chapter" class="quarto-section-identifier d-none d-lg-block"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">More about tree quality: an example with breast cancer data</span></span></h1>
 </div>
 
 
@@ -183,8 +188,8 @@ ul.task-list li input[type="checkbox"] {
     theURL = "https://codap.concord.org/releases/latest/static/dg/en/cert/index.html#shared=https%3A%2F%2Fcfm-shared.concord.org%2FxFEaTegEzc16RLt4vnWD%2Ffile.json";
     awash.codapInNewTab(theURL, "Use this link to do this exercise in a new tab if you want more space!" );
 </script>
-<section id="looking-at-the-data" class="level2 page-columns page-full" data-number="7.1">
-<h2 data-number="7.1" class="anchored" data-anchor-id="looking-at-the-data"><span class="header-section-number">7.1</span> Looking at the data</h2>
+<section id="looking-at-the-data" class="level2 page-columns page-full" data-number="8.1">
+<h2 data-number="8.1" class="anchored" data-anchor-id="looking-at-the-data"><span class="header-section-number">8.1</span> Looking at the data</h2>
 <p>In the live illustration below, you already have a tree set to predict <code>biopsy</code>.</p>
 <ul>
 <li><p>Look at the tree: among these 569 tumors, 37.3% were malignant.</p></li>
@@ -210,7 +215,7 @@ Can’t see the table?
 </ol>
 <p><em>Arbor</em> will pick a cut point that determines which values of <code>radius</code> go to the larger branch and which go to the smaller. When I did this, that cut point was 26 mm. You need to change that to be 16.5:</p>
 <ol start="2" class="example" type="1">
-<li>Hover over the <code>radius</code> node and click the gear that appears. The configuration box appears. (<a href="./90-arbor-configuration.html">Learn more about the configuration box</a>.)</li>
+<li>Hover over the <code>radius</code> node and click the gear that appears. The configuration box appears. (<a href="./900-arbor-configuration.html">Learn more about the configuration box</a>.)</li>
 </ol>
 
 <div class="no-row-height column-margin column-container"><div class="">
@@ -244,7 +249,7 @@ Can’t see the table?
 </ul>
 <div class="page-columns page-full"><p></p><div class="no-row-height column-margin column-container"><span class="">Suppose we wanted to eliminate FN’s altogether. We would set the cutpoint to some small number (like zero)…but then all tumors would be diagnosed as malignant. No false negatives, because there would be no negatives at all!</span></div></div>
 <p>This means that every cutpoint is a balancing act. We can use a measure of goodness of a tree to help us achieve that balance.</p>
-<p>We could make a measure of our tree’s effectiveness <a href="./50-arbor-measures.html">just like we did in the previous section</a>. Suppose we decide that a false negative is five times as bad as a false positive. Then our formula might be</p>
+<p>We could make a measure of our tree’s effectiveness <a href="./500-arbor-measures.html">just like we did in the previous section</a>. Suppose we decide that a false negative is five times as bad as a false positive. Then our formula might be</p>
 <p><code>FN * 5 + FP</code></p>
 <p>and we would want to <em>minimize</em> that value.</p>
 <p>Remember that to get <em>Arbor</em> to calculate the values,</p>
@@ -265,8 +270,8 @@ Can’t see the table?
 </figure>
 </div>
 </section>
-<section id="some-tasks" class="level2" data-number="7.2">
-<h2 data-number="7.2" class="anchored" data-anchor-id="some-tasks"><span class="header-section-number">7.2</span> Some tasks</h2>
+<section id="some-tasks" class="level2" data-number="8.2">
+<h2 data-number="8.2" class="anchored" data-anchor-id="some-tasks"><span class="header-section-number">8.2</span> Some tasks</h2>
 <p>Here are some tasks you might do to extend your understanding.</p>
 <section id="find-the-minimum" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="find-the-minimum">Find the minimum</h3>
@@ -423,13 +428,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./50-arbor-measures.html" class="pagination-link">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">How good is your tree?</span></span>
+      <a href="./500-arbor-measures.html" class="pagination-link">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">How good is your tree?</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./90-arbor-configuration.html" class="pagination-link">
-        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Configuring a node: the details</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./900-arbor-configuration.html" class="pagination-link">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Configuring a node: the details</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

@@ -81,4 +81,4 @@ Slanted white stripes, called *links*, connect nodes to their "children."
 Every link has a label such as `female` or `>= 15` so you can tell who that link applies to.
 
 So: that's how you read a tree!
-To learn how to make a tree, see [the page about learning to drive](20-arbor-begin.qmd).
+To learn how to make a tree, see [the page about learning to drive](200-arbor-begin.qmd).

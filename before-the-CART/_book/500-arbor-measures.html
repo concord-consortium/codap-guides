@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Before the CART - 6&nbsp; How good is your tree?</title>
+<title>Before the CART - 7&nbsp; How good is your tree?</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -30,8 +30,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./60-arbor-breast-cancer.html" rel="next">
-<link href="./40-arbor-fbola.html" rel="prev">
+<link href="./600-arbor-breast-cancer.html" rel="next">
+<link href="./400-arbor-fbola.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -72,7 +72,7 @@ ul.task-list li input[type="checkbox"] {
   <header id="quarto-header" class="headroom fixed-top">
   <nav class="quarto-secondary-nav" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
     <div class="container-fluid d-flex justify-content-between">
-      <h1 class="quarto-secondary-nav-title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">How good is your tree?</span></h1>
+      <h1 class="quarto-secondary-nav-title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">How good is your tree?</span></h1>
       <button type="button" class="quarto-btn-toggle btn" aria-label="Show secondary navigation">
         <i class="bi bi-chevron-right"></i>
       </button>
@@ -107,32 +107,37 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./10-arbor-anatomy.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Anatomy of a tree</span></a>
+  <a href="./100-arbor-anatomy.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Anatomy of a tree</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./20-arbor-begin.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Your first tree</span></a>
+  <a href="./200-arbor-begin.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Your first tree</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./40-arbor-fbola.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fbola example</span></a>
+  <a href="./300-arbor-with-graphs.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Trees and graphs</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./50-arbor-measures.html" class="sidebar-item-text sidebar-link active"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">How good is your tree?</span></a>
+  <a href="./400-arbor-fbola.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fbola example</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./60-arbor-breast-cancer.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Breast cancer data</span></a>
+  <a href="./500-arbor-measures.html" class="sidebar-item-text sidebar-link active"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">How good is your tree?</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./90-arbor-configuration.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Configuring a node: the details</span></a>
+  <a href="./600-arbor-breast-cancer.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Breast cancer data</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./900-arbor-configuration.html" class="sidebar-item-text sidebar-link"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Configuring a node: the details</span></a>
   </div>
 </li>
     </ul>
@@ -144,10 +149,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#constructing-a-measure" id="toc-constructing-a-measure" class="nav-link active" data-scroll-target="#constructing-a-measure"><span class="toc-section-number">6.1</span>  Constructing a measure</a></li>
-  <li><a href="#getting-fp-and-tn-and-all-that" id="toc-getting-fp-and-tn-and-all-that" class="nav-link" data-scroll-target="#getting-fp-and-tn-and-all-that"><span class="toc-section-number">6.2</span>  Getting FP and TN and all that</a></li>
-  <li><a href="#which-tree-made-this" id="toc-which-tree-made-this" class="nav-link" data-scroll-target="#which-tree-made-this"><span class="toc-section-number">6.3</span>  Which tree made this?</a></li>
-  <li><a href="#sensitivity-definition" id="toc-sensitivity-definition" class="nav-link" data-scroll-target="#sensitivity-definition"><span class="toc-section-number">6.4</span>  Other famous measures</a></li>
+  <li><a href="#constructing-a-measure" id="toc-constructing-a-measure" class="nav-link active" data-scroll-target="#constructing-a-measure"><span class="toc-section-number">7.1</span>  Constructing a measure</a></li>
+  <li><a href="#getting-fp-and-tn-and-all-that" id="toc-getting-fp-and-tn-and-all-that" class="nav-link" data-scroll-target="#getting-fp-and-tn-and-all-that"><span class="toc-section-number">7.2</span>  Getting FP and TN and all that</a></li>
+  <li><a href="#which-tree-made-this" id="toc-which-tree-made-this" class="nav-link" data-scroll-target="#which-tree-made-this"><span class="toc-section-number">7.3</span>  Which tree made this?</a></li>
+  <li><a href="#sensitivity-definition" id="toc-sensitivity-definition" class="nav-link" data-scroll-target="#sensitivity-definition"><span class="toc-section-number">7.4</span>  Other famous measures</a></li>
   </ul>
 </nav>
     </div>
@@ -156,7 +161,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title d-none d-lg-block"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">How good is your tree?</span></h1>
+<h1 class="title d-none d-lg-block"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">How good is your tree?</span></h1>
 </div>
 
 
@@ -176,16 +181,16 @@ ul.task-list li input[type="checkbox"] {
 <p>Of course, if a tree is perfect—it gives a correct diagnosis every time—there is no problem deciding if it’s good enough. It is. But if you’ve stayed with us this far, you have seen that the prediction a tree gives is not always correct.</p>
 <p>So: to compare two trees, we need a <em>measure</em> of tree quality. You will pick the tree with the best value for that measure.</p>
 <p>The problem is, what measure should you pick? With <em>Arbor</em>, you can construct various measures and then ask yourself whether the measure you choose (or design) faithfully represents what you think is important in your context.</p>
-<section id="constructing-a-measure" class="level2" data-number="6.1">
-<h2 data-number="6.1" class="anchored" data-anchor-id="constructing-a-measure"><span class="header-section-number">6.1</span> Constructing a measure</h2>
+<section id="constructing-a-measure" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="constructing-a-measure"><span class="header-section-number">7.1</span> Constructing a measure</h2>
 <p>Let’s look at one common measure, called the <em>misclassification rate</em>, which I will abbreviate MCR. That’s equal to</p>
 <p><span class="math display">\[\rm{MCR} = \frac{\textrm{number of wrong diagnoses}}{\textrm{number&nbsp;of diagnoses}}\]</span></p>
 <p><em>Arbor</em> can supply you with various numbers you can combine to make your measure. These include the number of true positives (<span class="math inline">\(\rm{TP}\)</span>), false negatives (<span class="math inline">\(\rm{FN}\)</span>), and so forth. With those numbers, you could calculate the MCR like this:</p>
 <p><span class="math display">\[\rm{MCR} = \frac{FP+FN}{TP+TN+FP+FN}\]</span></p>
 <p>The plan, then, would be to make a formula for <code>MCR</code>—or whatever measure you want—in CODAP. But where would you make that formula? And how would you get the attributes like <code>TP</code> to put in it?</p>
 </section>
-<section id="getting-fp-and-tn-and-all-that" class="level2 page-columns page-full" data-number="6.2">
-<h2 data-number="6.2" class="anchored" data-anchor-id="getting-fp-and-tn-and-all-that"><span class="header-section-number">6.2</span> Getting FP and TN and all that</h2>
+<section id="getting-fp-and-tn-and-all-that" class="level2 page-columns page-full" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="getting-fp-and-tn-and-all-that"><span class="header-section-number">7.2</span> Getting FP and TN and all that</h2>
 <p>As you have seen, these numbers appear at the bottom of your tree. You <em>could</em> copy them and type them in, but you don’t have to.</p>
 <p>Let’s revisit the Fbola example. The live illustration below shows a tree that uses only the <code>rash</code> attribute as a predictor. In the context of the example, that means we send everybody home who has a rash, and do not take their temperature.</p>
 <p>As you can see from the values below the tree, among the 100 people, we have 7 false positives (<code>FP=7</code>) and 12 false negatives. That means that the misclassification rate, MCR, is (7 + 12)/100, or 0.19.</p>
@@ -212,15 +217,15 @@ ul.task-list li input[type="checkbox"] {
 <p>According to the <code>MCR</code>s—where we want a <em>small</em> value—the new tree is better. The <a href="#sensitivity-definition">sensitivity</a> (<code>sens</code>) in the table is also better (we want it to be large).</p>
 <p>Now. Arbor comes with <code>MCR</code> and <code>sens</code> pre-defined. But they are only CODAP columns with formulas. This means that you can make new columns inth is table and define <em>any possible</em> measure of quality for your trees.</p>
 </section>
-<section id="which-tree-made-this" class="level2" data-number="6.3">
-<h2 data-number="6.3" class="anchored" data-anchor-id="which-tree-made-this"><span class="header-section-number">6.3</span> Which tree made this?</h2>
+<section id="which-tree-made-this" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="which-tree-made-this"><span class="header-section-number">7.3</span> Which tree made this?</h2>
 <p>The best for last: As you might imagine, after you’ve made a few trees and emitted the data, you might not reemmber exactly what tree created which line in the table.</p>
 <p>Don’t worry: <em>Arbor</em> has your back.</p>
 <p>Simply click on the row you want to know about in the <strong>Records</strong> table, and <em>Arbor</em> will restore that tree.</p>
-<p>We will continue with this topic in a bit more depth in <a href="60-arbor-breast-cancer.html">the next example, using breast-cancer data</a>.</p>
+<p>We will continue with this topic in a bit more depth in <a href="600-arbor-breast-cancer.html">the next example, using breast-cancer data</a>.</p>
 </section>
-<section id="sensitivity-definition" class="level2 page-columns page-full" data-number="6.4">
-<h2 data-number="6.4" class="anchored" data-anchor-id="sensitivity-definition"><span class="header-section-number">6.4</span> Other famous measures</h2>
+<section id="sensitivity-definition" class="level2 page-columns page-full" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="sensitivity-definition"><span class="header-section-number">7.4</span> Other famous measures</h2>
 <p>We’ve defined <code>MCR</code>, the misclassification rate, and alluded to <code>sens</code>, the sensitivity. Here are a few of the most “famous” measures and what they mean; you can of course make new columns in CODAP to compute any of these, using <code>TP</code>, <code>FN</code>, and the rest:</p>
 <div class="column-page-right">
 
@@ -425,13 +430,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./40-arbor-fbola.html" class="pagination-link">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fbola example</span></span>
+      <a href="./400-arbor-fbola.html" class="pagination-link">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Fbola example</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./60-arbor-breast-cancer.html" class="pagination-link">
-        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Breast cancer data</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./600-arbor-breast-cancer.html" class="pagination-link">
+        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Breast cancer data</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
