@@ -26,6 +26,8 @@ From a guide's folder: `source ~/.zprofile && ./deploy-ftp.sh`. The script runs 
 - `~/.zprofile` holds only the FTP host, username and password. Never print them, so don't `cat` or `grep` that file.
 - Each script hard-codes its own `REMOTE_DIR`. Because of `--delete`, a wrong folder would wipe another guide, so never read the upload folder from an environment variable.
 - The "mkdir … File exists" line in the output is harmless.
+- Quarto *books* (e.g. `before-the-CART`) build into `_book/`, not `_site/`, and their deploy script uploads from there.
+- lftp's `--dry-run` output and error messages include the login in its URLs. Never show them raw: count lines or strip the `ftp://…@` part.
 
 ## Git
 
