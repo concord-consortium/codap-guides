@@ -15,7 +15,7 @@ For more information, see:
 
 * [CODAP's home page](https://codap.concord.org)
 * [_Awash in Data_](https://concord.org/awashindata), an e-book with lots of information about CODAP.
-* [A guide to testimate](https://codap.xyz/guides/testimate/000-index.html)
+* [A guide to testimate](https://codap.xyz/guides/testimate-guide/000-index.html)
 
 This site was created using Quarto. 
 To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
