@@ -10,7 +10,7 @@ With the CODAP plugin `simmer`,  you can create simulations of chance events usi
 You can find it in the CODAP **Plugins** menu under **Simulation**.
 
 ::: {.callout-tip}
-For a detailed walk through the `simmer` plugin, see [its guide](https://codap.xyz/guides/simmer/). That will take you, step by step, from making simple simulations to more complex ones. 
+For a detailed walk through the `simmer` plugin, see [its guide](https://codap.xyz/guides/simmer-guide/). That will take you, step by step, from making simple simulations to more complex ones. 
 :::
 
 ## TL;DR
