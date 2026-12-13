@@ -9,6 +9,7 @@ Copy the skeleton from `arcana/` (the reference for look and feel): `_quarto.yml
 ## Page conventions
 
 - One `.qmd` per topic, numbered by hundreds (`100-…`, `200-…`) so new pages can be slotted in between. Add each page to the sidebar in `_quarto.yml`.
+- Keep the numbered pages in `_quarto.yml` in the same order as their filenames sort, so the file explorer shows the chapter order. Quarto itself takes the order from the `.yml` list, not the filenames. After adding or renaming a page, check that the list is still in filename order; if it isn't, ask the author whether to rename the file or reorder the list.
 - Each page has a YAML `title:`, then `{{< include _awash-setup.qmd >}}`. Don't add a `# Heading` that repeats the title.
 - Voice: short, friendly, second person. Bulleted click-by-click steps for CODAP actions, with **bold** UI names and `code` for attribute names and formulas.
 - Callouts (`::: {.callout-note}` / `{.callout-tip}`) hold prompts to copy and side remarks. Small screenshots go in `::: {.column-margin}`. Images live in `art/`.

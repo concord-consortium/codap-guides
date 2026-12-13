@@ -2,20 +2,20 @@ const awash = {
     
     theURL : "https://codap.xyz",   //  a stand-in
 
-    theRoot : "https://codap3.concord.org/index-staging.html#shared=https://cfm-shared.concord.org/",
+    theRoot : "https://codap.concord.org/app#shared=https://cfm-shared.concord.org/",
     theTail : "/file.json",
 
     spit: function (iText) {
         document.write(iText);
     },
 
-    liveFromCode: function (iDocCode) {
+    liveFromCode: function (iDocCode, iWidth = 888) {
         const fullURL =    `${this.theRoot}${iDocCode}${this.theTail}`;
         console.log(`code: ${iDocCode} -> ${fullURL}`);
 
         const out = `
         <iframe src= "${fullURL}"
-            width='888px' height='666px' 
+            width='${iWidth}px' height='666px' 
             frameborder='no' scrolling='no' allowfullscreen='true'
             webkitallowfullscreen='true' mozallowfullscreen='true'>
         </iframe>

@@ -1,0 +1,154 @@
+---
+title: "First steps"
+---
+
+```{=html}
+    <script src="src/awash-functions.js"></script>
+```
+
+The first few figures in the paper show distributions of heights 
+for young people of various ages, separated by gender.
+These heights are from a large sample survey from the USA called [NHANES](https://wwwn.cdc.gov/nchs/nhanes/Default.aspx).
+
+![Table with 500 10-year-olds in ten groups.](art/100-rando-500-kids-ten-groups.png){width=90% fig-align="center"}
+
+The illustration shows ten samples from the NHANES repository, each containing 50 ten-year-olds.
+This is a typical CODAP _hierarchical_ table. 
+That is, cases on the left "contain" sets of cases on the right.
+So when we selected `G` on the left,
+the program also selected the 50 cases on the right that are "inside" the "G" group. 
+You can see that one of those cases (see the arrow) is a boy who is 130.2 cm tall.
+
+::: {.callout-tip}
+## But how did we get to _this_ point?
+
+Imagine ten groups in your class.
+Each group uses the NHANES plugin in CODAP to retrieve a sample of 50 people aged 10.
+For this demo, we just used the plugin ten times, getting 50 cases each time.
+That is, whether we're in a class or just pretending to be a class, 
+each sample is an independent sample from the same population.
+The plugin gives a fresh sample every time, so these samples are not the same.
+(They will, however, contain duplicates from samples drawn by other groups.)
+
+You might also want to know how we got the data from NHANES.
+Rather than explain that here, we'll redirect you to the book 
+[_Awash in Data_](https:concord.org/awashindata), where you can do
+the introductory activities that result in Figure xxx and learn all of those techniques.
+:::
+
+
+Let's use these data to make some figures from the paper. 
+This will give you a feel for the data (and for CODAP).
+We will not use any randomization at this point; that comes later.
+
+We'll begin by making a simple graph.
+Do the following using the "live" illustration below:
+
+1. Click the graph tool in the toolbar.
+A graph appears with random points. 
+We'll organize them by making axes.
+1. Drag `Sex` from the column heading in the table to the horizontal axis of the graph. 
+The points move to show the males and females. 
+You may need to move the graph and table; 
+it might help to make the table _shorter_ (not narrower).
+1. Drag `Height` to the vertical axis.
+Now you have a split dot plot.
+1. Let's color the points! Drag `Sex` into the middle of graph and drop it there.
+1. Let's see some numbers. 
+Click the **Measure** ("ruler") button to the right of the graph. 
+In the palette that appears, choose **Mean** in the **Measures of Center** category.
+Blue lines appear.
+1. Hover over the lines to verify that the girls have a mean height of 145.2 cm.
+1. If you like, in that palette, choose **Show Measure Labels** and the numbers will persist.
+
+::: {.column-page-right}
+<script>
+    awash.liveFromCode("J3njEUfMBuPwoI4AQfzg");
+</script>
+:::
+
+Now let's focus on a single sample.
+
+1. In the table, select the `G` case on the left. 
+That's the one where **sample** is "G".
+This is the sample we used in the paper.
+1. Click the **View** ("eyeball") icon at the right of the table. 
+In the menu that appears, choose **Set Aside Unselected Cases**.
+You should see the non-G cases disappear from the table _and from the graph_.
+
+Now the graph looks a lot like Figure eee in the paper. 
+
+
+## Doing the _t_-test
+
+Let's do a two-sample _t_-test to see whether it's plausible that the 
+girls in the sample are taller just by chance alone.
+
+We'll use a fresh CODAP window below, with just the "G" sample showing.
+
+1. From the **Plugins** menu in the toolbar, under **Statistical Inference**, choose **Testimate**.
+It takes a while for the plugin to appear. Don't be alarmed.
+1. If necessary, move the new test component so you can see the table.
+1. Drag `Height` to the box in the upper left of the plugin.
+In our analysis, we are predicting `Height`: it's the outcome.
+The display fills with information because by default, 
+the plugin performs a _t_-test whether `Height` is zero. 
+This is not the test we're looking for!
+1. Drag `Sex` to the box in the upper right of the plugin.
+That is, we're using `Sex` to predict `Height`. 
+Alas, the plugin is still testing `Height` against zero.
+We need to specify a test.
+1. From the menu in the plugin, choose the test we want: 
+**difference of means: Height grouped by Sex**.
+
+Ta-da! You can see the results of the _t_-test.
+You should see a _p_-value of 0.3615,
+and also note that the CI incudes zero.
+
+::: {.column-page-right}
+<script>
+    awash.liveFromCode("jxcE3Hwz8cckapPoepd6");
+</script>
+:::
+
+## Making the test one-sided
+
+::: {.callout-tip}
+## Why one-sided?
+
+In the classroom, there would have been a discussion about what
+students remember about how tall they were in grade 5.
+They would also have explored data with multiple ages,
+and seen how mean height changes with age and gender.
+
+That is, 
+we came into this problem thinking that the girls would be taller at age 10.
+This justifies the "one-sided" tests we will be doing.
+:::
+
+Scroll down far enough to see the blue "configuration" stripe in the test.
+The not-equals sign, `≠`, shows that we're currently using a two-sided test.
+
+It also shows that we're computing `Male – Female`, which is the 
+difference of means. 
+In the test results, you can see that `diff` is –2.4, that is, the boys
+are 2.4 cm shorter than the girls in the mean. 
+
+![The default configuration](art/guide-003-config1.png)
+
+We came to this problem thinking that the girls would be taller, so let's do two things:
+
+1. Click the `Male` button in "`Male – Female`". 
+This changes the formula to `Female – Male`, and gives us a positive value for `diff`. 
+1. Click the not-equals sign, which changes to a greater-than sign (>), showing that we
+are now performing a one-sided test.
+
+The _p_-value is now only 0.1808, half as much, which makes sense. 
+
+## What's next?
+
+This gives you the basics of doing a traditional test in CODAP using `testimate`. 
+You can get more information in the rest of this guide.
+
+In the next section, we'll see how to have testimate emit its test results into CODAP as data.
+That will let us explore how these tests work.

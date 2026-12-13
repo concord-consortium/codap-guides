@@ -61,10 +61,9 @@ You can see the case count increasing in the **tests and estimates** table,
 and new points appear in the graph.
 
 
-::: {.column-page-right}
+::: {.column-page}
 <script>
-    const theCode = "G2pGne3kRkgyETrlLJwy";
-    awash.liveFromCode(theCode);
+    awash.liveFromCode("G2pGne3kRkgyETrlLJwy", 1024);
 </script>
 :::
 

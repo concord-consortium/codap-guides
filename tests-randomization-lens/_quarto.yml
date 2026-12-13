@@ -15,13 +15,13 @@ website:
     contents:
       - href: index.qmd
         text: Home
-      - href: 01-first-steps.qmd
+      - href: 100-first-steps.qmd
         text: 1. First steps
-      - href: 02-results-as-data.qmd
+      - href: 200-results-as-data.qmd
         text: 2. Results as data
-      - href: 03-simulation-101.qmd
+      - href: 300-simulation-101.qmd
         text: 3. Simulation 101
-      - href: 04-sample-size.qmd
+      - href: 400-sample-size.qmd
         text: 4. Sample size
       - about.qmd
 

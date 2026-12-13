@@ -128,7 +128,9 @@ effect is as you conjecture, you will get a significant result---depends on a nu
 of factors, in particular:
 
 * The conjecture, namely, the actual effect you think is present.
-In this case, it's the difference in means, but also involves their spreads; and
+In this case, it's the difference in means, but also involves their spreads; 
+* The $\alpha$ (alpha) level, that is, what you consider to be significant
+(traditionally and dangerously 0.05); and 
 * The sample size.
 
 You may not be free to change the conjecture, but you can surely change the sample size.

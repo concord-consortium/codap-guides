@@ -9,7 +9,7 @@ title: "Results as data"
 At the end of the previous lesson, you did a _t_-test,
 looking at the difference of mean heights of 10-year-olds...girls compared with boys. 
 The girls were taller, as we suspected they would be,
-but the _p_-value was large-ish, about 0.14 even in a one-sided test.
+but the _p_-value was large-ish, about 0.18 even in a one-sided test.
 
 In the paper, we explored the meaning of that test, at first through doing the same test on 
 different samples from the same population. 
@@ -25,10 +25,13 @@ Do the following:
 
 1. Scroll down in the test and click the button labeled **emit these results**.
 1. A new table appears, called **tests and estimates**. Notice what it shows!
+1. As always, there's not enough screen space, 
+so adjust your workspace to show what you need to see.
 
 Yeah: the new table is populated by parameters and results from the test that's
 described in the `testimate` display. 
-You can see the value of `diff` (the difference of means), the `pValue`, and many other things such as 
+You can see the value of `diff` (the difference of means), the `pValue`, 
+and many other things such as 
 `t` itself and the limits of the confidence interval. 
 
 So suppose we wanted to see the distribution of _p_-values we got from our ten samples.
@@ -41,10 +44,10 @@ Because the table is organized hierarchically, we can automatically
 do the test on each group.
 Here's how:
 
-1. First, we have to see all the data, not just group `A`. 
+1. First, we have to see all the data, not just group `G`. 
 With the original data table selected, go to its View palette ("eyeball") and choose 
-**Restore 600 Set Aside Cases**. 
-The other groups reappear.^[Also, the test updates to include all 670 cases.
+**Restore 450 Set Aside Cases**. 
+The other groups reappear.^[Also, the test updates to include all 500 cases.
 It is not a good idea to use these results. 
 See if you can figure out why not!]
 1. At the bottom of the plugin, instead of 
@@ -55,14 +58,13 @@ click the **each subgroup** radio button.
 Shazam! CODAP adds 10 more sets of results to the **tests and estimates** table.
 1. Make a graph of `pValue`. It should look like Figure ggg in the paper.
 1. Extra credit: you probably have 11 cases in your table because you now have
-two copies of the results from group A. 
+two copies of the results from group G. 
 Delete one of those cases.
 
 
 ::: {.column-page}
 <script>
-    //  const theURL01 = "https://codap3.concord.org/beta#shared=https%3A%2F%2Fcfm-shared.concord.org%2Fl6O1j1icfrXTp2yCgmdE%2Ffile.json";
-    awash.liveFromCode("l6O1j1icfrXTp2yCgmdE");
+    awash.liveFromCode("gNPODW5YUKkL1LTD2TC6", 1024);   //  note wider window because there's so much in the file.
 </script>
 :::
 
@@ -84,15 +86,14 @@ This setup can go further, however.
 With this table of data, you can do other interesting investigations,
 investigations that will test your understanding of the tests themselves.
 
-For example, change your graph so that you see `pValue` as a function of `diff` (the difference of means).
+For example, change your graph so that you see `pValue` as a function of `diff` 
+(the difference of means).
 But before you do, predict:
 
 * What do you think it will look like?
 * Will a big difference produce a large or a small _p_-value?
 * How about a `diff` of 0? What will its _p_-value be?
 * How do your answers change for a two-sided test instead of the one-sided we've been using?
-
-![Table with 670 young people in ten groups.](art/rando-001-670-kids-ten-groups.png){width=90% fig-align="center"}
 
 
 ::: {.callout-tip}
@@ -101,24 +102,26 @@ But before you do, predict:
 As teachers, we sometimes use a bit of instructional sleight of hand to get a point across
 or to avoid some sort of mathematical disaster.
 
-In this case, you can see that our sample `C` was one where the boys were taller than the girls. 
+In this case, in your class, it's often the case 
+that one or more groups will get samples where the boys are taller than the girls. 
 
 If you use such a sample as your main example, things will unravel. 
-Since the girls in our population really are taller than the boys in the mean, having a "backwards" example
-can be confusing. 
+Since the girls in our population really are taller than the boys in the mean, 
+having a "backwards" example can be confusing. 
 
-So if you are getting fresh data from NHANES live before the class,
+So if you are getting fresh data from NHANES live,
+in front of the class,
 and you get a difference of less than about 1 cm, 
 just get another sample. 
-Similarly, if the difference is about about 5, the sample will be really unusual.
+Similarly, if the difference is more than about 5, the sample will be really unusual.
 
-Put another way, try to get a _p_-value between about 0.1 and 0.4, but certainly not under 0.05.
-We want to fail to reject the null hypothesis.
+Put another way, try to get a _p_-value between about 0.1 and 0.4 for your "demo" sample.
+It's fine to fail to reject the null hypothesis.
 
 It's fine—essential, even!—that students and groups get extreme samples so that 
 they are represented in the class experience.
 It's just that some future parts of these demos and lessons will work better with a
-sample difference closer to the "typical" value of around 2.15. 
+sample mean difference closer to the "typical" value between 2cm and 3cm. 
 :::
 
 
