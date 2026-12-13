@@ -1,0 +1,33 @@
+# codap-guides
+
+Quarto website guides to CODAP, by Tim Erickson. Each guide is its own folder (`arcana/`, `simulate-tests/`, `testimate-guide/`, …) with its own `_quarto.yml`, and they all deploy under https://codap.xyz/guides/<folder>/. The root `index.html` is the hub page that links to them.
+
+## Starting a new guide
+
+Copy the skeleton from `arcana/` (the reference for look and feel): `_quarto.yml` (change the title and sidebar), `styles.css`, `_awash-setup.qmd`, `src/awash-functions.js`, `.gitignore`, `deploy-ftp.sh`. In the copied `deploy-ftp.sh`, change `REMOTE_DIR` to `public_html/guides/<new-folder>`. Add a link to the new guide in the root `index.html`.
+
+## Page conventions
+
+- One `.qmd` per topic, numbered by hundreds (`100-…`, `200-…`) so new pages can be slotted in between. Add each page to the sidebar in `_quarto.yml`.
+- Each page has a YAML `title:`, then `{{< include _awash-setup.qmd >}}`. Don't add a `# Heading` that repeats the title.
+- Voice: short, friendly, second person. Bulleted click-by-click steps for CODAP actions, with **bold** UI names and `code` for attribute names and formulas.
+- Callouts (`::: {.callout-note}` / `{.callout-tip}`) hold prompts to copy and side remarks. Small screenshots go in `::: {.column-margin}`. Images live in `art/`.
+- Link to *Awash in Data* (https://codap.xyz/awash) for deeper treatment.
+- Live CODAP windows go in a `::: {.column-page-right}` block containing a `<script>` that calls one of these:
+  - `awash.liveFromCode("<code>")` for a shared document. The code is the part of the shared URL between `org%2F` and `%2Ffile.json`.
+  - `awash.liveDemoAt("https://codap.concord.org/app/")` for an empty CODAP.
+  The iFrames are a fixed 888px wide: they start in the main column and extend into the right margin. Don't make them resize to fit their container.
+- Claude: describe CODAP features from memory only as a draft, and ask the author to confirm formulas and menu names in a live CODAP.
+
+## Render and deploy
+
+From a guide's folder: `source ~/.zprofile && ./deploy-ftp.sh`. The script runs `quarto render`, then mirrors `_site/` to the server with `lftp mirror --delete`.
+
+- `~/.zprofile` holds only the FTP host, username and password. Never print them, so don't `cat` or `grep` that file.
+- Each script hard-codes its own `REMOTE_DIR`. Because of `--delete`, a wrong folder would wipe another guide, so never read the upload folder from an environment variable.
+- The "mkdir … File exists" line in the output is harmless.
+
+## Git
+
+- One repository for all the guides. `_site/` is committed and `.quarto/` is ignored.
+- Commit only the folder you're working in (`git commit -- <folder>`). Other guides often have unrelated work in progress, some of it already staged.

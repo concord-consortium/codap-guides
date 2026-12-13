@@ -1,18 +1,18 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Where THIS guide lives on the server. Hard-coded on purpose:
+# the mirror below uses --delete, so a wrong folder wipes another guide.
+# Do not read this from the environment.
+REMOTE_DIR="public_html/guides/arcana"
+
+# Credentials come from the environment (set in ~/.zprofile).
 FTP_HOST="${FTP_HOST:-chi206.greengeeks.net}"
 FTP_USER="${FTP_USER:-}"
 FTP_PASS="${FTP_PASS:-}"
-FTP_REMOTE_DIR="${FTP_REMOTE_DIR:-public_html/arcana}"
 
 if [[ -z "$FTP_HOST" || -z "$FTP_USER" || -z "$FTP_PASS" ]]; then
-  echo "Missing FTP credentials."
-  echo "Set these environment variables before running:"
-  echo "  export FTP_HOST='ftp.example.com'"
-  echo "  export FTP_USER='username'"
-  echo "  export FTP_PASS='password'"
-  echo "  export FTP_REMOTE_DIR='public_html/arcana'"
+  echo "Missing FTP credentials. Run: source ~/.zprofile"
   exit 1
 fi
 
@@ -22,22 +22,22 @@ if ! command -v quarto >/dev/null 2>&1; then
 fi
 
 if ! command -v lftp >/dev/null 2>&1; then
-  echo "lftp is not installed. Install it first:"
-  echo "  brew install lftp"
+  echo "lftp is not installed. Install it first:  brew install lftp"
   exit 1
 fi
 
 cd "$(dirname "$0")"
 quarto render
 
+echo "Deploying $(basename "$PWD") to $REMOTE_DIR"
+
 lftp -e "
   set ftp:ssl-allow no
   open $FTP_HOST
   user $FTP_USER $FTP_PASS
   lcd _site
-  mkdir -p $FTP_REMOTE_DIR
-  cd $FTP_REMOTE_DIR
+  mkdir -p $REMOTE_DIR
+  cd $REMOTE_DIR
   mirror -R --delete --verbose . .
   bye
-" 
-
+"

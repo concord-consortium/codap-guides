@@ -29,14 +29,18 @@ to paste your data into CODAP.
 
 Don't get lost!
 
-This is what you should do on that simulator page:
+This is what you should do on that simulator page---so read
+this and remember it!
 
-* Press **start**
-* Press the car icon a few times to create cars. For now, don't make more than about ten!
-* Press the duplicate-clipboard icon to copy data to the clipboard.
+![Controls in the "traffic" app](art/traffic-controls.png)
+
+* Press **start** (green arrow)
+* Press the car icon (blue arrow) a few times to create cars. For now, don't make more than about ten!
+* Let the simulation run for a while.
+* Press the send-to-clipboard icon (red arrow) to copy data to the clipboard.
 * Come back to this page.
 
-If you want to redo your data, that's fine. Just refresh the page to start over. 
+If you want to redo your data, that's fine. Just refresh the simulator page to start over. 
 
 [Here is the traffic simulator link.](https://codap.xyz/apps/traffic)
 
