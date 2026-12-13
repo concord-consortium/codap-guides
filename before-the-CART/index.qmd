@@ -20,7 +20,7 @@ much larger online book,
 [CODAP](https://codap.concord.org) is a free, web-based data analysis platform.
 _Arbor_ is a CODAP plugin that helps you make classification trees.
 
-To learn CODAP basics, here are two strategies:
+Here are two strategies for learning CODAP basics:
 
 * Work through the [getting started lesson](https://codap.xyz/awash/lessons-overview.html#the-getting-started-lesson) in the "Awash" book.
 * Open CODAP, choose to get a sample document, and choose **Getting started with CODAP**.
