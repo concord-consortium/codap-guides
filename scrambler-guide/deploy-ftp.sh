@@ -4,7 +4,7 @@ set -euo pipefail
 # Where THIS guide lives on the server. Hard-coded on purpose:
 # the mirror below uses --delete, so a wrong folder wipes another guide.
 # Do not read this from the environment.
-REMOTE_DIR="public_html/guides/scrambler"
+REMOTE_DIR="public_html/guides/scrambler-guide"
 
 # Credentials come from the environment (set in ~/.zprofile).
 FTP_HOST="${FTP_HOST:-chi206.greengeeks.net}"
