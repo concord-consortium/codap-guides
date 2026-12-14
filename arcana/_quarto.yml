@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Arcana"
+  page-navigation: true
   description: "A collection of short topics on less common CODAP features."
   sidebar:
     style: "docked"

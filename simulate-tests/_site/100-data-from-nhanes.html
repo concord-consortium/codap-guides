@@ -30,6 +30,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./200-making-the-t-test.html" rel="next">
+<link href="./index.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -117,7 +119,14 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#getting-more-data" id="toc-getting-more-data" class="nav-link active" data-scroll-target="#getting-more-data">Getting more data</a></li>
+  <li><a href="#preparing-for-the-next-step" id="toc-preparing-for-the-next-step" class="nav-link" data-scroll-target="#preparing-for-the-next-step">Preparing for the next step</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content page-columns page-full" id="quarto-document-content">
@@ -141,7 +150,12 @@ ul.task-list li input[type="checkbox"] {
 
     <script src="src/awash-functions.js"></script>
 <p>Our goal is to make a graph something like this one, which is Figure 1 from the Erickson and Binder paper:</p>
-<p>[Figure 1 from Erickson and Binder](&lt;art/Figure 1 50 heights by sex.png&gt;{width=60%})</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/Figure 1 50 heights by sex.png" class="img-fluid figure-img" style="width:60.0%"></p>
+<p></p><figcaption class="figure-caption">Figure 1 from Erickson and Binder</figcaption><p></p>
+</figure>
+</div>
 <p>To make that graph, we need data, but the papers don’t describe how to get it.</p>
 <p>Let’s do it step by step; even if you have no CODAP experience, you should be able to follow along. You can do that here in this guide, or you can make a separate tab in your browser and follow these instructions there.</p>
 <p>We will use a CODAP plugin to get data from the National Health and Nutrition Examination Survey (NHANES). The NHANES data is publicly available and contains information on over 10,000 individuals in the United States–including their sex, age, height, weight, and many other variables.</p>
@@ -164,12 +178,35 @@ ul.task-list li input[type="checkbox"] {
 <li>Make a graph by clicking the <strong>Graph</strong> button in the CODAP toolbar. A graph appears with 50 points randomly scattered. Let’s organize them!</li>
 <li>Drag <code>Height</code> to the horizontal axis. The points arrange themselves along the axis.</li>
 <li>Drag <code>Sex</code> to the vertical axis. Now we have two parallel dot plots.</li>
-<li>Click the <strong>Measure</strong> tool to the right of the graph. A menu appears.</li>
+<li>Click the <strong>Measure</strong> tool (looks like a ruler) to the right of the graph. A menu appears.</li>
 <li>Under <strong>Measures of Center</strong>, choose <strong>Mean</strong>. Mean lines appear for each group. Excellent!</li>
 <li>A finishing touch: Drag <code>Sex</code> over the graph and plop it into the <em>middle</em> of the graph. That creates a “legend”—and colors the two groups.</li>
 </ul>
+<section id="getting-more-data" class="level2">
+<h2 class="anchored" data-anchor-id="getting-more-data">Getting more data</h2>
+<p>There are two paths to be aware of:</p>
+<p>First, you can just get an <em>additional</em> sample of 50. To do that, click the <strong>Get 50 people</strong> button again. That will add 50 more rows to the table, and the new ones will have a value of <strong>2</strong> in the <code>sample</code> column.</p>
+<p>Alternatively, you can <em>replace</em> the sample with a new one. To do that, first delete the existing rows in the table:</p>
+<ul>
+<li>With the table selected, click the <strong>Delete</strong> tool at the right of the table.</li>
+<li>Choose <strong>Delete All Cases</strong> from the menu that appears</li>
+</ul>
+<p>Then click the <strong>Get 50 people</strong> button again to get a new sample of 50.</p>
+<p>In either case, the graph will update automatically to reflect the new data.</p>
+</section>
+<section id="preparing-for-the-next-step" class="level2">
+<h2 class="anchored" data-anchor-id="preparing-for-the-next-step">Preparing for the next step</h2>
+<p>Time for instructional sleight-of-hand…</p>
+<p>Your sample is <em>randomly</em> chosen from the NHANES database of 10-year-olds. It may not be suitable for what is to come.</p>
+<p>To make sure we have a sample that is suitable for our purposes, we will replace the sample with a new one where the mean height of the girls is, oh, between 1 and 2.5 cm taller than the mean height of the boys. That will produce a situation where we can see that the girls are taller but we will be unable to reject the null hypothesis that the two groups have the same mean height.</p>
+<p>Therefore:</p>
+<ul>
+<li>Hover over the “mean” lines for the two groups to see their values.</li>
+<li>If the girls are taller than the boys by less than 1 cm, or more than 2.5 cm, delete all cases and get a new sample.</li>
+</ul>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -319,6 +356,18 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
 });
 </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./index.html" class="pagination-link">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Home</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./200-making-the-t-test.html" class="pagination-link">
+        <span class="nav-page-text">Making the t test</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
 </div> <!-- /content -->
 
 

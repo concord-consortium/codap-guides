@@ -7,7 +7,7 @@ title: "Getting data from NHANES"
 Our goal is to make a graph something like this one, 
 which is Figure 1 from the Erickson and Binder paper:
 
-![Figure 1 from Erickson and Binder](<art/Figure 1 50 heights by sex.png>{width=60%})
+![Figure 1 from Erickson and Binder](<art/Figure 1 50 heights by sex.png>){width=60%}
 
 To make that graph, we need data, but the papers don't describe how to get it.
 
@@ -60,7 +60,8 @@ Let's organize them!
 The points arrange themselves along the axis.
 * Drag `Sex` to the vertical axis.
 Now we have two parallel dot plots.
-* Click the **Measure** tool to the right of the graph.
+* Click the **Measure** tool (looks like a ruler) 
+to the right of the graph.
 A menu appears.
 * Under **Measures of Center**, choose **Mean**.
 Mean lines appear for each group. Excellent!
@@ -68,3 +69,39 @@ Mean lines appear for each group. Excellent!
 Drag `Sex` over the graph and plop it into the _middle_ of the graph.
 That creates a "legend"---and colors the two groups.
 
+## Getting more data
+
+There are two paths to be aware of:
+
+First, you can just get an *additional* sample of 50. 
+To do that, click the **Get 50 people** button again.
+That will add 50 more rows to the table,
+and the new ones will have a value of **2** in the `sample` column.
+
+Alternatively, you can *replace* the sample with a new one.
+To do that, first delete the existing rows in the table:
+
+* With the table selected, click the **Delete** tool at the 
+right of the table.
+* Choose **Delete All Cases** from the menu that appears
+
+Then click the **Get 50 people** button again to get a new sample of 50.
+
+In either case, 
+the graph will update automatically to reflect the new data.
+
+## Preparing for the next step
+
+Time for instructional sleight-of-hand...
+
+Your sample is *randomly* chosen from the NHANES database of 10-year-olds. 
+It may not be suitable for what is to come. 
+
+To make sure we have a sample that is suitable for our purposes,
+we will replace the sample with a new one where the mean height of the girls is, oh, between 1 and 2.5 cm taller than the mean height of the boys.
+That will produce a situation where we can see that the girls are taller but we will be unable to reject the null hypothesis that the two groups have the same mean height.
+
+Therefore:
+
+* Hover over the "mean" lines for the two groups to see their values.
+* If the girls are taller than the boys by less than 1 cm, or more than 2.5 cm, delete all cases and get a new sample.

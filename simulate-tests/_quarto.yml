@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Simulate Tests"
+  page-navigation: true
   description: "A CODAP guide to simulation-based tests."
   sidebar:
     style: "docked"

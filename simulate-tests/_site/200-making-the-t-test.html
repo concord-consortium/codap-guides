@@ -30,6 +30,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./300-collecting-ten-tests.html" rel="next">
+<link href="./100-data-from-nhanes.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -120,7 +122,7 @@ ul.task-list li input[type="checkbox"] {
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content page-columns page-full" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -140,7 +142,43 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
     <script src="src/awash-functions.js"></script>
-<p><em>This chapter is under construction.</em></p>
+<p>The live CODAP window below has a suitable sample of 50 10-year-olds. Let’s perform a t-test for difference of means. We’ll use a CODAP plugin called <strong>testimate</strong>. Remember, we’re expecting that we will <em>not</em> be able to reject the null; that is, we imagine we’ll get <em>p</em> &gt; 0.05.</p>
+<div class="callout-tip callout callout-style-default callout-captioned">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-caption-container flex-fill">
+We adjusted the table…
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>As you will see, we re-ordered the table so that the columns we need are at the left. That will make it easier to make graphs and to use the testimate plugin.</p>
+<p>CODAP uses a lot of screen space, especially when using CODAP inside this web site! This is just one of many techniques you can use to make life easier.</p>
+</div>
+</div>
+<ul>
+<li><p>In the <strong>Plugins</strong> menu, choose <strong>Statistical Inference</strong> and then <strong>Testimate</strong>. The plugin appears. You may need to move things around to make sure you can see both the table and the plugin.</p></li>
+<li><p>Drag <code>Height</code> from the table to the <strong>drop attribute here</strong> box in <strong>testimate</strong>. (Notice that the box’s subtitle is “outcome/primary attribute.”) The plugin fills with the results of a test; by default that’s a test of the mean of <code>Height</code> against zero.</p></li>
+<li><p>Drag <code>Sex</code> into the new <strong>drop attribute here</strong> box for the predictor attribute. The test does not change.</p></li>
+<li><p>In the menu at the top, choose <strong>difference of means: Height grouped by Sex</strong>. That’s our test!</p></li>
+</ul>
+<div class="column-page-right">
+<script>
+    awash.liveFromCode("KJ2PZXy5a3MeKwg58ydl");
+</script>
+</div>
+<p>Study that test display. You should see a p-value of about 0.2. As you look closely, you should notice several things:</p>
+<ul>
+<li><p>The difference is <em>negative</em>, that is, the difference is the mean height of the boys minus that of the girls (who are taller).</p></li>
+<li><p>The test is whether the difference is not zero, that is, it’s two-sided.</p></li>
+</ul>
+<p>But we believe the girls taller than the boys, and that’s what we’re trying to show. So we want a one-sided test, and we would prefer that the difference be positive. Here’s how to do that:</p>
+<ul>
+<li>Lower in the plugin, in the blue stripe, click the <strong>[Male]</strong> button. That will swap the order of the subtraction. Now the difference is positive.</li>
+<li>Click the small <strong>≠</strong> button. It changes to <strong>&gt;</strong>. That will make the test one-sided.</li>
+</ul>
+<p>With a one-sided test, the p-value is about 0.1.</p>
 
 
 
@@ -292,6 +330,18 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
 });
 </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./100-data-from-nhanes.html" class="pagination-link">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Getting data from NHANES</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./300-collecting-ten-tests.html" class="pagination-link">
+        <span class="nav-page-text">Collecting ten tests</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
 </div> <!-- /content -->
 
 

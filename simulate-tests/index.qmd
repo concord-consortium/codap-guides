@@ -5,3 +5,17 @@ title: "Simulate Tests"
 {{< include _awash-setup.qmd >}}
 
 This guide is under construction.
+
+This site will give readers hands-on experience in simulating 
+traditional statistical tests using CODAP. 
+You will develop practical understanding of how to perform simulations 
+and interpret the results within the CODAP environment.
+It might even inspire you to use CODAP in your own work,
+either to simulate tests to enhance you students' understanding
+or to use this wonderful tool to explore other topics.
+
+It loosely follows the sequence of topics in two papers by Tim Erickson
+and Karin Binder, published in 2027 in _Teaching Statistics_.
+In addition to illustrating those topics, 
+it lets us elaborate a bit on ideas for which there was not space in the papers themselves.
+

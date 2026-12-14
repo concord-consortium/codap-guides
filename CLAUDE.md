@@ -4,7 +4,7 @@ Quarto website guides to CODAP, by Tim Erickson. Each guide is its own folder (`
 
 ## Starting a new guide
 
-Copy the skeleton from `arcana/` (the reference for look and feel): `_quarto.yml` (change the title and sidebar), `styles.css`, `.gitignore`, `deploy-ftp.sh`. In the copied `deploy-ftp.sh`, change `REMOTE_DIR` to `public_html/guides/<new-folder>`, matching the local folder name. Add the folder to `GUIDES` in `sync-shared.sh` and run `./sync-shared.sh <new-folder>` to bring in the shared files. Add a link to the new guide in the root `index.html`.
+Copy the skeleton from `arcana/` (the reference for look and feel): `_quarto.yml` (change the title and sidebar; keep `page-navigation: true` for Previous/Next links), `styles.css`, `.gitignore`, `deploy-ftp.sh`. In the copied `deploy-ftp.sh`, change `REMOTE_DIR` to `public_html/guides/<new-folder>`, matching the local folder name. Add the folder to `GUIDES` in `sync-shared.sh` and run `./sync-shared.sh <new-folder>` to bring in the shared files. Add a link to the new guide in the root `index.html`.
 
 ## Shared files
 
