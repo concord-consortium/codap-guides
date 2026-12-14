@@ -1,9 +1,30 @@
 [
   {
+    "objectID": "100-data-from-nhanes.html",
+    "href": "100-data-from-nhanes.html",
+    "title": "Getting data from NHANES",
+    "section": "",
+    "text": "Our goal is to make a graph something like this one, which is Figure 1 from the Erickson and Binder paper:\n[Figure 1 from Erickson and Binder](<art/Figure 1 50 heights by sex.png>{width=60%})\nTo make that graph, we need data, but the papers don’t describe how to get it.\nLet’s do it step by step; even if you have no CODAP experience, you should be able to follow along. You can do that here in this guide, or you can make a separate tab in your browser and follow these instructions there.\nWe will use a CODAP plugin to get data from the National Health and Nutrition Examination Survey (NHANES). The NHANES data is publicly available and contains information on over 10,000 individuals in the United States–including their sex, age, height, weight, and many other variables.\nIn the plugin, you will see controls to select the variables you want to include in your dataset. We will need only Sex and Height for our purposes, and they are defaults—but you can add additional variables if you wish.\nWe will, however, want to filter the data to include only 10-year-olds. Here’s how to do that:\n\nGo to the Plugins menu. Under Getting Data, choose NHANES Portal. In the text under summary, notice which variables we will get. They include Sex and Height.\nFor “How many people?” enter “50.” That’s our sample size.\nClick to get the options panel. There, choose ages from 10 to 10.\nPress the Get 50 people button. A table appears called “NHANES data.”\nMake the table wider. Stretch it out so you can see more columns—including Sex and Height. Note: you may need to move it over the NHANES plugin to get enough room. That’s OK.\n\n\n\n\nNow for the graph.\n\nMake a graph by clicking the Graph button in the CODAP toolbar. A graph appears with 50 points randomly scattered. Let’s organize them!\nDrag Height to the horizontal axis. The points arrange themselves along the axis.\nDrag Sex to the vertical axis. Now we have two parallel dot plots.\nClick the Measure tool to the right of the graph. A menu appears.\nUnder Measures of Center, choose Mean. Mean lines appear for each group. Excellent!\nA finishing touch: Drag Sex over the graph and plop it into the middle of the graph. That creates a “legend”—and colors the two groups."
+  },
+  {
+    "objectID": "200-making-the-t-test.html",
+    "href": "200-making-the-t-test.html",
+    "title": "Making the t test",
+    "section": "",
+    "text": "This chapter is under construction."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Simulate Tests",
     "section": "",
     "text": "This guide is under construction."
+  },
+  {
+    "objectID": "300-collecting-ten-tests.html",
+    "href": "300-collecting-ten-tests.html",
+    "title": "Collecting ten tests",
+    "section": "",
+    "text": "This chapter is under construction."
   }
 ]

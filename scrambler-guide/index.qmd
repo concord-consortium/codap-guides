@@ -1,8 +1,8 @@
 ---
-title: "scrambler"
+title: "Scrambler Guide"
 ---
 
-{{< include _scrambler-header.qmd  >}}
+{{< include _awash-setup.qmd >}}
 
 ![The scrambler window, all ready to go!](art/scrambler-plugin-basic.png){width=60% fig-align="center"}
 

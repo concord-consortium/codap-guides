@@ -1,0 +1,7 @@
+---
+title: "Making the t test"
+---
+
+{{< include _awash-setup.qmd >}}
+
+*This chapter is under construction.*

@@ -1,8 +1,8 @@
 ---
-title: "scrambler"
+title: "Scrambler Guide"
 ---
 
-{{< include _scrambler-header.qmd  >}}
+{{< include _awash-setup.qmd >}}
 
 ## Analysis
 

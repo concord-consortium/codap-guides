@@ -1,4 +1,8 @@
-{{< include _simmer-header.qmd  >}}
+---
+title: "Simmer Guide"
+---
+
+{{< include _awash-setup.qmd >}}
 
 ## Fair and unfair coins
 

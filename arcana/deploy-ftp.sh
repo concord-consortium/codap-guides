@@ -27,6 +27,7 @@ if ! command -v lftp >/dev/null 2>&1; then
 fi
 
 cd "$(dirname "$0")"
+../sync-shared.sh "$(basename "$PWD")"   # bring in the master files from _shared/
 quarto render
 
 echo "Deploying $(basename "$PWD") to $REMOTE_DIR"

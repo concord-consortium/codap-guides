@@ -11,6 +11,9 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
+      - href: 100-data-from-nhanes.qmd
+      - href: 200-making-the-t-test.qmd
+      - href: 300-collecting-ten-tests.qmd
 
 format:
   html:

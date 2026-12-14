@@ -4,7 +4,15 @@ Quarto website guides to CODAP, by Tim Erickson. Each guide is its own folder (`
 
 ## Starting a new guide
 
-Copy the skeleton from `arcana/` (the reference for look and feel): `_quarto.yml` (change the title and sidebar), `styles.css`, `_awash-setup.qmd`, `src/awash-functions.js`, `.gitignore`, `deploy-ftp.sh`. In the copied `deploy-ftp.sh`, change `REMOTE_DIR` to `public_html/guides/<new-folder>`. Add a link to the new guide in the root `index.html`.
+Copy the skeleton from `arcana/` (the reference for look and feel): `_quarto.yml` (change the title and sidebar), `styles.css`, `.gitignore`, `deploy-ftp.sh`. In the copied `deploy-ftp.sh`, change `REMOTE_DIR` to `public_html/guides/<new-folder>`, matching the local folder name. Add the folder to `GUIDES` in `sync-shared.sh` and run `./sync-shared.sh <new-folder>` to bring in the shared files. Add a link to the new guide in the root `index.html`.
+
+## Shared files
+
+`_shared/` holds the master copies of files that every guide uses: `_awash-setup.qmd` and `src/awash-functions.js`. Each guide keeps its own copy, because Quarto needs them inside the guide's folder.
+
+- Edit the master in `_shared/`, never a guide's copy. Then run `./sync-shared.sh` from the repo root to update every guide, or let each guide's `deploy-ftp.sh` do it before rendering.
+- `sync-shared.sh` won't overwrite a guide's copy that is newer than the master. It shows the difference and stops. Move the change into `_shared/` (or rerun with `--force` to discard it).
+- `styles.css` is still per guide.
 
 ## Page conventions
 
@@ -22,7 +30,7 @@ Copy the skeleton from `arcana/` (the reference for look and feel): `_quarto.yml
 
 ## Render and deploy
 
-From a guide's folder: `source ~/.zprofile && ./deploy-ftp.sh`. The script runs `quarto render`, then mirrors `_site/` to the server with `lftp mirror --delete`.
+From a guide's folder: `source ~/.zprofile && ./deploy-ftp.sh`. The script runs `sync-shared.sh` for that guide, then `quarto render`, then mirrors `_site/` to the server with `lftp mirror --delete`.
 
 - `~/.zprofile` holds only the FTP host, username and password. Never print them, so don't `cat` or `grep` that file.
 - Each script hard-codes its own `REMOTE_DIR`. Because of `--delete`, a wrong folder would wipe another guide, so never read the upload folder from an environment variable.
