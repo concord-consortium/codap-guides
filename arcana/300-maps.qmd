@@ -134,4 +134,4 @@ Do the colors fit with your preconceptions about population density in Sweden?
 When we combine accessible public data with mapping, 
 we create opportunities for students to explore social and environmental issues anywhere in the world.
 
-Of course CODAP's mapping capabilities don't match those of a real, professional, GIS system. But they are good enough to support a lot of interesting investigations---but they are easier to learn, and they're free!
+Of course CODAP's mapping capabilities don't match those of a real, professional, GIS system. But they are good enough to support a lot of interesting investigations---and they are easier to learn, and they're free!

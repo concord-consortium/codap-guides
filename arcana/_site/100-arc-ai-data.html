@@ -217,6 +217,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
    
   <ul>
   <li><a href="#whats-next" id="toc-whats-next" class="nav-link active" data-scroll-target="#whats-next">What’s next?</a></li>
+  <li><a href="#just-in-case" id="toc-just-in-case" class="nav-link" data-scroll-target="#just-in-case">Just in case</a></li>
   </ul>
 </nav>
     </div>
@@ -271,7 +272,7 @@ Use this prompt
 </div>
 <p>Now we will insert that table into CODAP using the “live” CODAP window below.</p>
 <ul>
-<li>First, press the <strong>Copy</strong> button in your Claude window (not the illustration above!) to copy the text—that is, the entire data table–to your clipboard. If you’re using some other system, select the text and copy it manually.</li>
+<li>First, press the <strong>Copy</strong> button in your Claude window (not in the illustration above!) to copy the text—that is, the entire data table—to your clipboard. If you’re using some other system, select the text and copy it manually.</li>
 <li>In the CODAP window below, press the button labeled <strong>Create New Document</strong>.</li>
 <li>Next, still in the CODAP window, click the <strong>Tables</strong> tool to create a new table.</li>
 <li>In the menu that appears, choose <strong>New from clipboard</strong>, as shown in the illustration at right.</li>
@@ -291,7 +292,7 @@ Use this prompt
 </script>
 </div>
 <p>This data table is now ready for analysis. You can sort the data, create graphs, and explore relationships between the variables.</p>
-<p>You can even create new variables! So, for example, you could create a new variable called <code>GDP_per_cap</code> by dividing the <code>GDP</code> by the <code>Population</code>.</p>
+<p>You can even create new variables! So, for example, you could create a new variable called <code>GDP_per_cap</code> by dividing the <code>GDP</code> by the <code>Population</code>. Here’s how:</p>
 <ul>
 <li>Click on the table header to select the table.</li>
 <li>Click the gray, circular <strong>+</strong> button in the upper right corner of the table to add a new attribute.</li>
@@ -303,12 +304,16 @@ Use this prompt
 <p>Pretty cool!</p>
 <p>A caveat: of course you have to be careful about data from an LLM. It may not be accurate, and it may not be up to date. So check.</p>
 <p>Also, be sure to read what else the LLM tells you about the data. For example, Claude told me that the GDP was in billions of dollars. Whose dollars? USD.</p>
-<section id="whats-next" class="level2 page-columns page-full">
+<section id="whats-next" class="level2">
 <h2 class="anchored" data-anchor-id="whats-next">What’s next?</h2>
 <ul>
 <li>Get data on some other topic! Make graphs! Make models! One idea: get the number of stories and the heights of the 100 tallest buildings. What do you predict about the relationship between these two variables?</li>
 <li>You want to see the Europe data on a map? We’ll do that in the <a href="./300-maps.html">maps chapter</a>.</li>
 </ul>
+</section>
+<section id="just-in-case" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="just-in-case">Just in case</h2>
+<p>If for some reason you weren’t able to use the <code>csv</code> on the clipboard to create a data table, this is what ours looked like. You can use it to try making graphs about European countries or otherwise do some data analysis.</p>
 <div class="column-page-right">
 <script>
     /*

@@ -31,12 +31,90 @@ When you run the program, the values of `die` get sent to CODAP.
 
 The live example below has a simulation that rolls two six-sided dice. 
 
+* Press the round, green "play" button to run the program.
+A data table appears with 36 pairs of values.
+* Make a new column (attribute) and call it `sum`.
+* Give it a formula to add the two dice (i.e., `die1 + die2`).
+* Graph `sum`.
+
+::: {.column-page-right}
+<script>
+    awash.liveFromCode("gOEzojPpnru7JYnf89ZK");
+</script>
+:::
+
+Of course the graph will not show the theoretical triangular graph we "expect."
+Explore!
+Here are some ideas:
+
+* Add additional data to make the graph closer to theory. 
+How many cases do you need?
+* Change the program to be about eight-sided dice.
+* Change the program to be about adding three dice.
+* Delete the program and make something entirely new!
+
+As you do these, notice how you're thinking and how you 
+adapt to what the plugin does.
+
+For example, you probably have to delete cases so that you don't "pollute" 
+your new eight-sided data with the six-sided data you had before.
+How do you cope with that?
+
+Or you may decide that you want to keep all of the data so you can compare.
+What strategies do you use in order to make that possible?
+
+As you work those things out, consider:
+
+* What part of what you're doing counts as "computational thinking"?
+* What _data moves_ do you have to do to get what you want?
+
 ## A more complicated example
 
 Now imagine you're teaching about the effects of sample size. 
-The simulation in the live example below samples data from a Normal distribution under several different conditions.
+In the live example below, we have created a program 
+that samples from a standard Normal distribution.
+It collects 100 samples of size $N = 10$ 
+and then computes their sample means. 
 
-We want several different sample sizes, and we want two different population means.
+* Change the program so that it will collect samples of size $N = 100$ and run it.
+The **simmer** plugin will add the new data (100 means) to the dataset and update the graph.
+* Make sure you see what we did in order to make the graph update correctly!
+* Change to samples of size $N = 1000$ and do the same.
+* Select the graph and use the **Measure** palette on the right
+to display the standard deviations. 
+
+::: {.column-page-right}
+<script>
+    awash.liveFromCode("JQh2lp4IB378T030EvCH");
+</script>
+:::
+
+Want an advanced task? Start this process over, but this time use data moves and calculation in CODAP
+to make a graph with a function that shows how the spread changes with $N$ using
+a square-rooty relationship. 
+
+You might end up with a graph like this:
+
+![The standard deviation $S$ of the 100 sample means as a function of sample size $N$. The function is $S = \frac{1}{\sqrt{N}}$.](art/S-vs-N-sample-sizes.png){width=60%}
+
+::: {.callout-tip}
+## Pedagogical considerations
+
+On this page, we have made the simulations for you.
+Your job was to change the existing programs. 
+Would it be better if you had to make them yourself?
+
+Of course. 
+
+Wait: maybe not! 
+A pre-made program lets you experiment with higher-level ideas sooner,
+while at the same time, making changes exposes you to the syntax.
+Lots of materials using formal languages like R or Python use this strategy.
+But be honest: have you ever felt that students changing pre-written programs 
+were not _really_ doing the work? 
+How does that feel using block programming in CODAP?
+
+:::
 
 ## Reflection
 Why would you ever want to use this plugin? 

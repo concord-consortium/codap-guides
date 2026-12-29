@@ -36,7 +36,7 @@ When I did this just now, my Claude window looked like this:
 
 Now we will insert that table into CODAP using the "live" CODAP window below.
 
-* First, press the **Copy** button in your Claude window (not the illustration above!) to copy the text---that is, the entire data table--to your clipboard. If you're using some other system, select the text and copy it manually.
+* First, press the **Copy** button in your Claude window (not in the illustration above!) to copy the text---that is, the entire data table---to your clipboard. If you're using some other system, select the text and copy it manually.
 * In the CODAP window below, press the button labeled **Create New Document**.
 * Next, still in the CODAP window, click the **Tables** tool to create a new table.
 * In the menu that appears, choose **New from clipboard**, as shown in the illustration at right.
@@ -58,6 +58,7 @@ You can sort the data, create graphs, and explore relationships between the vari
 
 You can even create new variables!
 So, for example, you could create a new variable called `GDP_per_cap` by dividing the `GDP` by the `Population`.
+Here's how:
 
 * Click on the table header to select the table.
 * Click the gray, circular **+** button in the upper right corner of the table to add a new attribute.
@@ -82,6 +83,14 @@ For example, Claude told me that the GDP was in billions of dollars. Whose dolla
 One idea: get the number of stories and the heights of the 100 tallest buildings. What do you predict about the relationship between these two variables?
 * You want to see the Europe data on a map? We'll do that in the [maps chapter](300-maps.qmd).
 
+
+## Just in case
+
+If for some reason you weren't able to use the `csv` on the
+clipboard to create a data table, 
+this is what ours looked like. 
+You can use it to try making graphs about European countries
+or otherwise do some data analysis. 
 
 ::: {.column-page-right}
 <script>

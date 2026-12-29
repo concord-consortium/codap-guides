@@ -53,7 +53,7 @@
     "href": "300-maps.html#reflection",
     "title": "Maps",
     "section": "Reflection",
-    "text": "Reflection\nWhen we combine accessible public data with mapping, we create opportunities for students to explore social and environmental issues anywhere in the world.\nOf course CODAP’s mapping capabilities don’t match those of a real, professional, GIS system. But they are good enough to support a lot of interesting investigations—but they are easier to learn, and they’re free!"
+    "text": "Reflection\nWhen we combine accessible public data with mapping, we create opportunities for students to explore social and environmental issues anywhere in the world.\nOf course CODAP’s mapping capabilities don’t match those of a real, professional, GIS system. But they are good enough to support a lot of interesting investigations—and they are easier to learn, and they’re free!"
   },
   {
     "objectID": "index.html",
@@ -88,7 +88,7 @@
     "href": "100-arc-ai-data.html",
     "title": "Data from AI",
     "section": "",
-    "text": "One of the first things to learn in CODAP is how to get data into the program. Awash in Data covers this topic in some detail, but it does not yet discuss the use of AI to generate or assist with data collection.\nYou can use LLM tools such as Claude or ChatGPT to find or generate data, and import that data into CODAP. The overall plan is to get text in csv format and then paste it into a CODAP data table.\nSuppose we want a dataset about countries in Europe. Let’s do that step by step.\nWe can ask an LLM to generate csv text using a prompt such as the one in the box below:\nWhen I did this just now, my Claude window looked like this:\nNow we will insert that table into CODAP using the “live” CODAP window below.\nShazam! The data table appears!\nThis data table is now ready for analysis. You can sort the data, create graphs, and explore relationships between the variables.\nYou can even create new variables! So, for example, you could create a new variable called GDP_per_cap by dividing the GDP by the Population.\nPretty cool!\nA caveat: of course you have to be careful about data from an LLM. It may not be accurate, and it may not be up to date. So check.\nAlso, be sure to read what else the LLM tells you about the data. For example, Claude told me that the GDP was in billions of dollars. Whose dollars? USD."
+    "text": "One of the first things to learn in CODAP is how to get data into the program. Awash in Data covers this topic in some detail, but it does not yet discuss the use of AI to generate or assist with data collection.\nYou can use LLM tools such as Claude or ChatGPT to find or generate data, and import that data into CODAP. The overall plan is to get text in csv format and then paste it into a CODAP data table.\nSuppose we want a dataset about countries in Europe. Let’s do that step by step.\nWe can ask an LLM to generate csv text using a prompt such as the one in the box below:\nWhen I did this just now, my Claude window looked like this:\nNow we will insert that table into CODAP using the “live” CODAP window below.\nShazam! The data table appears!\nThis data table is now ready for analysis. You can sort the data, create graphs, and explore relationships between the variables.\nYou can even create new variables! So, for example, you could create a new variable called GDP_per_cap by dividing the GDP by the Population. Here’s how:\nPretty cool!\nA caveat: of course you have to be careful about data from an LLM. It may not be accurate, and it may not be up to date. So check.\nAlso, be sure to read what else the LLM tells you about the data. For example, Claude told me that the GDP was in billions of dollars. Whose dollars? USD."
   },
   {
     "objectID": "100-arc-ai-data.html#whats-next",
@@ -96,6 +96,13 @@
     "title": "Data from AI",
     "section": "What’s next?",
     "text": "What’s next?\n\nGet data on some other topic! Make graphs! Make models! One idea: get the number of stories and the heights of the 100 tallest buildings. What do you predict about the relationship between these two variables?\nYou want to see the Europe data on a map? We’ll do that in the maps chapter."
+  },
+  {
+    "objectID": "100-arc-ai-data.html#just-in-case",
+    "href": "100-arc-ai-data.html#just-in-case",
+    "title": "Data from AI",
+    "section": "Just in case",
+    "text": "Just in case\nIf for some reason you weren’t able to use the csv on the clipboard to create a data table, this is what ours looked like. You can use it to try making graphs about European countries or otherwise do some data analysis."
   },
   {
     "objectID": "200-arc-arbor.html",
@@ -123,14 +130,14 @@
     "href": "400-probability-simulation.html#a-simple-example",
     "title": "Probability Simulation using Block Programming",
     "section": "A simple example",
-    "text": "A simple example\nThe live example below has a simulation that rolls two six-sided dice."
+    "text": "A simple example\nThe live example below has a simulation that rolls two six-sided dice.\n\nPress the round, green “play” button to run the program. A data table appears with 36 pairs of values.\nMake a new column (attribute) and call it sum.\nGive it a formula to add the two dice (i.e., die1 + die2).\nGraph sum.\n\n\n\n\nOf course the graph will not show the theoretical triangular graph we “expect.” Explore! Here are some ideas:\n\nAdd additional data to make the graph closer to theory. How many cases do you need?\nChange the program to be about eight-sided dice.\nChange the program to be about adding three dice.\nDelete the program and make something entirely new!\n\nAs you do these, notice how you’re thinking and how you adapt to what the plugin does.\nFor example, you probably have to delete cases so that you don’t “pollute” your new eight-sided data with the six-sided data you had before. How do you cope with that?\nOr you may decide that you want to keep all of the data so you can compare. What strategies do you use in order to make that possible?\nAs you work those things out, consider:\n\nWhat part of what you’re doing counts as “computational thinking”?\nWhat data moves do you have to do to get what you want?"
   },
   {
     "objectID": "400-probability-simulation.html#a-more-complicated-example",
     "href": "400-probability-simulation.html#a-more-complicated-example",
     "title": "Probability Simulation using Block Programming",
     "section": "A more complicated example",
-    "text": "A more complicated example\nNow imagine you’re teaching about the effects of sample size. The simulation in the live example below samples data from a Normal distribution under several different conditions.\nWe want several different sample sizes, and we want two different population means."
+    "text": "A more complicated example\nNow imagine you’re teaching about the effects of sample size. In the live example below, we have created a program that samples from a standard Normal distribution. It collects 100 samples of size \\(N = 10\\) and then computes their sample means.\n\nChange the program so that it will collect samples of size \\(N = 100\\) and run it. The simmer plugin will add the new data (100 means) to the dataset and update the graph.\nMake sure you see what we did in order to make the graph update correctly!\nChange to samples of size \\(N = 1000\\) and do the same.\nSelect the graph and use the Measure palette on the right to display the standard deviations.\n\n\n\n\nWant an advanced task? Start this process over, but this time use data moves and calculation in CODAP to make a graph with a function that shows how the spread changes with \\(N\\) using a square-rooty relationship.\nYou might end up with a graph like this:\n\n\n\nThe standard deviation \\(S\\) of the 100 sample means as a function of sample size \\(N\\). The function is \\(S = \\frac{1}{\\sqrt{N}}\\).\n\n\n\n\n\n\n\n\nPedagogical considerations\n\n\n\nOn this page, we have made the simulations for you. Your job was to change the existing programs. Would it be better if you had to make them yourself?\nOf course.\nWait: maybe not! A pre-made program lets you experiment with higher-level ideas sooner, while at the same time, making changes exposes you to the syntax. Lots of materials using formal languages like R or Python use this strategy. But be honest: have you ever felt that students changing pre-written programs were not really doing the work? How does that feel using block programming in CODAP?"
   },
   {
     "objectID": "400-probability-simulation.html#reflection",
