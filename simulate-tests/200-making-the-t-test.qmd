@@ -36,7 +36,7 @@ That's our test!
 
 ::: {.column-page-right}
 <script>
-    awash.liveFromCode("KJ2PZXy5a3MeKwg58ydl");
+    awash.liveFromCode("dfqngD00NtqqN3togXpi");
 </script>
 :::
 
@@ -50,7 +50,7 @@ height of the boys minus that of the girls (who are taller).
 * The test is whether the difference is not zero, that is,
 it's two-sided.
 
-But we believe the girls taller than the boys, and that's 
+But we believe the girls are taller than the boys, and that's 
 what we're trying to show. 
 So we want a one-sided test, and we would prefer that the difference be positive. 
 Here's how to do that:
@@ -61,3 +61,16 @@ Now the difference is positive.
 It changes to **>**. That will make the test one-sided.
 
 With a one-sided test, the p-value is about 0.1.
+
+## Emitting the test results
+
+We are going to want to look at many tests, 
+and we don't want to write them all down by hand.
+So we will have testimate emit these results of this test into a table.
+
+* At the bottom of the plugin, click **emit these results**.
+
+A new table appears with values from the test display. 
+These include the p-value (`pValue`), the sample means, the difference of means (`diff`), and others.
+
+On the next page, we will get more samples and emit their data into this table.

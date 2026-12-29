@@ -1,5 +1,5 @@
 ---
-title: "Getting data from NHANES"
+title: "Getting data"
 ---
 
 {{< include _awash-setup.qmd >}}
@@ -98,10 +98,11 @@ Your sample is *randomly* chosen from the NHANES database of 10-year-olds.
 It may not be suitable for what is to come. 
 
 To make sure we have a sample that is suitable for our purposes,
-we will replace the sample with a new one where the mean height of the girls is, oh, between 1 and 2.5 cm taller than the mean height of the boys.
+we will need to have a sample where the mean height of the girls is, oh, between 1 and about 3 cm taller than the mean height of the boys.
 That will produce a situation where we can see that the girls are taller but we will be unable to reject the null hypothesis that the two groups have the same mean height.
 
 Therefore:
 
 * Hover over the "mean" lines for the two groups to see their values.
-* If the girls are taller than the boys by less than 1 cm, or more than 2.5 cm, delete all cases and get a new sample.
+* If the girls are taller than the boys by less than 1 cm, or more than 3 cm, delete all of the cases and get a new sample.
+* Repeat until you get a suitable sample!

@@ -4,4 +4,29 @@ title: "Collecting ten tests"
 
 {{< include _awash-setup.qmd >}}
 
-*This chapter is under construction.*
+The live demo below has our data with a t-test already created.
+The data table has just one sample of 50.
+
+We're now going to simulate having a class with ten groups.
+Each group is going to get a sample of 50 cases
+from NHANES.
+We will perform a t-test for difference of means on their sample,
+and emit all ten sets of test results to a new 
+table called **tests and estimates**.
+
+* step one
+
+
+::: {.column-page-right}
+<script>
+    awash.liveFromCode("BAR3ot7R1cdH5DB30nUg");
+</script>
+:::
+
+## A test for Bill:
+
+::: {.column-page-right}
+<script>
+    awash.liveFromCode("Owe4XFAbzLNqsJPLKG1M");
+</script>
+:::

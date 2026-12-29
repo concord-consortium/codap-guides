@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Simulate Tests - Getting data from NHANES</title>
+<title>Simulate Tests - Getting data</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -71,7 +71,7 @@ ul.task-list li input[type="checkbox"] {
   <header id="quarto-header" class="headroom fixed-top">
   <nav class="quarto-secondary-nav" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
     <div class="container-fluid d-flex justify-content-between">
-      <h1 class="quarto-secondary-nav-title">Getting data from NHANES</h1>
+      <h1 class="quarto-secondary-nav-title">Getting data</h1>
       <button type="button" class="quarto-btn-toggle btn" aria-label="Show secondary navigation">
         <i class="bi bi-chevron-right"></i>
       </button>
@@ -101,7 +101,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./100-data-from-nhanes.html" class="sidebar-item-text sidebar-link active">Getting data from NHANES</a>
+  <a href="./100-data-from-nhanes.html" class="sidebar-item-text sidebar-link active">Getting data</a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -133,7 +133,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title d-none d-lg-block">Getting data from NHANES</h1>
+<h1 class="title d-none d-lg-block">Getting data</h1>
 </div>
 
 
@@ -198,11 +198,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="preparing-for-the-next-step">Preparing for the next step</h2>
 <p>Time for instructional sleight-of-hand…</p>
 <p>Your sample is <em>randomly</em> chosen from the NHANES database of 10-year-olds. It may not be suitable for what is to come.</p>
-<p>To make sure we have a sample that is suitable for our purposes, we will replace the sample with a new one where the mean height of the girls is, oh, between 1 and 2.5 cm taller than the mean height of the boys. That will produce a situation where we can see that the girls are taller but we will be unable to reject the null hypothesis that the two groups have the same mean height.</p>
+<p>To make sure we have a sample that is suitable for our purposes, we will need to have a sample where the mean height of the girls is, oh, between 1 and about 3 cm taller than the mean height of the boys. That will produce a situation where we can see that the girls are taller but we will be unable to reject the null hypothesis that the two groups have the same mean height.</p>
 <p>Therefore:</p>
 <ul>
 <li>Hover over the “mean” lines for the two groups to see their values.</li>
-<li>If the girls are taller than the boys by less than 1 cm, or more than 2.5 cm, delete all cases and get a new sample.</li>
+<li>If the girls are taller than the boys by less than 1 cm, or more than 3 cm, delete all of the cases and get a new sample.</li>
+<li>Repeat until you get a suitable sample!</li>
 </ul>
 
 

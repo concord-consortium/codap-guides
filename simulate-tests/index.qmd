@@ -11,7 +11,7 @@ traditional statistical tests using CODAP.
 You will develop practical understanding of how to perform simulations 
 and interpret the results within the CODAP environment.
 It might even inspire you to use CODAP in your own work,
-either to simulate tests to enhance you students' understanding
+either to simulate tests to enhance your students' understanding
 or to use this wonderful tool to explore other topics.
 
 It loosely follows the sequence of topics in two papers by Tim Erickson
