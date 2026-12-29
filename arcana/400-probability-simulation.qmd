@@ -95,7 +95,7 @@ a square-rooty relationship.
 
 You might end up with a graph like this:
 
-![The standard deviation $S$ of the 100 sample means as a function of sample size $N$. The function is $S = \frac{1}{\sqrt{N}}$.](art/S-vs-N-sample-sizes.png){width=60%}
+![The standard deviation $S$ of the 100 sample means as a function of sample size $N$. The function is $S = \frac{1}{\sqrt{N}}$.](art/S-vs-N-graph.png){width=60%}
 
 ::: {.callout-tip}
 ## Pedagogical considerations
