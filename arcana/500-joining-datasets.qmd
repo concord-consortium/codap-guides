@@ -114,5 +114,26 @@ filling out the form included the whole rent for a shared house---or included bo
 * The person filling out the form might have thought
 they wanted the *annual* cost of rent, when the form
 asked for *monthly*. 
+
+But then again, data often beats assumptions. 
+If you sort your table by rent, decreasing,
+you'll find that there are *fifteen* people in
+households paying that top rent. 
+If the value for `SERIAL` is the same, 
+those people are living together. 
+With the additional columns, you can 
+make better explanations. 
+
+So who are they? 
+Some are as we suspected, such as the 82-year-old couple
+or the four housemates, two women and two men, who are 21 and 22.
+
+Then there is another group of four. 
+Look at their ages. To me, it looks like a mom, a (well-paid) dad, and two young kids.
+
+And what about the two women in their mid-20s, both with jobs? 
+Roommates? Sisters? A couple?
+
+You can almost start to write stories about these people!
 :::
 
