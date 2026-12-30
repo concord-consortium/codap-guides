@@ -22,8 +22,8 @@ website:
         href: 300-maps.qmd
       - text: "Probability Simulation"
         href: 400-probability-simulation.qmd
-      - text: "Advanced Data Moves"
-        href: 500-advanced-data-moves.qmd
+      - text: "Joining Datasets"
+        href: 500-joining-datasets.qmd
       - text: "Unexpected Public Data"
         href: 600-public-data.qmd
       - text: "Emergent Behavior"

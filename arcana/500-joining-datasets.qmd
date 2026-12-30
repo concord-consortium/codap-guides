@@ -1,0 +1,115 @@
+---
+title: "Joining two datasets"
+---
+
+{{< include _awash-setup.qmd >}}
+
+You can read more about CODAP and joining in *Awash in Data* (of course) at [this link](https://codap.xyz/awash/03.50-Joining.html).
+
+Let's talk about an advanced data move: joining.
+The basic idea behind a "join" is to connect two datasets so you can analyze them together. 
+
+For example, suppose you have a dataset of households that includes the monthly rental cost. 
+And you also have a dataset of people and their annual incomes.
+You might have a conjecture that people with higher incomes live in places that cost more to rent. 
+To study that---for example, to make a graph of rent against income---you need the data to be in the same dataset.
+
+To do that, you need to know what household each person is in. 
+If you knew that, you could imagine making a column for `rent` for each person, and writing the rent in that space.
+
+::: {.callout-warning}
+If there were two people in the household, however, each one would get the same rent; 
+it wouldn't get split by default unless you did some careful formula-writing. 
+We will ignore this problem. 
+:::
+
+How should we do that?
+We need a *key*.
+This is a unique value that appears in the person record
+and also in the household record, so we can connect them.
+You can think of it as an address, like "6 Vulcan Terrace," but in reality it's probably a unique, arbitrary string or number, such as `725636CA2`.
+
+The live demo below has two tables---two datasets---one
+of *people* in Vermont, 
+and another of *households* in Vermont. 
+(To reduce the file size, we have restricted the data to 1% of Vermonters who report paying rent.)
+
+The two tables have a common column, called `SERIAL`.
+It's a serial number for the household.
+If you study the `Persons` table, you will see that some
+of the people share the same value for `SERIAL`---that is,
+they live in the same place.
+
+Let's do that rent-versus-income investigation. 
+Notice that `rent` is in the household table, while
+`income` is with the persons. 
+
+We need to join the two tables. 
+This time, we want to add the information in 
+`Households` to the corresponding information in `Persons`, not the other way around. 
+The key field is `SERIAL`, so here is what you do:
+
+* Start in the `Households` table...
+* ... and drag `SERIAL` (the column *header*)
+into the `Persons` table...
+* ... and drop it on the `SERIAL` column header there.
+* Did new columns appear? 
+If not, scroll that table to the right. 
+They might be hidden.
+
+Shazam! CODAP adds the additional columns to the `Persons` table, so you can see the rent that corresponds to each person.
+
+
+::: {.column-page-right}
+<script>
+    awash.liveFromCode("Df6a1MRvlHbCRXRyXY8M");
+</script>
+:::
+
+::: {.column-margin}
+![Monthly `rent` against annual `income`, after the join](art/rent-vs-income.png)
+:::
+
+Now make the graph.
+You should see something like the graph in the right-hand column. 
+Although the relationship we might have expected
+is not completely clear, 
+the cloud of points shows at least a more or less
+positive association.
+
+From here you can explore other relationships in this dataset. 
+For example, do urban people make more than rurals?
+
+
+::: {.callout-note}
+## What about those high-rent people?
+
+There are eight dots (so at least 8 people) with
+the top rent, which is $4900 per month.
+What's going on?
+
+This is a good example of a place to be cautious about
+drawing conclusions from public data.
+
+For one thing, if you look closely at the documentation,
+you'll learn that for the 2023 survey, $4900 was a "top code" for the `rent` variable.
+The Census finds the mean of all values above some 
+minimum (here, at least $3200) and uses that.
+
+Still, that's a lot to pay in rent!
+Did those people really pay that much?
+
+Maybe not. 
+The survey is based on self-reported data.
+The people at the US Census try hard not to enter ridiculous values,
+but sometimes weird stuff gets through.
+Here are three explanations I could think of:
+
+* Some people might be in assisted living, and that value might include board and care.
+* They might be college students living off-campus, and the parents
+filling out the form included the whole rent for a shared house---or included both room and board.
+* The person filling out the form might have thought
+they wanted the annual cost of rent, when the form
+asked for monthly. 
+:::
+

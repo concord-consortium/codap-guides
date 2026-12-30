@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Arcana - Joining: an advanced data move</title>
+<title>Arcana - Joining two datasets</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -65,13 +65,13 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar docked">
+<body class="nav-sidebar docked slimcontent">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
   <nav class="quarto-secondary-nav" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
     <div class="container-fluid d-flex justify-content-between">
-      <h1 class="quarto-secondary-nav-title">Joining: an advanced data move</h1>
+      <h1 class="quarto-secondary-nav-title">Joining two datasets</h1>
       <button type="button" class="quarto-btn-toggle btn" aria-label="Show secondary navigation">
         <i class="bi bi-chevron-right"></i>
       </button>
@@ -126,7 +126,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./500-advanced-data-moves.html" class="sidebar-item-text sidebar-link active">Advanced Data Moves</a>
+  <a href="./500-joining-datasets.html" class="sidebar-item-text sidebar-link active">Joining Datasets</a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -152,11 +152,11 @@ ul.task-list li input[type="checkbox"] {
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content page-columns page-full" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title d-none d-lg-block">Joining: an advanced data move</h1>
+<h1 class="title d-none d-lg-block">Joining two datasets</h1>
 </div>
 
 
@@ -172,8 +172,72 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
     <script src="src/awash-functions.js"></script>
-<p>This page will eventually discuss more advanced data operations such as joining datasets.</p>
-<p>The topic is meant to hold a place for a conference-ready explanation of how CODAP supports more complex data wrangling and the conceptual challenges that come with combining information from multiple sources.</p>
+<p>You can read more about CODAP and joining in <em>Awash in Data</em> (of course) at <a href="https://codap.xyz/awash/03.50-Joining.html">this link</a>.</p>
+<p>Let’s talk about an advanced data move: joining. The basic idea behind a “join” is to connect two datasets so you can analyze them together.</p>
+<p>For example, suppose you have a dataset of households that includes the monthly rental cost. And you also have a dataset of people and their annual incomes. You might have a conjecture that people with higher incomes live in places that cost more to rent. To study that—for example, to make a graph of rent against income—you need the data to be in the same dataset.</p>
+<p>To do that, you need to know what household each person is in. If you knew that, you could imagine making a column for <code>rent</code> for each person, and writing the rent in that space.</p>
+<div class="callout-warning callout callout-style-default callout-captioned">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-caption-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If there were two people in the household, however, each one would get the same rent; it wouldn’t get split by default unless you did some careful formula-writing. We will ignore this problem.</p>
+</div>
+</div>
+<p>How should we do that? We need a <em>key</em>. This is a unique value that appears in the person record and also in the household record, so we can connect them. You can think of it as an address, like “6 Vulcan Terrace,” but in reality it’s probably a unique, arbitrary string or number, such as <code>725636CA2</code>.</p>
+<p>The live demo below has two tables—two datasets—one of <em>people</em> in Vermont, and another of <em>households</em> in Vermont. (To reduce the file size, we have restricted the data to 1% of Vermonters who report paying rent.)</p>
+<p>The two tables have a common column, called <code>SERIAL</code>. It’s a serial number for the household. If you study the <code>Persons</code> table, you will see that some of the people share the same value for <code>SERIAL</code>—that is, they live in the same place.</p>
+<p>Let’s do that rent-versus-income investigation. Notice that <code>rent</code> is in the household table, while <code>income</code> is with the persons.</p>
+<p>We need to join the two tables. This time, we want to add the information in <code>Households</code> to the corresponding information in <code>Persons</code>, not the other way around. The key field is <code>SERIAL</code>, so here is what you do:</p>
+<ul>
+<li>Start in the <code>Households</code> table…</li>
+<li>… and drag <code>SERIAL</code> (the column <em>header</em>) into the <code>Persons</code> table…</li>
+<li>… and drop it on the <code>SERIAL</code> column header there.</li>
+<li>Did new columns appear? If not, scroll that table to the right. They might be hidden.</li>
+</ul>
+<p>Shazam! CODAP adds the additional columns to the <code>Persons</code> table, so you can see the rent that corresponds to each person.</p>
+<div class="column-page-right">
+<script>
+    awash.liveFromCode("Df6a1MRvlHbCRXRyXY8M");
+</script>
+</div>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="art/rent-vs-income.png" class="img-fluid figure-img"></p>
+<p></p><figcaption class="figure-caption">Monthly <code>rent</code> against annual <code>income</code>, after the join</figcaption><p></p>
+</figure>
+</div>
+</div></div><p>Now make the graph. You should see something like the graph in the right-hand column. Although the relationship we might have expected is not completely clear, the cloud of points shows at least a more or less positive association.</p>
+<p>From here you can explore other relationships in this dataset. For example, do urban people make more than rurals?</p>
+<div class="callout-note callout callout-style-default callout-captioned">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-caption-container flex-fill">
+What about those high-rent people?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>There are eight dots (so at least 8 people) with the top rent, which is $4900 per month. What’s going on?</p>
+<p>This is a good example of a place to be cautious about drawing conclusions from public data.</p>
+<p>For one thing, if you look closely at the documentation, you’ll learn that for the 2023 survey, $4900 was a “top code” for the <code>rent</code> variable. The Census finds the mean of all values above some minimum (here, at least $3200) and uses that.</p>
+<p>Still, that’s a lot to pay in rent! Did those people really pay that much?</p>
+<p>Maybe not. The survey is based on self-reported data. The people at the US Census try hard not to enter ridiculous values, but sometimes weird stuff gets through. Here are three explanations I could think of:</p>
+<ul>
+<li>Some people might be in assisted living, and that value might include board and care.</li>
+<li>They might be college students living off-campus, and the parents filling out the form included the whole rent for a shared house—or included both room and board.</li>
+<li>The person filling out the form might have thought they wanted the annual cost of rent, when the form asked for monthly.</li>
+</ul>
+</div>
+</div>
 
 
 

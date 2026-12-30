@@ -1,0 +1,903 @@
+# name: Vermont-2023
+# source: Importer
+# importDate: 2026-12-30T00:25:39.787Z
+# attribute -- name: SERIAL, type: numeric, editable: true
+# attribute -- name: income, type: numeric, editable: true
+# attribute -- name: gender, type: categorical, editable: true
+# attribute -- name: employ, type: categorical, editable: true
+# attribute -- name: age, type: numeric, editable: true
+# attribute -- name: college, type: categorical, editable: true
+SERIAL,income,gender,employ,age,college
+1399800,15000,Female,employed,26,college
+1400067,7500,Male,employed,28,college
+1400067,50000,Female,employed,27,no college
+1402477,41730,Female,employed,50,college
+1402548,58700,Female,employed,31,college
+1402548,60000,Male,employed,33,college
+1399808,69000,Female,employed,39,no college
+1399808,7500,Male,employed,16,no college
+1399808,,Male,,7,no college
+1399808,0,Female,,15,no college
+1399812,24500,Female,NILF,72,no college
+1399823,69000,Female,employed,43,college
+1399962,20100,Female,employed,59,college
+1399962,60500,Male,employed,68,no college
+1400313,48000,Female,employed,30,college
+1400313,2500,Male,employed,21,no college
+1401622,49900,Female,employed,31,college
+1401622,40000,Female,employed,29,college
+1401844,34000,Female,NILF,73,college
+1401940,40000,Male,employed,23,college
+1402105,70000,Female,employed,38,college
+1402351,39200,Female,employed,31,college
+1399829,60000,Male,employed,34,college
+1401736,54300,Female,employed,25,college
+1402399,50000,Female,employed,34,college
+1399831,11200,Female,NILF,69,no college
+1399836,62160,Male,NILF,84,no college
+1399836,30200,Female,NILF,83,no college
+1399837,58000,Male,employed,27,college
+1401331,58000,Female,employed,29,no college
+1401331,,Female,,6,no college
+1401331,,Male,,4,no college
+1401538,37000,Female,employed,29,no college
+1401538,11000,Female,NILF,24,college
+1401538,16000,Male,employed,29,no college
+1399842,49500,Female,employed,26,college
+1401275,250000,Female,employed,45,college
+1401275,26000,Male,employed,52,college
+1401275,,Male,,4,no college
+1401275,,Female,,2,no college
+1402014,200500,Female,employed,41,college
+1402014,115500,Male,employed,41,college
+1399843,62000,Female,employed,24,college
+1399843,45000,Male,employed,25,college
+1399951,16000,Female,NILF,27,no college
+1399951,30000,Male,employed,37,no college
+1401826,2800,Female,NILF,48,no college
+1401913,85000,Female,employed,46,no college
+1401913,30000,Female,employed,19,college
+1402196,13500,Male,employed,41,no college
+1402287,38000,Female,employed,53,no college
+1402287,25000,Female,employed,33,no college
+1402439,38000,Male,employed,59,college
+1399851,70000,Male,employed,46,college
+1401777,16800,Female,NILF,83,college
+1401856,50000,Male,employed,61,no college
+1401873,14500,Male,NILF,79,college
+1402009,48700,Male,employed,52,college
+1399855,24600,Male,employed,63,college
+1399855,15800,Female,employed,55,college
+1399855,840,Female,,15,no college
+1399972,52000,Male,employed,55,no college
+1399972,10000,Female,employed,52,no college
+1402199,38000,Male,employed,34,no college
+1399862,95000,Male,employed,41,college
+1399862,200,Female,employed,17,no college
+1399869,31700,Female,employed,25,college
+1399869,15600,Male,employed,24,no college
+1399870,9800,Female,NILF,52,college
+1399877,3500,Female,NILF,33,no college
+1399877,,Male,,10,no college
+1399882,170000,Female,employed,63,college
+1401385,20000,Male,employed,26,no college
+1401385,12000,Female,employed,26,college
+1402035,27000,Male,employed,31,college
+1402035,48000,Female,employed,32,college
+1399883,18000,Male,NILF,58,no college
+1401180,14800,Female,NILF,65,college
+1401289,58000,Female,employed,33,college
+1401289,50000,Male,employed,41,no college
+1401289,25000,Female,employed,57,college
+1402101,52400,Female,NILF,77,no college
+1399888,15900,Female,NILF,74,college
+1399900,30800,Female,NILF,69,college
+1399900,80000,Male,employed,43,college
+1399908,37990,Female,employed,66,no college
+1399908,29300,Female,unemployed,41,no college
+1399908,5000,Male,employed,18,no college
+1399908,27000,Male,employed,47,college
+1400358,48000,Male,employed,45,no college
+1400358,45000,Female,employed,27,no college
+1400358,,Female,,6,no college
+1400358,,Female,,4,no college
+1400714,11200,Female,NILF,84,college
+1401010,27900,Female,employed,59,college
+1401010,59000,Male,employed,59,no college
+1401765,79500,Female,employed,54,no college
+1401765,100000,Male,employed,58,college
+1399910,16800,Male,NILF,51,no college
+1399910,47800,Female,employed,51,college
+1400189,62000,Female,employed,24,college
+1400420,0,Female,unemployed,30,college
+1400843,75600,Male,employed,36,college
+1400843,42000,Female,employed,36,college
+1400950,55850,Male,employed,41,college
+1400950,112000,Female,employed,38,college
+1400950,,Male,,3,no college
+1400950,,Male,,0,no college
+1400980,50000,Male,employed,36,no college
+1400980,,Female,,10,no college
+1402230,19000,Male,NILF,54,college
+1402230,80000,Female,employed,53,college
+1402469,50000,Female,employed,37,no college
+1402469,63000,Male,employed,37,no college
+1402469,2000,Female,employed,16,no college
+1402685,13100,Female,NILF,69,no college
+1402685,28000,Female,employed,61,no college
+1399914,84000,Female,employed,56,no college
+1399914,58000,Female,employed,26,no college
+1400476,43000,Female,employed,61,no college
+1399944,46400,Female,employed,47,no college
+1400506,47600,Male,employed,27,no college
+1400506,17500,Male,NILF,71,no college
+1400870,75000,Male,employed,46,college
+1401299,9600,Female,NILF,49,no college
+1399948,0,Male,NILF,94,no college
+1399955,40100,Female,employed,27,college
+1399955,45000,Male,employed,27,college
+1400743,84200,Female,employed,27,college
+1401096,30000,Female,employed,28,college
+1402542,70000,Male,employed,43,college
+1402542,,Male,,5,no college
+1402555,48600,Male,employed,39,college
+1402555,62000,Female,employed,38,college
+1399966,4700,Female,NILF,79,college
+1399970,54600,Male,NILF,75,no college
+1399971,10100,Male,NILF,68,no college
+1399974,14000,Female,NILF,57,no college
+1399974,,Female,,10,no college
+1401106,45030,Female,employed,37,college
+1401724,37800,Female,employed,22,college
+1399975,51410,Female,employed,25,college
+1399975,54000,Male,employed,25,college
+1399977,28700,Female,employed,59,no college
+1400025,94100,Female,NILF,83,no college
+1399978,900,Female,employed,46,college
+1399978,6000,Female,NILF,18,no college
+1399978,,Male,,11,no college
+1399978,,Male,,8,no college
+1399990,109800,Male,employed,33,college
+1399990,90800,Female,employed,33,college
+1400323,11000,Female,NILF,83,no college
+1400323,41300,Male,NILF,82,college
+1400645,120000,Female,employed,35,college
+1400655,32900,Female,NILF,83,college
+1402437,7000,Male,unemployed,21,college
+1402437,47100,Male,employed,22,college
+1402588,40000,Female,employed,24,college
+1402588,35000,Male,employed,24,college
+1399995,17550,Female,NILF,94,no college
+1400006,101500,Female,employed,57,college
+1400074,37000,Female,employed,31,college
+1400074,,Male,,13,no college
+1400074,,Male,,11,no college
+1400074,,Female,,8,no college
+1400785,33300,Male,NILF,94,no college
+1401049,28400,Male,employed,76,no college
+1399999,12000,Female,NILF,75,college
+1400000,75000,Female,employed,54,college
+1400000,99000,Male,employed,58,no college
+1400001,18000,Male,employed,44,no college
+1400001,0,Male,NILF,60,no college
+1400180,36600,Female,employed,40,college
+1400626,-5300,Female,employed,63,college
+1400629,28500,Male,NILF,64,college
+1400816,20000,Male,employed,27,no college
+1400816,20000,Male,employed,30,college
+1401444,13000,Female,NILF,82,no college
+1401444,26000,Male,NILF,81,no college
+1401759,24700,Female,employed,47,college
+1401759,22000,Male,employed,43,college
+1401954,70000,Male,employed,21,no college
+1400002,69400,Female,employed,57,college
+1400495,22400,Female,NILF,77,no college
+1400568,4710,Male,employed,59,no college
+1400568,9100,Female,NILF,51,no college
+1400624,126000,Male,employed,34,college
+1400724,3600,Female,NILF,69,college
+1401157,27100,Female,employed,69,college
+1401743,13500,Female,NILF,42,no college
+1401842,8100,Male,NILF,60,no college
+1400009,53000,Female,employed,60,no college
+1400009,282000,Male,employed,60,no college
+1400010,24000,Male,employed,35,no college
+1401910,60000,Female,employed,54,college
+1400014,65060,Female,employed,60,college
+1400014,,Male,,13,no college
+1400473,27000,Male,employed,42,no college
+1400473,11600,Female,NILF,28,no college
+1400473,,Male,,6,no college
+1400473,,Female,,2,no college
+1400031,20000,Female,NILF,51,no college
+1400031,11000,Female,NILF,22,no college
+1400031,,Male,,14,no college
+1400034,196200,Male,NILF,80,college
+1400034,119000,Female,NILF,80,college
+1400607,496650,Male,employed,65,college
+1400607,20000,Female,employed,58,college
+1401391,50000,Female,employed,28,college
+1401391,45000,Male,employed,29,college
+1401571,7300,Female,employed,34,college
+1401571,132000,Male,employed,31,no college
+1401571,,Female,,0,no college
+1402049,40000,Female,employed,26,college
+1402049,50000,Male,employed,25,no college
+1400035,33320,Female,NILF,58,no college
+1400035,700,Male,NILF,33,no college
+1402384,66500,Male,NILF,32,no college
+1400039,34300,Male,employed,41,college
+1400678,40320,Male,employed,57,no college
+1400899,38000,Male,employed,24,college
+1400899,20000,Female,employed,21,no college
+1400055,80000,Male,employed,36,no college
+1400055,35000,Female,employed,36,no college
+1400683,12260,Female,employed,70,college
+1401277,22300,Female,employed,38,no college
+1401277,85000,Male,employed,48,college
+1401277,,Male,,13,no college
+1401277,,Female,,8,no college
+1401277,,Male,,9,no college
+1400073,10400,Female,NILF,34,college
+1400073,34800,Male,employed,35,no college
+1400073,,Male,,3,no college
+1400073,,Female,,9,no college
+1400073,,Female,,7,no college
+1400075,12000,Female,employed,62,no college
+1400303,10430,Female,NILF,57,no college
+1402021,6530,Female,NILF,60,no college
+1402021,6770,Male,NILF,37,no college
+1400098,18000,Male,NILF,65,no college
+1400116,73000,Male,employed,59,college
+1401441,14400,Male,employed,68,college
+1401441,9000,Female,NILF,68,college
+1402496,69000,Female,employed,45,college
+1402496,65000,Male,employed,49,no college
+1402496,0,Male,,15,no college
+1400118,7000,Female,NILF,31,no college
+1400118,,Male,,6,no college
+1400131,68500,Female,employed,48,no college
+1400131,26000,Male,employed,46,college
+1401412,100,Female,NILF,25,no college
+1401412,,Male,,2,no college
+1401412,20000,Male,employed,24,no college
+1400135,62000,Female,employed,22,college
+1400135,44000,Female,employed,28,college
+1400135,,Female,,3,no college
+1400135,,Male,,8,no college
+1400135,9430,Male,employed,25,college
+1400135,420,Female,unemployed,19,no college
+1400149,38000,Male,NILF,80,college
+1401636,0,Female,NILF,82,college
+1401636,95030,Male,NILF,82,college
+1400156,15000,Female,NILF,84,no college
+1400297,11900,Male,NILF,81,no college
+1401086,17600,Male,NILF,69,college
+1401407,0,Female,NILF,79,no college
+1401407,9800,Female,NILF,79,no college
+1401579,18700,Male,NILF,89,college
+1401646,12600,Female,NILF,54,no college
+1400165,5400,Female,employed,21,college
+1400165,12800,Female,employed,21,college
+1400165,10400,Female,employed,21,college
+1401674,60000,Male,employed,73,college
+1401674,64000,Female,employed,64,college
+1402546,15200,Female,NILF,66,college
+1400168,120000,Female,employed,50,college
+1400168,135000,Male,employed,48,college
+1400168,,Female,,13,no college
+1400925,102000,Male,employed,60,college
+1400925,22000,Female,employed,63,college
+1400925,3500,Female,employed,16,no college
+1400173,33800,Male,employed,23,college
+1400173,63500,Female,employed,24,college
+1400173,60000,Male,employed,23,no college
+1400173,20000,Female,NILF,23,no college
+1401122,18000,Female,employed,46,college
+1401122,40000,Male,employed,48,college
+1401122,0,Male,,15,no college
+1401234,30000,Female,employed,25,no college
+1401234,15600,Male,employed,24,no college
+1400187,51000,Female,employed,24,college
+1400187,66000,Male,employed,24,college
+1401413,30000,Male,employed,28,college
+1401413,19000,Male,employed,26,no college
+1401415,32000,Female,employed,55,college
+1401415,,Female,,14,no college
+1400194,16200,Female,NILF,68,college
+1400213,0,Female,unemployed,28,no college
+1400213,16000,Male,employed,26,no college
+1402281,24600,Female,NILF,64,no college
+1402281,108600,Male,employed,66,no college
+1400219,9000,Male,NILF,62,no college
+1400221,60000,Female,employed,34,college
+1400221,69900,Male,employed,39,no college
+1400221,56000,Male,employed,42,no college
+1400221,15000,Female,employed,19,no college
+1400426,24000,Male,NILF,94,no college
+1400533,0,Female,NILF,50,college
+1400711,7000,Female,employed,20,no college
+1400711,20000,Male,employed,21,no college
+1400893,25100,Female,NILF,43,no college
+1400893,,Female,,11,no college
+1400893,13000,Female,NILF,63,no college
+1400966,0,Female,NILF,34,no college
+1400966,108000,Male,employed,31,no college
+1400966,,Female,,11,no college
+1400966,,Male,,9,no college
+1400966,,Male,,5,no college
+1400966,,Female,,2,no college
+1401018,38000,Female,employed,22,college
+1401018,34000,Female,employed,23,college
+1402339,40000,Female,employed,21,no college
+1402339,8000,Male,employed,21,no college
+1402431,25000,Male,employed,23,college
+1402431,70200,Female,employed,21,college
+1400231,91730,Female,employed,52,college
+1400463,55160,Female,employed,65,no college
+1400245,120000,Female,employed,59,college
+1400245,75000,Male,employed,60,college
+1400248,51000,Male,employed,40,no college
+1400250,90000,Male,NILF,72,college
+1400291,7800,Male,NILF,44,college
+1400503,11200,Female,NILF,76,no college
+1400679,30000,Female,employed,30,no college
+1401070,25000,Male,employed,27,no college
+1401072,55000,Female,employed,25,college
+1401477,45000,Male,employed,33,college
+1402673,45800,Male,employed,30,college
+1400256,24900,Female,NILF,30,no college
+1400272,26900,Female,employed,60,college
+1400299,6000,Male,employed,24,college
+1400301,186000,Male,employed,28,college
+1400301,70000,Female,employed,27,college
+1400308,19700,Male,NILF,64,no college
+1400316,50000,Male,employed,33,college
+1400321,19100,Female,NILF,43,no college
+1400321,6000,Male,employed,24,college
+1400321,25000,Male,employed,18,no college
+1400321,,Female,,14,no college
+1400325,20000,Female,employed,53,no college
+1400325,31200,Male,employed,54,college
+1400325,770,Male,NILF,17,no college
+1400325,0,Male,NILF,16,no college
+1400807,53170,Male,employed,36,college
+1400807,28400,Female,employed,34,college
+1400807,,Female,,11,no college
+1400807,,Male,,9,no college
+1400807,,Female,,5,no college
+1400343,25000,Male,employed,52,no college
+1400343,0,Female,NILF,42,no college
+1400343,,Male,,10,no college
+1400343,,Female,,8,no college
+1400343,,Female,,5,no college
+1401318,9500,Male,employed,23,college
+1401528,88000,Female,employed,57,college
+1401960,50000,Male,employed,20,no college
+1401960,16800,Female,employed,22,college
+1400349,25100,Female,employed,67,no college
+1400367,14000,Male,NILF,69,no college
+1400372,50000,Female,employed,32,college
+1400437,50000,Male,employed,37,college
+1400437,,Female,,6,no college
+1400375,51000,Male,employed,56,no college
+1400375,46700,Female,employed,51,no college
+1400383,33000,Female,employed,55,college
+1400383,,Male,,12,no college
+1401202,100000,Female,employed,52,college
+1401202,40000,Male,employed,43,no college
+1401274,33600,Female,employed,26,college
+1401274,2400,Male,employed,34,no college
+1401274,,Female,,5,no college
+1400392,22600,Female,NILF,77,college
+1400394,34800,Female,NILF,83,no college
+1400401,31600,Female,NILF,80,college
+1400409,7700,Female,employed,30,college
+1400409,45000,Male,employed,31,college
+1400558,31000,Female,employed,31,no college
+1402080,12500,Female,NILF,76,no college
+1400419,40000,Female,employed,63,no college
+1400430,62000,Male,employed,49,college
+1400440,12300,Male,employed,20,no college
+1400440,21000,Female,employed,21,no college
+1400452,27000,Female,employed,77,college
+1400456,1700,Female,NILF,46,college
+1400456,,Male,,9,no college
+1400456,,Female,,5,no college
+1401265,67700,Male,employed,52,college
+1401422,45800,Female,employed,35,no college
+1401422,,Male,,13,no college
+1401422,,Female,,11,no college
+1401422,,Male,,8,no college
+1400464,105000,Male,employed,36,college
+1400464,52000,Female,employed,44,no college
+1400464,,Male,,9,no college
+1400464,,Male,,5,no college
+1400464,0,Male,,15,no college
+1400474,42000,Female,employed,37,no college
+1400474,41600,Male,employed,35,no college
+1400474,,Male,,4,no college
+1400475,4000,Female,NILF,40,no college
+1400475,40000,Male,employed,39,no college
+1400764,54800,Female,employed,54,college
+1400764,70000,Male,employed,58,college
+1401925,50000,Male,employed,29,college
+1401925,90000,Female,employed,29,college
+1402409,3600,Male,NILF,21,no college
+1402409,25000,Male,employed,22,no college
+1400482,30000,Male,employed,40,college
+1400641,30000,Female,employed,30,college
+1400641,0,Male,NILF,33,college
+1400641,,Female,,7,no college
+1400641,,Male,,1,no college
+1400484,28000,Male,employed,28,no college
+1400500,35200,Female,employed,24,no college
+1400500,16000,Male,employed,27,no college
+1400500,,Male,,7,no college
+1401835,13000,Female,employed,32,no college
+1401835,13000,Female,employed,32,no college
+1401835,,Female,,3,no college
+1400502,34000,Male,employed,28,no college
+1400502,40000,Female,employed,26,college
+1401214,43000,Female,employed,33,college
+1401214,0,Male,unemployed,30,no college
+1401214,,Female,,11,no college
+1401214,,Male,,4,no college
+1401214,,Male,,1,no college
+1401214,,Female,,0,no college
+1400518,52000,Female,employed,68,no college
+1400518,25000,Male,employed,34,no college
+1401306,73000,Male,employed,57,college
+1400539,79800,Female,NILF,80,college
+1400539,47000,Male,NILF,79,college
+1400566,1000,Male,employed,38,college
+1400566,15000,Female,employed,28,college
+1401776,28600,Male,employed,69,no college
+1400569,196030,Male,employed,27,college
+1400569,55010,Female,employed,26,college
+1400578,71000,Male,employed,69,college
+1400578,60050,Female,NILF,74,college
+1401387,42000,Male,employed,35,college
+1401387,,Male,,2,no college
+1400585,40000,Female,employed,62,no college
+1402671,17000,Female,NILF,78,college
+1400597,24000,Female,NILF,94,no college
+1400608,0,Male,NILF,68,no college
+1400608,10000,Female,NILF,65,no college
+1400612,5250,Male,NILF,66,no college
+1400633,50000,Female,employed,31,college
+1401667,75000,Female,employed,42,no college
+1401667,30000,Male,employed,46,no college
+1401667,600,Male,NILF,18,college
+1400648,31000,Female,employed,58,college
+1402581,17300,Female,NILF,38,college
+1402581,,Male,,8,no college
+1402581,,Male,,5,no college
+1400650,11600,Female,NILF,69,no college
+1402356,11800,Female,NILF,70,no college
+1400657,42000,Male,employed,61,college
+1401037,19500,Female,NILF,65,no college
+1401263,28800,Female,NILF,75,college
+1401263,41300,Male,NILF,76,college
+1400662,25000,Female,employed,30,no college
+1400662,38500,Male,employed,25,no college
+1400665,82000,Female,employed,56,no college
+1400665,30000,Male,employed,20,no college
+1401328,42000,Female,employed,33,no college
+1401328,70000,Male,employed,36,college
+1401328,,Male,,0,no college
+1401502,45200,Female,employed,36,college
+1401502,85000,Male,employed,33,college
+1401502,,Male,,0,no college
+1400671,38000,Female,employed,37,college
+1400671,0,Male,NILF,39,no college
+1400671,,Female,,10,no college
+1400671,,Male,,8,no college
+1400671,,Female,,8,no college
+1400741,8000,Male,employed,51,college
+1400741,11300,Female,NILF,52,no college
+1400801,27000,Female,NILF,82,college
+1400691,15000,Male,NILF,69,no college
+1400707,14800,Female,NILF,85,college
+1400725,38000,Female,employed,54,college
+1400725,10000,Female,employed,19,college
+1400726,94000,Female,NILF,31,college
+1400726,18000,Male,NILF,32,no college
+1402418,23400,Female,NILF,85,no college
+1400728,1600,Female,NILF,89,college
+1402582,22500,Female,NILF,42,no college
+1402582,,Female,,13,no college
+1400737,30000,Male,employed,32,college
+1400737,89000,Female,employed,38,college
+1400737,,Female,,0,no college
+1400737,,Male,,14,no college
+1400737,,Male,,11,no college
+1400747,28800,Female,NILF,74,college
+1400756,60000,Male,employed,35,college
+1400778,36900,Male,employed,33,no college
+1400779,49000,Female,employed,48,college
+1401804,50000,Female,employed,31,college
+1401804,19000,Male,employed,31,no college
+1401934,70000,Female,employed,33,college
+1401981,154000,Male,NILF,54,college
+1400788,31600,Male,employed,40,college
+1400788,-5300,Female,employed,39,college
+1400788,0,Female,NILF,18,no college
+1400788,0,Male,NILF,16,no college
+1400788,0,Female,,15,no college
+1400788,,Male,,13,no college
+1401810,3100,Male,employed,22,college
+1401810,30000,Male,employed,23,no college
+1401810,8000,Male,employed,22,college
+1402266,105350,Female,NILF,75,college
+1402266,48030,Male,NILF,75,college
+1400791,12000,Male,NILF,79,no college
+1400791,42000,Male,employed,29,no college
+1400813,35000,Male,employed,30,college
+1400813,35000,Female,employed,28,college
+1400825,19800,Male,NILF,72,no college
+1400837,70200,Female,NILF,81,college
+1401041,63000,Female,employed,32,no college
+1401041,37300,Male,employed,35,no college
+1400841,52000,Male,NILF,87,college
+1400841,1000,Female,NILF,87,college
+1400969,72000,Male,NILF,70,no college
+1401112,65000,Male,employed,24,college
+1401248,87400,Male,employed,26,college
+1401248,42000,Female,employed,28,no college
+1402158,118000,Male,employed,30,college
+1400842,70000,Male,employed,28,no college
+1401494,65000,Male,employed,43,college
+1401494,,Male,,12,no college
+1401494,,Male,,7,no college
+1401566,48170,Male,NILF,71,college
+1401566,133800,Female,NILF,70,college
+1402004,10000,Male,employed,25,college
+1402004,25000,Female,employed,25,no college
+1400854,25000,Male,employed,39,college
+1400854,40000,Female,employed,33,college
+1400854,,Female,,5,no college
+1400860,13410,Male,NILF,74,college
+1401683,15010,Female,NILF,69,no college
+1400866,12000,Female,NILF,23,no college
+1400881,100000,Male,employed,23,college
+1401161,5700,Female,employed,30,college
+1401161,113000,Male,employed,41,no college
+1401345,40800,Female,employed,51,college
+1401345,85000,Male,employed,50,college
+1401454,23300,Female,employed,24,college
+1401454,37000,Male,employed,25,no college
+1401783,5800,Female,NILF,66,no college
+1401783,14600,Female,NILF,69,no college
+1400885,52000,Male,employed,25,college
+1400889,47200,Male,employed,23,college
+1400889,28000,Male,employed,23,college
+1400889,0,Male,NILF,22,college
+1400889,20000,Male,employed,22,college
+1400892,26400,Female,employed,35,no college
+1400892,79000,Male,employed,44,no college
+1400892,,Male,,10,no college
+1400892,,Male,,0,no college
+1401610,1300,Male,NILF,71,no college
+1401610,760,Female,employed,27,no college
+1402193,40000,Female,employed,35,no college
+1402514,27100,Male,NILF,75,no college
+1402514,8100,Female,NILF,74,no college
+1400898,29400,Male,NILF,78,college
+1400902,16800,Female,employed,20,college
+1400902,8000,Male,employed,22,no college
+1400922,28800,Female,NILF,36,no college
+1400922,1200,Male,,15,no college
+1400922,,Male,,13,no college
+1400922,,Male,,11,no college
+1400922,,Male,,7,no college
+1400931,20000,Female,employed,25,college
+1400936,14000,Male,employed,28,college
+1400977,1300,Female,NILF,73,no college
+1400977,300,Male,NILF,49,no college
+1400979,38600,Male,employed,39,college
+1400986,13000,Female,NILF,82,no college
+1400986,26000,Male,NILF,88,no college
+1402236,63000,Male,employed,76,college
+1400990,19200,Male,employed,23,no college
+1400992,24850,Female,NILF,83,no college
+1401005,32000,Female,employed,44,no college
+1401005,0,Female,unemployed,19,no college
+1401005,,Male,,11,no college
+1402219,-1680,Female,NILF,26,college
+1401009,46800,Male,employed,36,college
+1401009,34000,Female,employed,32,college
+1401016,12100,Female,NILF,69,college
+1401029,32200,Female,NILF,74,college
+1402137,60000,Female,employed,24,college
+1402137,60000,Male,employed,22,college
+1401048,13000,Female,NILF,65,no college
+1401048,0,Male,NILF,59,no college
+1402515,69800,Female,employed,64,college
+1401054,10000,Female,employed,22,no college
+1401054,32000,Male,employed,25,no college
+1401054,59000,Male,employed,31,college
+1401054,35000,Female,employed,26,no college
+1401056,42000,Male,employed,59,college
+1401056,42000,Female,employed,53,no college
+1401082,30000,Male,employed,69,no college
+1401092,52000,Male,employed,31,college
+1401092,44000,Female,employed,28,college
+1401092,45000,Male,employed,36,college
+1401093,16000,Female,employed,45,college
+1401093,40000,Male,employed,35,no college
+1401093,,Female,,12,no college
+1401093,,Female,,10,no college
+1401093,,Male,,7,no college
+1401314,70000,Female,employed,34,college
+1401329,60000,Female,employed,28,college
+1401329,39700,Male,employed,28,college
+1401113,43000,Female,employed,35,college
+1401484,6700,Male,employed,23,college
+1401616,43720,Female,employed,24,college
+1402462,43000,Female,NILF,94,college
+1401118,68900,Female,employed,34,college
+1401118,62000,Male,employed,34,no college
+1401118,,Female,,12,no college
+1401118,,Male,,5,no college
+1401118,12500,Female,employed,17,no college
+1402647,89000,Female,employed,62,college
+1402647,38000,Male,employed,32,no college
+1402647,0,Male,NILF,31,no college
+1401119,118400,Male,employed,72,college
+1402461,26500,Male,employed,23,college
+1402461,20000,Female,employed,21,no college
+1401125,7900,Female,NILF,75,college
+1401153,17000,Male,employed,62,no college
+1401153,9000,Female,NILF,63,no college
+1401182,72000,Male,NILF,64,no college
+1401184,15000,Female,NILF,32,college
+1401184,40000,Male,employed,37,college
+1402237,36000,Female,employed,59,college
+1402237,10000,Male,NILF,62,no college
+1401186,37000,Female,employed,28,no college
+1402288,35300,Female,NILF,83,no college
+1401188,75000,Male,employed,38,college
+1402353,16300,Female,NILF,73,no college
+1402628,91000,Male,employed,55,college
+1402628,20000,Female,employed,56,college
+1401191,41700,Female,employed,33,college
+1401191,,Female,,4,no college
+1401196,69000,Male,employed,45,college
+1401196,,Female,,12,no college
+1401196,,Female,,10,no college
+1402245,39000,Male,employed,48,no college
+1402245,30000,Female,employed,44,no college
+1402245,,Female,,14,no college
+1401211,141000,Male,employed,39,college
+1401211,0,Female,NILF,40,no college
+1401211,,Male,,5,no college
+1401280,68800,Male,employed,55,college
+1402274,45000,Female,employed,43,college
+1402274,50000,Male,employed,45,college
+1401215,39200,Female,employed,30,no college
+1401233,3900,Female,NILF,58,no college
+1402602,10700,Female,NILF,57,no college
+1401250,18000,Male,employed,54,no college
+1401250,36200,Female,employed,62,no college
+1401250,36200,Male,employed,22,no college
+1401250,5800,Female,NILF,19,no college
+1401250,,Male,,2,no college
+1401260,50000,Male,employed,33,college
+1401787,56000,Female,employed,28,college
+1402045,47400,Female,NILF,64,no college
+1402204,57000,Female,employed,33,college
+1401261,12000,Female,unemployed,24,no college
+1401276,32200,Male,employed,41,no college
+1401276,34300,Female,employed,39,no college
+1401288,21400,Female,NILF,89,no college
+1401302,80000,Male,employed,32,college
+1401302,24000,Female,employed,33,no college
+1402206,124000,Female,employed,48,college
+1402206,35000,Male,employed,56,college
+1402206,300,Male,employed,16,no college
+1402206,,Male,,8,no college
+1402206,250,Male,employed,16,no college
+1402206,,Female,,13,no college
+1401322,66000,Female,employed,44,college
+1401336,40000,Male,employed,36,college
+1401336,0,Female,NILF,36,college
+1401336,,Female,,8,no college
+1401336,,Female,,3,no college
+1401336,,Male,,1,no college
+1401336,,Male,,7,no college
+1401341,1400,Female,NILF,69,no college
+1401356,83700,Female,employed,53,college
+1401356,3000,Male,NILF,16,no college
+1401356,,Female,,12,no college
+1402085,85600,Male,employed,64,no college
+1402085,18500,Female,employed,55,college
+1402085,15600,Male,NILF,83,no college
+1402085,48000,Male,employed,53,no college
+1401360,5000,Male,employed,21,college
+1401360,0,Male,NILF,21,college
+1401360,0,Male,NILF,20,college
+1401373,57000,Female,employed,36,college
+1401373,,Male,,4,no college
+1401383,14500,Male,NILF,41,no college
+1401389,35000,Male,employed,54,no college
+1401389,20800,Female,employed,51,no college
+1401393,75000,Male,employed,52,no college
+1401990,50000,Male,employed,55,no college
+1401403,11600,Male,NILF,52,no college
+1401408,27900,Female,employed,44,no college
+1401425,60000,Female,employed,30,college
+1401433,10700,Female,NILF,42,no college
+1401440,5000,Male,employed,19,college
+1401440,70200,Female,employed,20,college
+1401440,10400,Female,employed,20,college
+1401440,4000,Female,NILF,19,college
+1401457,25600,Female,NILF,62,no college
+1401463,20700,Male,NILF,74,college
+1401480,53900,Male,NILF,81,college
+1401480,19700,Female,NILF,77,college
+1401492,48000,Female,employed,35,college
+1401549,77000,Male,employed,51,no college
+1402177,32000,Female,employed,42,no college
+1402177,35000,Male,employed,19,no college
+1401570,50000,Female,employed,27,college
+1401570,35000,Female,employed,32,college
+1401573,9600,Male,NILF,74,no college
+1401597,14600,Female,NILF,82,no college
+1401605,52000,Male,employed,55,no college
+1401605,35000,Female,employed,52,no college
+1401635,0,Male,NILF,26,college
+1402453,0,Female,NILF,94,no college
+1401644,40000,Male,employed,36,college
+1401644,0,Female,NILF,34,no college
+1401644,,Male,,4,no college
+1401644,,Female,,10,no college
+1401644,17600,Female,NILF,53,no college
+1401644,16000,Male,employed,27,no college
+1401681,7000,Female,NILF,67,college
+1401696,1100,Female,NILF,62,college
+1401708,315000,Female,employed,35,college
+1401708,14000,Male,employed,43,college
+1401710,80750,Male,employed,36,college
+1401710,38000,Female,employed,37,college
+1401720,20000,Female,employed,39,college
+1401720,,Male,,12,no college
+1401720,,Female,,7,no college
+1401721,10700,Female,NILF,44,no college
+1401721,10700,Male,NILF,36,no college
+1401721,4000,Male,unemployed,24,no college
+1401741,11000,Female,NILF,85,no college
+1401762,19500,Male,NILF,84,no college
+1401762,5900,Female,NILF,80,no college
+1401766,72000,Female,employed,28,college
+1401780,27000,Male,employed,35,no college
+1401780,,Male,,13,no college
+1401785,23000,Female,employed,22,no college
+1401789,14400,Female,NILF,90,no college
+1402012,22300,Female,NILF,70,college
+1402572,15700,Female,NILF,73,no college
+1401794,18500,Female,NILF,49,college
+1401794,31200,Male,employed,54,college
+1401794,770,Male,NILF,17,no college
+1401807,14400,Male,NILF,59,college
+1402650,25000,Female,employed,22,college
+1401812,41500,Female,employed,34,no college
+1401812,13500,Female,NILF,76,no college
+1401813,18100,Male,NILF,85,no college
+1401819,54600,Female,employed,50,college
+1401819,0,Male,,15,no college
+1401830,2000,Female,employed,36,college
+1401830,38000,Male,employed,40,college
+1401830,,Male,,9,no college
+1401830,,Male,,7,no college
+1401830,,Female,,5,no college
+1401854,27000,Female,employed,31,college
+1401859,30500,Male,employed,25,college
+1401859,44600,Female,employed,25,college
+1401867,39700,Female,NILF,68,college
+1401870,139200,Male,NILF,67,college
+1401870,96000,Female,employed,64,college
+1401881,33000,Female,employed,56,no college
+1401904,217000,Male,employed,41,college
+1401904,0,Female,NILF,39,college
+1401904,,Male,,8,no college
+1401904,,Male,,3,no college
+1401929,5000,Male,employed,51,no college
+1401932,14400,Female,NILF,65,no college
+1401939,75000,Male,employed,45,college
+1401939,27500,Female,NILF,73,no college
+1401944,63000,Female,employed,30,college
+1401947,90000,Male,employed,37,college
+1401949,17400,Male,NILF,69,no college
+1401953,63000,Female,employed,37,college
+1401953,126000,Male,employed,43,college
+1401953,,Female,,10,no college
+1401953,,Female,,8,no college
+1401953,,Male,,6,no college
+1401953,,Female,,3,no college
+1401953,75000,Female,employed,40,no college
+1401953,18000,Female,employed,30,college
+1401961,69000,Female,NILF,86,no college
+1401973,13940,Female,NILF,69,college
+1401975,10220,Female,employed,38,college
+1401993,11100,Female,NILF,21,college
+1401993,14400,Female,employed,22,no college
+1401993,7300,Male,unemployed,22,college
+1401993,5900,Male,employed,21,college
+1402465,50000,Female,employed,25,college
+1402465,30000,Female,employed,24,college
+1401998,5330,Male,NILF,64,no college
+1401998,110,Female,NILF,62,no college
+1402446,16200,Female,NILF,20,no college
+1402446,60000,Male,employed,22,no college
+1402446,,Female,,0,no college
+1402003,15900,Male,employed,68,no college
+1402011,58000,Female,employed,32,college
+1402027,24500,Male,employed,20,no college
+1402027,0,Female,unemployed,19,no college
+1402038,37400,Female,employed,82,no college
+1402038,34000,Male,employed,78,college
+1402054,10000,Male,NILF,58,no college
+1402535,35900,Male,employed,55,no college
+1402095,10900,Female,NILF,46,no college
+1402095,0,Male,NILF,60,no college
+1402108,15800,Male,NILF,43,no college
+1402108,14000,Female,employed,16,no college
+1402108,,Male,,13,no college
+1402133,22200,Female,NILF,66,college
+1402146,18000,Female,employed,40,college
+1402146,25000,Male,employed,39,no college
+1402550,33700,Male,employed,63,no college
+1402169,26300,Female,employed,65,no college
+1402169,0,Male,NILF,43,no college
+1402188,3000,Female,NILF,80,college
+1402200,25200,Female,employed,32,college
+1402220,12100,Female,NILF,75,college
+1402248,24800,Male,NILF,75,college
+1402296,15070,Male,NILF,84,no college
+1402304,16000,Male,employed,64,no college
+1402306,5800,Female,NILF,32,no college
+1402306,1500,Male,employed,36,no college
+1402336,15610,Female,NILF,69,no college
+1402337,0,Female,NILF,68,no college
+1402340,0,Male,NILF,56,no college
+1402340,29000,Male,employed,53,no college
+1402363,88960,Female,employed,55,college
+1402363,7800,Female,NILF,72,college
+1402365,21600,Female,employed,55,no college
+1402365,22600,Male,employed,57,college
+1402365,21200,Male,employed,21,college
+1402365,450,Male,employed,17,no college
+1402365,1800,Male,,15,no college
+1402365,,Male,,13,no college
+1402379,2000,Male,employed,20,college
+1402395,69000,Female,employed,47,college
+1402395,0,Male,NILF,48,college
+1402395,,Male,,3,no college
+1402395,52000,Male,unemployed,31,no college
+1402408,55000,Male,employed,60,college
+1402445,23900,Female,NILF,81,no college
+1402457,30000,Female,employed,28,college
+1402483,15300,Female,NILF,71,no college
+1402485,1600,Male,NILF,73,no college
+1402489,36000,Female,employed,23,college
+1402489,52000,Female,NILF,86,college
+1402497,125000,Male,employed,40,college
+1402497,115000,Female,employed,47,college
+1402497,,Male,,8,no college
+1402499,18000,Male,NILF,62,no college
+1402499,0,Female,NILF,55,no college
+1402499,600,Male,NILF,26,no college
+1402499,12000,Female,employed,26,no college
+1402503,0,Male,NILF,66,college
+1402523,114400,Male,employed,73,college
+1402528,14000,Male,NILF,77,college
+1402528,0,Female,unemployed,34,no college
+1402564,0,Male,NILF,44,no college
+1402615,14200,Male,NILF,70,no college
+1402607,17400,Male,NILF,78,college
+1402639,26000,Male,employed,71,college
+1402664,13100,Female,NILF,69,no college
+1402664,14000,Male,NILF,74,no college
+1402664,14000,Male,NILF,74,no college
+1402676,12100,Male,employed,24,college

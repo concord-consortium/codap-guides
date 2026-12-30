@@ -4,7 +4,7 @@
     "href": "00-overview.html",
     "title": "Overview",
     "section": "",
-    "text": "This site will not to present a fixed sequence of steps. Instead, will give you a small collection of topic pages on less obvious CODAP features that may be of interest to professional audiences.\nSelect a topic from the menu to the left to get a lesson on that topic.\nThe lessons will be brief and will not attempt to cover every detail. Instead, they will provide a starting point for further exploration of the topic in CODAP. The pages will, however contain links to additional resources, including CODAP documentation and other relevant materials—especially Awash in Data, an ebook containing lessons, tools, and strategies for learning about data science with CODAP."
+    "text": "This site will not present a fixed sequence of steps. Instead, it will give you a small collection of topic pages on less obvious CODAP features that may be of interest to professional audiences.\nSelect a topic from the menu to the left to get a lesson on that topic.\nThe lessons will be brief and will not attempt to cover every detail. Instead, they will provide a starting point for further exploration of the topic in CODAP. The pages will, however, contain links to additional resources, including CODAP documentation and other relevant materials—especially Awash in Data, an ebook containing lessons, tools, and strategies for learning about data science with CODAP."
   },
   {
     "objectID": "00-overview.html#structure",
@@ -56,6 +56,13 @@
     "text": "Reflection\nWhen we combine accessible public data with mapping, we create opportunities for students to explore social and environmental issues anywhere in the world.\nOf course CODAP’s mapping capabilities don’t match those of a real, professional, GIS system. But they are good enough to support a lot of interesting investigations—and they are easier to learn, and they’re free!"
   },
   {
+    "objectID": "500-joining-datasets.html",
+    "href": "500-joining-datasets.html",
+    "title": "Joining two datasets",
+    "section": "",
+    "text": "You can read more about CODAP and joining in Awash in Data (of course) at this link.\nLet’s talk about an advanced data move: joining. The basic idea behind a “join” is to connect two datasets so you can analyze them together.\nFor example, suppose you have a dataset of households that includes the monthly rental cost. And you also have a dataset of people and their annual incomes. You might have a conjecture that people with higher incomes live in places that cost more to rent. To study that—for example, to make a graph of rent against income—you need the data to be in the same dataset.\nTo do that, you need to know what household each person is in. If you knew that, you could imagine making a column for rent for each person, and writing the rent in that space.\n\n\n\n\n\n\nWarning\n\n\n\nIf there were two people in the household, however, each one would get the same rent; it wouldn’t get split by default unless you did some careful formula-writing. We will ignore this problem.\n\n\nHow should we do that? We need a key. This is a unique value that appears in the person record and also in the household record, so we can connect them. You can think of it as an address, like “6 Vulcan Terrace,” but in reality it’s probably a unique, arbitrary string or number, such as 725636CA2.\nThe live demo below has two tables—two datasets—one of people in Vermont, and another of households in Vermont. (To reduce the file size, we have restricted the data to 1% of Vermonters who report paying rent.)\nThe two tables have a common column, called SERIAL. It’s a serial number for the household. If you study the Persons table, you will see that some of the people share the same value for SERIAL—that is, they live in the same place.\nLet’s do that rent-versus-income investigation. Notice that rent is in the household table, while income is with the persons.\nWe need to join the two tables. This time, we want to add the information in Households to the corresponding information in Persons, not the other way around. The key field is SERIAL, so here is what you do:\n\nStart in the Households table…\n… and drag SERIAL (the column header) into the Persons table…\n… and drop it on the SERIAL column header there.\nDid new columns appear? If not, scroll that table to the right. They might be hidden.\n\nShazam! CODAP adds the additional columns to the Persons table, so you can see the rent that corresponds to each person.\n\n\n\n\n\n\n\n\nMonthly rent against annual income, after the join\n\n\nNow make the graph. You should see something like the graph in the right-hand column. Although the relationship we might have expected is not completely clear, the cloud of points shows at least a more or less positive association.\nFrom here you can explore other relationships in this dataset. For example, do urban people make more than rurals?\n\n\n\n\n\n\nWhat about those high-rent people?\n\n\n\nThere are eight dots (so at least 8 people) with the top rent, which is $4900 per month. What’s going on?\nThis is a good example of a place to be cautious about drawing conclusions from public data.\nFor one thing, if you look closely at the documentation, you’ll learn that for the 2023 survey, $4900 was a “top code” for the rent variable. The Census finds the mean of all values above some minimum (here, at least $3200) and uses that.\nStill, that’s a lot to pay in rent! Did those people really pay that much?\nMaybe not. The survey is based on self-reported data. The people at the US Census try hard not to enter ridiculous values, but sometimes weird stuff gets through. Here are three explanations I could think of:\n\nSome people might be in assisted living, and that value might include board and care.\nThey might be college students living off-campus, and the parents filling out the form included the whole rent for a shared house—or included both room and board.\nThe person filling out the form might have thought they wanted the annual cost of rent, when the form asked for monthly."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Arcana",
@@ -67,7 +74,7 @@
     "href": "index.html#featured-topics",
     "title": "Arcana",
     "section": "Featured topics",
-    "text": "Featured topics\n\nOverview\nData from AI\nTrees with Arbor\nMaps\nProbability Simulation using Block Programming\nMore Advanced Data Moves\nUnexpected Public Data\nEmergent Behavior from Automata\nMultiplayer Data Science Games\n\nThis site is intentionally structured as a set of topic entries rather than a required sequence. Each page will eventually hold a conference-ready discussion of a specific CODAP feature or workflow."
+    "text": "Featured topics\n\nOverview\nData from AI\nTrees with Arbor\nMaps\nProbability Simulation using Block Programming\nJoining Datasets\nUnexpected Public Data\nEmergent Behavior from Automata\nMultiplayer Data Science Games\n\nThis site is intentionally structured as a set of topic entries rather than a required sequence. Each page will eventually hold a conference-ready discussion of a specific CODAP feature or workflow."
   },
   {
     "objectID": "800-multiplayer-data-games.html",
@@ -75,13 +82,6 @@
     "title": "Multiplayer Data Science Games",
     "section": "",
     "text": "This page will eventually discuss multiplayer data games that explore civic responsibility and justice.\nThe idea is to reserve a topic slot for a conference-ready discussion of collaborative, game-like data activities that connect statistical reasoning to social and civic questions."
-  },
-  {
-    "objectID": "500-advanced-data-moves.html",
-    "href": "500-advanced-data-moves.html",
-    "title": "Joining: an advanced data move",
-    "section": "",
-    "text": "This page will eventually discuss more advanced data operations such as joining datasets.\nThe topic is meant to hold a place for a conference-ready explanation of how CODAP supports more complex data wrangling and the conceptual challenges that come with combining information from multiple sources."
   },
   {
     "objectID": "100-arc-ai-data.html",
