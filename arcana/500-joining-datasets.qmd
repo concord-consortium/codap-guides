@@ -36,9 +36,11 @@ and another of *households* in Vermont.
 
 The two tables have a common column, called `SERIAL`.
 It's a serial number for the household.
-If you study the `Persons` table, you will see that some
+If you study the `VT Persons` table, you will see that some
 of the people share the same value for `SERIAL`---that is,
 they live in the same place.
+
+## Rent and income 
 
 Let's do that rent-versus-income investigation. 
 Notice that `rent` is in the household table, while
@@ -46,18 +48,19 @@ Notice that `rent` is in the household table, while
 
 We need to join the two tables. 
 This time, we want to add the information in 
-`Households` to the corresponding information in `Persons`, not the other way around. 
+`VT Households` to the corresponding information in `VT Persons`, not the other way around. 
 The key field is `SERIAL`, so here is what you do:
 
-* Start in the `Households` table...
+* Start in the `VT Households` table...
 * ... and drag `SERIAL` (the column *header*)
-into the `Persons` table...
+into the `VT Persons` table...
 * ... and drop it on the `SERIAL` column header there.
+(You might have seen a tooltip explaining what is about to happen.)
 * Did new columns appear? 
 If not, scroll that table to the right. 
-They might be hidden.
+The new columns, including `rent`, might be there.
 
-Shazam! CODAP adds the additional columns to the `Persons` table, so you can see the rent that corresponds to each person.
+Great! CODAP added the additional columns to the `VT Persons` table, so you can see the rent that corresponds to each person.
 
 
 ::: {.column-page-right}
@@ -109,7 +112,7 @@ Here are three explanations I could think of:
 * They might be college students living off-campus, and the parents
 filling out the form included the whole rent for a shared house---or included both room and board.
 * The person filling out the form might have thought
-they wanted the annual cost of rent, when the form
-asked for monthly. 
+they wanted the *annual* cost of rent, when the form
+asked for *monthly*. 
 :::
 

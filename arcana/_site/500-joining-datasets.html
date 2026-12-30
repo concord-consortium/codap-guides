@@ -149,7 +149,13 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#rent-and-income" id="toc-rent-and-income" class="nav-link active" data-scroll-target="#rent-and-income">Rent and income</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content page-columns page-full" id="quarto-document-content">
@@ -191,16 +197,18 @@ Warning
 </div>
 <p>How should we do that? We need a <em>key</em>. This is a unique value that appears in the person record and also in the household record, so we can connect them. You can think of it as an address, like “6 Vulcan Terrace,” but in reality it’s probably a unique, arbitrary string or number, such as <code>725636CA2</code>.</p>
 <p>The live demo below has two tables—two datasets—one of <em>people</em> in Vermont, and another of <em>households</em> in Vermont. (To reduce the file size, we have restricted the data to 1% of Vermonters who report paying rent.)</p>
-<p>The two tables have a common column, called <code>SERIAL</code>. It’s a serial number for the household. If you study the <code>Persons</code> table, you will see that some of the people share the same value for <code>SERIAL</code>—that is, they live in the same place.</p>
+<p>The two tables have a common column, called <code>SERIAL</code>. It’s a serial number for the household. If you study the <code>VT Persons</code> table, you will see that some of the people share the same value for <code>SERIAL</code>—that is, they live in the same place.</p>
+<section id="rent-and-income" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="rent-and-income">Rent and income</h2>
 <p>Let’s do that rent-versus-income investigation. Notice that <code>rent</code> is in the household table, while <code>income</code> is with the persons.</p>
-<p>We need to join the two tables. This time, we want to add the information in <code>Households</code> to the corresponding information in <code>Persons</code>, not the other way around. The key field is <code>SERIAL</code>, so here is what you do:</p>
+<p>We need to join the two tables. This time, we want to add the information in <code>VT Households</code> to the corresponding information in <code>VT Persons</code>, not the other way around. The key field is <code>SERIAL</code>, so here is what you do:</p>
 <ul>
-<li>Start in the <code>Households</code> table…</li>
-<li>… and drag <code>SERIAL</code> (the column <em>header</em>) into the <code>Persons</code> table…</li>
-<li>… and drop it on the <code>SERIAL</code> column header there.</li>
-<li>Did new columns appear? If not, scroll that table to the right. They might be hidden.</li>
+<li>Start in the <code>VT Households</code> table…</li>
+<li>… and drag <code>SERIAL</code> (the column <em>header</em>) into the <code>VT Persons</code> table…</li>
+<li>… and drop it on the <code>SERIAL</code> column header there. (You might have seen a tooltip explaining what is about to happen.)</li>
+<li>Did new columns appear? If not, scroll that table to the right. The new columns, including <code>rent</code>, might be there.</li>
 </ul>
-<p>Shazam! CODAP adds the additional columns to the <code>Persons</code> table, so you can see the rent that corresponds to each person.</p>
+<p>Great! CODAP added the additional columns to the <code>VT Persons</code> table, so you can see the rent that corresponds to each person.</p>
 <div class="column-page-right">
 <script>
     awash.liveFromCode("Df6a1MRvlHbCRXRyXY8M");
@@ -234,12 +242,13 @@ What about those high-rent people?
 <ul>
 <li>Some people might be in assisted living, and that value might include board and care.</li>
 <li>They might be college students living off-campus, and the parents filling out the form included the whole rent for a shared house—or included both room and board.</li>
-<li>The person filling out the form might have thought they wanted the annual cost of rent, when the form asked for monthly.</li>
+<li>The person filling out the form might have thought they wanted the <em>annual</em> cost of rent, when the form asked for <em>monthly</em>.</li>
 </ul>
 </div>
 </div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
